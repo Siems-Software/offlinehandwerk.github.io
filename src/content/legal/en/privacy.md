@@ -37,7 +37,9 @@ If you contact us, we process the details you give us, that is your name, contac
 
 ### Local storage
 
-Everything you record in the app, for example calculations, customer, employee and business data and your company logo, is stored only locally on your device. We have no access to it and do not transfer it to our own servers. The app does not create an automatic cloud backup of these contents. On Android it does not take part in system backup (Auto Backup). You yourself are responsible for the lawfulness of processing this data.
+Everything you record in the local mobile or local web app, for example calculations, customer, employee and business data and your company logo, is stored only locally on your device. We have no access to it and do not transfer it to our own servers. The app does not create an automatic cloud backup of these contents. On Android it does not take part in system backup (Auto Backup). You yourself are responsible for the lawfulness of processing this data.
+
+Where the web app is optionally operated in self-hosted shared web mode, those contents are instead stored in the SQLite database on the respective operator's server. That operator controls access, hosting, backups, retention and deletion and provides its own deployment-specific privacy notice; this privacy notice does not cover third-party shared instances.
 
 The app contains no crash-reporting service and no analytics SDK of its own. It creates no usage profiles of your work. Text you enter, form contents, calculations and screen contents are not collected.
 
@@ -55,9 +57,9 @@ To manage and unlock purchased features we use RevenueCat, Inc. (USA). For that 
 
 The controller for this processing is Jan Siems, Hintergasse 28, 67308 Bubenheim, Germany, reachable as stated in the [legal notice](/en/imprint/).
 
-In addition to unlocking purchases, we evaluate data at RevenueCat only to this extent: the aggregated number of paying customers via the status of the entitlement offlinehandwerk_premium, and the duration of app use. Text you enter, form contents, calculations and screen contents are not collected. There is no profiling and no advertising. We do not use a further SDK for this.
+In addition to unlocking purchases, we evaluate data at RevenueCat only to this extent: the aggregated number of paying customers via the status of the entitlement offlinehandwerk_premium. Neither the app nor RevenueCat measures app usage or usage duration; where available, aggregated store and usage statistics are provided solely by Google Play under its own responsibility. Text you enter, form contents, calculations and screen contents are not collected. There is no profiling and no advertising. We do not use a further SDK for this.
 
-The legal basis is Art. 6(1)(f) GDPR. The legitimate interest is knowing the number of paying customers and the duration of app use. The recipient and processor is RevenueCat, Inc. (USA). Google Play is a recipient of the purchase data from payment processing. Transfers to the United States use the EU Standard Contractual Clauses in RevenueCat's Data Processing Addendum named above (Art. 46(2)(c) GDPR). The retention period is set out under [Retention](#retention). Your rights are in section 5. You request deletion at RevenueCat as described under [Deleting your data](#deletion).
+The legal basis for evaluating the aggregated count of paying customers at RevenueCat is Art. 6(1)(f) GDPR. The legitimate interest is knowing the number of paying customers. The recipient and processor is RevenueCat, Inc. (USA). Google Play is a recipient of the purchase data from payment processing. Transfers to the United States use the EU Standard Contractual Clauses in RevenueCat's Data Processing Addendum named above (Art. 46(2)(c) GDPR). The retention period is set out under [Retention](#retention). Your rights are in section 5. You request deletion at RevenueCat as described under [Deleting your data](#deletion).
 
 ### Sharing and export
 

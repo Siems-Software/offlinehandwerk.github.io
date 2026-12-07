@@ -914,14 +914,18 @@ test('terms pages pair German and English and keep the German store URL', async 
   await stat(resolve(out, 'en/terms/index.html'));
   await stat(resolve(out, 'de/agb/index.html'));
 });
-test('privacy pages describe RevenueCat analytics and retention by category', () => {
+test('privacy pages describe RevenueCat analytics, shared web mode and retention by category', () => {
   const copy = {
     de: {
       analytics: 'auswertung',
       retention: 'speicherdauer',
       deletion: 'loeschung',
       count: 'zusammengefasste Anzahl zahlender Kunden',
-      duration: 'Nutzungsdauer der App',
+      noUsageTracking:
+        'Eine eigene Messung der App-Nutzung oder Nutzungsdauer findet in der App und bei RevenueCat nicht statt',
+      playStats: 'aggregierte Store- und Nutzungsstatistiken stellt gegebenenfalls nur Google Play',
+      sharedMode: 'selbst gehosteten gemeinsamen Webmodus (Shared-Webmodus)',
+      sharedOperatorNotice: 'betreiberspezifische Datenschutzerklärung',
       excluded:
         'Texteingaben, Formularinhalte, Kalkulationen und Bildschirminhalte werden nicht erfasst.',
       noAds: 'Profiling und Werbung finden nicht statt.',
@@ -930,14 +934,20 @@ test('privacy pages describe RevenueCat analytics and retention by category', ()
       years: '8 bzw. 10 Jahre',
       yearEnd: 'Schluss des Kalenderjahres',
       section7: 'Ziffer 7 des Data Processing Addendum',
-      removed: 'Eine konkrete Frist für diese Endnutzer-Kaufdaten veröffentlicht RevenueCat nicht',
+      removed: [
+        'Eine konkrete Frist für diese Endnutzer-Kaufdaten veröffentlicht RevenueCat nicht',
+        'und die Nutzungsdauer der App',
+      ],
     },
     en: {
       analytics: 'analytics',
       retention: 'retention',
       deletion: 'deletion',
       count: 'aggregated number of paying customers',
-      duration: 'duration of app use',
+      noUsageTracking: 'Neither the app nor RevenueCat measures app usage or usage duration',
+      playStats: 'aggregated store and usage statistics are provided solely by Google Play',
+      sharedMode: 'self-hosted shared web mode',
+      sharedOperatorNotice: 'deployment-specific privacy notice',
       excluded:
         'Text you enter, form contents, calculations and screen contents are not collected.',
       noAds: 'There is no profiling and no advertising.',
@@ -946,7 +956,10 @@ test('privacy pages describe RevenueCat analytics and retention by category', ()
       years: '8 or 10 years',
       yearEnd: 'end of the calendar year',
       section7: 'Section 7 of the Data Processing Addendum',
-      removed: 'RevenueCat does not publish a specific period for this end-user purchase data',
+      removed: [
+        'RevenueCat does not publish a specific period for this end-user purchase data',
+        'and the duration of app use',
+      ],
     },
   };
   for (const lang of languages) {
@@ -960,7 +973,10 @@ test('privacy pages describe RevenueCat analytics and retention by category', ()
     const appText = app.text();
     assert.ok(appText.includes('offlinehandwerk_premium'));
     assert.ok(appText.includes(expected.count));
-    assert.ok(appText.includes(expected.duration));
+    assert.ok(appText.includes(expected.noUsageTracking));
+    assert.ok(appText.includes(expected.playStats));
+    assert.ok(appText.includes(expected.sharedMode));
+    assert.ok(appText.includes(expected.sharedOperatorNotice));
     assert.ok(appText.includes(expected.excluded));
     assert.ok(appText.includes(expected.noAds));
     assert.ok(appText.includes(expected.noSdk));
@@ -977,7 +993,7 @@ test('privacy pages describe RevenueCat analytics and retention by category', ()
     assert.ok(appText.includes('§ 147 AO'));
     assert.ok(appText.includes('§ 257 HGB'));
     assert.ok(appText.includes(expected.yearEnd));
-    assert.equal(appText.includes(expected.removed), false);
+    for (const phrase of expected.removed) assert.equal(appText.includes(phrase), false, phrase);
     assert.equal(analytics.nextAll('p').find(`a[href="#${expected.deletion}"]`).length >= 1, true);
     assert.equal(retention.nextAll('p').find(`a[href="#${expected.deletion}"]`).length, 1);
     assert.equal(page.$('#website').parent().text().includes('offlinehandwerk_premium'), false);

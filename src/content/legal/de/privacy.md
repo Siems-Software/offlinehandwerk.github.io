@@ -37,7 +37,9 @@ Wenn du uns kontaktierst, verarbeiten wir deine Angaben, also Name, Kontaktdaten
 
 ### Lokale Datenspeicherung
 
-Alle Inhalte, die du in der App erfasst, zum Beispiel Kalkulationen, Kunden-, Mitarbeiter- und Betriebsdaten sowie dein Firmenlogo, werden ausschließlich lokal auf deinem Gerät gespeichert. Wir haben darauf keinen Zugriff und übertragen sie nicht an eigene Server. Die App legt keine automatische Cloud-Sicherung dieser Inhalte an. Auf Android nimmt sie an der Systemsicherung (Auto Backup) nicht teil. Für die Rechtmäßigkeit der Verarbeitung dieser Daten bist du selbst verantwortlich.
+Alle Inhalte, die du in der lokalen mobilen oder lokalen Web-App erfasst, zum Beispiel Kalkulationen, Kunden-, Mitarbeiter- und Betriebsdaten sowie dein Firmenlogo, werden ausschließlich lokal auf deinem Gerät gespeichert. Wir haben darauf keinen Zugriff und übertragen sie nicht an eigene Server. Die App legt keine automatische Cloud-Sicherung dieser Inhalte an. Auf Android nimmt sie an der Systemsicherung (Auto Backup) nicht teil. Für die Rechtmäßigkeit der Verarbeitung dieser Daten bist du selbst verantwortlich.
+
+Wird die Web-App optional im selbst gehosteten gemeinsamen Webmodus (Shared-Webmodus) betrieben, liegen diese Inhalte stattdessen in der SQLite-Datenbank auf dem Server des jeweiligen Betreibers. Dieser Betreiber steuert Zugang, Hosting, Backups, Aufbewahrung und Löschung und stellt eine eigene, betreiberspezifische Datenschutzerklärung bereit; diese Datenschutzerklärung gilt nicht für fremdbetriebene Shared-Instanzen.
 
 Die App enthält keinen Crash-Reporting-Dienst und kein eigenes Analyse-SDK. Sie erstellt keine Nutzungsprofile deiner Arbeit. Texteingaben, Formularinhalte, Kalkulationen und Bildschirminhalte werden nicht erfasst.
 
@@ -55,9 +57,9 @@ Zur Verwaltung und Freischaltung gekaufter Funktionen nutzen wir RevenueCat, Inc
 
 Verantwortlicher dieser Verarbeitung ist Jan Siems, Hintergasse 28, 67308 Bubenheim, Deutschland, erreichbar wie in der [Anbieterkennzeichnung](/de/impressum/).
 
-Zusätzlich zur Freischaltung werten wir Daten bei RevenueCat nur in diesem Umfang aus: die zusammengefasste Anzahl zahlender Kunden über den Status des Entitlements offlinehandwerk_premium und die Nutzungsdauer der App. Texteingaben, Formularinhalte, Kalkulationen und Bildschirminhalte werden nicht erfasst. Profiling und Werbung finden nicht statt. Ein weiteres SDK setzen wir dafür nicht ein.
+Zusätzlich zur Freischaltung werten wir Daten bei RevenueCat nur in diesem Umfang aus: die zusammengefasste Anzahl zahlender Kunden über den Status des Entitlements offlinehandwerk_premium. Eine eigene Messung der App-Nutzung oder Nutzungsdauer findet in der App und bei RevenueCat nicht statt; aggregierte Store- und Nutzungsstatistiken stellt gegebenenfalls nur Google Play im Rahmen eigener Verantwortlichkeit bereit. Texteingaben, Formularinhalte, Kalkulationen und Bildschirminhalte werden nicht erfasst. Profiling und Werbung finden nicht statt. Ein weiteres SDK setzen wir dafür nicht ein.
 
-Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Das berechtigte Interesse ist, die Zahl der zahlenden Kunden und die Nutzungsdauer der App zu kennen. Empfänger und Auftragsverarbeiter ist RevenueCat, Inc. (USA). Google Play ist Empfänger der Kaufdaten aus der Zahlungsabwicklung. Für die Übermittlung in die USA gelten die oben genannten EU-Standardvertragsklauseln aus dem Data Processing Addendum von RevenueCat (Art. 46 Abs. 2 lit. c DSGVO). Die Speicherdauer steht unter [Speicherdauer](#speicherdauer). Deine Rechte stehen in Abschnitt 5. Die Löschung bei RevenueCat forderst du an, wie unter [Löschung deiner Daten](#loeschung) beschrieben.
+Rechtsgrundlage für die Auswertung der zusammengefassten Kundenzahl bei RevenueCat ist Art. 6 Abs. 1 lit. f DSGVO. Das berechtigte Interesse ist, die Zahl der zahlenden Kunden zu kennen. Empfänger und Auftragsverarbeiter ist RevenueCat, Inc. (USA). Google Play ist Empfänger der Kaufdaten aus der Zahlungsabwicklung. Für die Übermittlung in die USA gelten die oben genannten EU-Standardvertragsklauseln aus dem Data Processing Addendum von RevenueCat (Art. 46 Abs. 2 lit. c DSGVO). Die Speicherdauer steht unter [Speicherdauer](#speicherdauer). Deine Rechte stehen in Abschnitt 5. Die Löschung bei RevenueCat forderst du an, wie unter [Löschung deiner Daten](#loeschung) beschrieben.
 
 ### Teilen und Export
 
