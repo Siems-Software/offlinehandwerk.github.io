@@ -1,21 +1,28 @@
 ---
-import { getRelativeLocaleUrl } from 'astro:i18n';
-import { useTranslations } from '../i18n';
+import { pathFor } from '../config.mjs';
+import { locales, localeNames, useTranslations, type Locale } from '../i18n';
 import Base from './Base.astro';
 
-const de = useTranslations('de');
-const en = useTranslations('en');
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = 'de' } = Astro.props;
+const t = useTranslations(locale);
 ---
 
-<Base locale="de" title={de.notFoundTitle} description={de.notFoundBody}>
+<Base locale={locale} title={t.notFoundTitle} description={t.notFoundBody} variant="not-found">
   <main id="main" class="container legal-page">
-    <h1>{de.notFoundTitle}</h1>
-    <p>{de.notFoundBody}</p>
-    <a class="button" href={getRelativeLocaleUrl('de')}>
-      {de.language}
-    </a>
-    <a class="text-link" lang="en" href={getRelativeLocaleUrl('en')}>
-      {en.language}
-    </a>
+    <h1>{t.notFoundTitle}</h1>
+    <p>{t.notFoundBody}</p>
+    <ul class="error-languages">
+      {locales.map((code) => (
+        <li>
+          <a href={pathFor(code)} lang={code} hreflang={code}>
+            {localeNames[code]}
+          </a>
+        </li>
+      ))}
+    </ul>
   </main>
 </Base>

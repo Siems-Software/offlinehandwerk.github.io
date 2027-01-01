@@ -19,11 +19,21 @@ import {
 } from '../src/config.mjs';
 import { de } from '../src/i18n/de.ts';
 import { en } from '../src/i18n/en.ts';
+import appLocales from '../src/i18n/app-locales.json' with { type: 'json' };
+import { germanVersionLinks } from '../src/i18n/legal-notices.ts';
 import { loadLegal } from '../src/lib/legal.mjs';
 const root = process.cwd();
 const out = resolve(root, 'dist');
 const json = async (name) => JSON.parse(await readFile(resolve(root, name), 'utf8'));
-const locales = { de, en };
+const originalLanguages = ['de', 'en'];
+const locales = Object.fromEntries(
+  await Promise.all(
+    languages.map(async (code) => [
+      code,
+      code === 'de' ? de : code === 'en' ? en : await json(`src/i18n/${code}.json`),
+    ]),
+  ),
+);
 const legal = await loadLegal();
 const product = await json('src/content/product.json');
 const pages = await Promise.all(
@@ -50,10 +60,28 @@ const flatten = (value, prefix = '') =>
     )
     .sort();
 
-test('DE and EN have matching, non-empty translation and legal schemas', () => {
-  assert.deepEqual(flatten(locales.de), flatten(locales.en));
-  for (const kind of legalPages) {
-    assert.deepEqual(flatten(legal.de[kind].sections), flatten(legal.en[kind].sections));
+test('the twelve app locales have complete dictionaries and legal documents', () => {
+  assert.equal(languages.length, 12);
+  assert.match(appLocales.revision, /^[0-9a-f]{40}$/);
+  assert.deepEqual([...new Set(languages)].sort(), Object.keys(appLocales.names).sort());
+  for (const lang of languages) {
+    assert.deepEqual(flatten(locales[lang]), flatten(locales.de), lang);
+    assert.equal(locales[lang].language, appLocales.names[lang]);
+    assert.equal(locales[lang].limited.match(/\{count\}/g)?.length, 1);
+    if (!originalLanguages.includes(lang)) {
+      for (const key of ['heroTitle', 'manualLead', 'notFoundTitle']) {
+        assert.notEqual(locales[lang][key], locales.de[key], `${lang}/${key}`);
+        assert.notEqual(locales[lang][key], locales.en[key], `${lang}/${key}`);
+      }
+    }
+    for (const kind of legalPages) {
+      const shape = (sections) => sections.map(({ blocks }) => blocks.map(({ type }) => type));
+      assert.deepEqual(
+        shape(legal[lang][kind].sections),
+        shape(legal.de[kind].sections),
+        `${lang}/${kind}`,
+      );
+    }
   }
   assert.equal(legal.de.terms.note, undefined);
   assert.equal(
@@ -62,18 +90,15 @@ test('DE and EN have matching, non-empty translation and legal schemas', () => {
   );
   assert.equal(legal.de.terms.title, 'Allgemeine Geschäftsbedingungen');
   assert.equal(legal.en.terms.title, 'General Terms and Conditions');
-  for (const locale of [...Object.values(locales), ...Object.values(legal)]) {
-    const check = (value) =>
-      Object.values(value).forEach((entry) =>
-        typeof entry === 'object' && entry !== null
-          ? check(entry)
-          : assert.equal(
-              typeof entry === 'string' && (entry === '' || entry.trim().length > 0),
-              true,
-            ),
-      );
-    check(locale);
-  }
+  const checkText = (value, path = '') => {
+    for (const [key, entry] of Object.entries(value)) {
+      const field = `${path}.${key}`;
+      if (typeof entry === 'object' && entry !== null) checkText(entry, field);
+      else assert.ok(typeof entry === 'string' && (key === 'footerAfter' || entry.trim()), field);
+    }
+  };
+  checkText(locales);
+  checkText(legal);
 });
 test('localized pages have correct language, canonical and reciprocal hreflang', () => {
   assert.equal(
@@ -89,12 +114,20 @@ test('localized pages have correct language, canonical and reciprocal hreflang',
       else assert.equal(href, undefined);
     }
     assert.equal($('link[hreflang="x-default"]').attr('href'), urlFor('de', page));
-    const other = languages.find((code) => code !== lang);
-    assert.equal($('a.language').attr('href'), pathFor(other, hasPage(other, page) ? page : ''));
+    const choices = $('details.language-picker .language-options a');
+    assert.equal(choices.length, 12);
+    assert.equal(choices.filter('[aria-current="true"]').attr('lang'), lang);
+    assert.equal(choices.filter('[aria-current="true"]').length, 1);
+    for (const code of languages) {
+      const option = choices.filter(`[lang="${code}"]`);
+      assert.equal(option.text().trim(), appLocales.names[code]);
+      assert.equal(option.attr('hreflang'), code);
+      assert.equal(option.attr('href'), pathFor(code, page));
+    }
     assert.equal($('h1').length, 1);
     assert.equal($('main#main').length, 1);
-    assert.ok($('title').text().length > 10);
-    assert.ok($('meta[name="description"]').attr('content').length > 20);
+    assert.ok($('title').text().trim());
+    assert.ok($('meta[name="description"]').attr('content')?.trim());
   }
 });
 test('root defaults to German without client-side script or forced redirect', async () => {
@@ -105,6 +138,21 @@ test('root defaults to German without client-side script or forced redirect', as
     `${locales.de.heroTitle}${locales.de.heroAccent}${locales.de.heroEnd}`,
   );
   assert.equal($('meta[http-equiv="refresh"]').length, 0);
+});
+test('localized error pages link to all home pages and are excluded from indexing', async () => {
+  for (const lang of languages) {
+    const $ = load(await readFile(resolve(out, lang, '404', 'index.html'), 'utf8'));
+    assert.equal($('html').attr('lang'), lang);
+    assert.equal($('h1').text(), locales[lang].notFoundTitle);
+    assert.equal($('meta[name="robots"]').attr('content'), 'noindex');
+    assert.equal($('link[rel="alternate"], link[rel="canonical"]').length, 0);
+    assert.deepEqual(
+      $('.error-languages a')
+        .map((_, a) => $(a).attr('href'))
+        .get(),
+      languages.map((code) => pathFor(code)),
+    );
+  }
 });
 test('homepages omit the removed captions and full-size image links', () => {
   const removed = [
@@ -252,7 +300,7 @@ test('theme toggle sits beside the language switch and stores a local choice', a
     const actions = $('.header-actions');
     assert.equal(actions.length, 1);
     const button = actions.find('button.theme-toggle');
-    const language = actions.find('a.language');
+    const language = actions.find('summary.language');
     assert.equal(button.attr('type'), 'button');
     assert.equal(button.attr('aria-label'), locales[lang].themeToggle);
     assert.equal(button.attr('title'), locales[lang].themeToggle);
@@ -260,7 +308,8 @@ test('theme toggle sits beside the language switch and stores a local choice', a
     assert.equal(button.find('svg[data-icon="lucide:moon"]').attr('aria-hidden'), 'true');
     assert.equal(button.find('svg').length, 2);
     assert.ok(actions.html().indexOf('theme-toggle') < actions.html().indexOf('class="language"'));
-    assert.equal(language.attr('aria-label'), locales[lang].switchLabel);
+    assert.equal(language.find('.sr-only').text(), `${locales[lang].switchLabel}: `);
+    assert.equal(language.attr('title'), locales[lang].switchLabel);
     assert.equal($('meta[name="color-scheme"]').attr('content'), 'light dark');
   }
   for (const file of ['index.html', '404.html']) {
@@ -375,7 +424,13 @@ test('privacy page states shared duties once and keeps website and app sections 
     assert.equal($('.legal-notice').length, 0);
     assert.equal($('main .small').text(), legal[lang][page].updated);
     assert.equal($('main').text().includes('Die deutsche Fassung ist maßgeblich'), false);
-    assert.equal($('main').text().includes('The German version is authoritative'), false);
+    const germanVersion = $('main .legal-version a');
+    assert.equal(germanVersion.length, lang === 'de' ? 0 : 1);
+    if (lang !== 'de') {
+      assert.equal(germanVersion.attr('href'), pathFor('de', page));
+      assert.equal(germanVersion.attr('hreflang'), 'de');
+      assert.equal(germanVersion.text().trim(), legal[lang][page].note ?? germanVersionLinks[lang]);
+    }
     assert.equal($('main').text().includes('Diese Erklärung gilt für diese Website'), false);
     assert.equal($('main').text().includes('This notice covers this website'), false);
     assert.equal($('nav.legal-toc, main nav, a.back-link').length, 0);
@@ -383,8 +438,12 @@ test('privacy page states shared duties once and keeps website and app sections 
     assert.equal($('body').text().includes('Back to the product page'), false);
     assert.ok($('main').text().includes(site.email));
     assert.ok($('main').text().includes('Jan Siems'));
+    assert.equal($('main section').length, legal.de[page].sections.length);
+    if (page === 'privacy') {
+      assert.equal($('main #app, main #website').length, 2);
+    }
   }
-  for (const lang of languages) {
+  for (const lang of originalLanguages) {
     const page = pages.find((item) => item.lang === lang && item.page === 'privacy');
     const website = page.$('#website').parent().text();
     const app = page.$('#app').parent().text();
@@ -482,6 +541,26 @@ test('privacy page states shared duties once and keeps website and app sections 
     );
   }
 });
+test('new legal translations preserve the German source links with localized destinations', () => {
+  const links = ($) =>
+    $('main section a')
+      .map((_, a) => $(a).attr('href'))
+      .get()
+      .sort();
+  for (const kind of legalPages) {
+    const source = pages.find((item) => item.lang === 'de' && item.page === kind).$;
+    for (const lang of languages.filter((code) => !originalLanguages.includes(code))) {
+      const expected = links(source).map((href) => {
+        if (href === pathFor('de', 'privacy')) return pathFor(lang, 'privacy');
+        if (href === pathFor('de', 'imprint')) return pathFor(lang, 'imprint');
+        if (href === `${pathFor('de')}#plans`) return `${pathFor(lang)}#plans`;
+        return href;
+      });
+      const { $ } = pages.find((item) => item.lang === lang && item.page === kind);
+      assert.deepEqual(links($), expected.sort(), `${lang}/${kind}`);
+    }
+  }
+});
 test('every visible contact email is a mailto link', () => {
   const email = site.email;
   for (const { $ } of pages) {
@@ -525,7 +604,7 @@ test('privacy pages link a stable deletion section and describe device backup', 
       cancel: 'does not cancel the subscription',
     },
   };
-  for (const lang of languages) {
+  for (const lang of originalLanguages) {
     const page = pages.find((item) => item.lang === lang && item.page === 'privacy');
     const expected = copy[lang];
     const app = page.$('#app').parent();
@@ -598,7 +677,7 @@ test('imprint pages show the final provider notice in both languages', () => {
       updated: 'As of: October 2026',
     },
   };
-  for (const lang of languages) {
+  for (const lang of originalLanguages) {
     const $ = pages.find((page) => page.lang === lang && page.page === 'imprint').$;
     const expected = copy[lang];
     assert.equal($('h1').text(), expected.title);
@@ -639,7 +718,7 @@ test('imprint pages show no VAT ID', async () => {
   }
 });
 test('footer shows privacy, imprint and terms outside the main navigation', () => {
-  for (const { lang, page, $ } of pages) {
+  for (const { lang, $ } of pages) {
     const expectedHrefs = [
       pathFor(lang, 'privacy'),
       pathFor(lang, 'imprint'),
@@ -670,16 +749,6 @@ test('footer shows privacy, imprint and terms outside the main navigation', () =
       0,
     );
     assert.equal($('footer a[href^="mailto:"]').length, 0);
-    const other = languages.find((code) => code !== lang);
-    assert.equal($('a.language').text().replace(/\s+/g, ' ').trim(), lang.toUpperCase());
-    assert.equal($('a.language').attr('href'), pathFor(other, hasPage(other, page) ? page : ''));
-    assert.equal($('a.language').attr('aria-label'), locales[lang].switchLabel);
-    assert.equal($('a.language').attr('title'), locales[lang].switchLabel);
-    assert.equal($('a.language svg').attr('aria-hidden'), 'true');
-    assert.equal(
-      $('a.language svg').attr('data-icon'),
-      lang === 'de' ? 'circle-flags:de' : 'circle-flags:gb',
-    );
     const footerHtml = $('footer p.small').html();
     assert.ok(footerHtml.includes(locales[lang].footerBefore));
     assert.ok(
@@ -731,8 +800,12 @@ test('old privacy and imprint URLs redirect to the localized pages', async () =>
         );
       }
       assert.equal($('link[hreflang]').length, 0);
-      const other = languages.find((code) => code !== lang);
-      assert.equal($('a.language').attr('href'), redirectTo(other, redirect));
+      for (const code of languages) {
+        assert.equal(
+          $(`.language-options a[lang="${code}"]`).attr('href'),
+          redirectTo(code, redirect),
+        );
+      }
       if (redirect.hash) {
         const destination = load(
           await readFile(resolve(out, lang, slugFor(lang, redirect.page), 'index.html'), 'utf8'),
@@ -754,7 +827,7 @@ test('every page links all legal routes and accessible main content', () => {
     assert.equal($('table th:not([scope])').length, 0);
   }
 });
-test('manual pages follow the published app flow in both languages', () => {
+test('manual pages follow the published app flow in every language', () => {
   for (const { lang, $ } of pages.filter((item) => item.page === 'manual')) {
     assert.equal($('h1').text(), locales[lang].manualTitle);
     assert.equal($('p.lead').text(), locales[lang].manualLead);
@@ -840,7 +913,7 @@ test('terms pages pair German and English and keep the German store URL', async 
     german.$('link[hreflang="en"]').attr('href'),
     'https://offlinehandwerk.de/en/terms/',
   );
-  assert.equal(german.$('a.language').attr('href'), '/en/terms/');
+  assert.equal(german.$('.language-options a[lang="en"]').attr('href'), '/en/terms/');
   assert.ok(text.includes('Jan Siems, Hintergasse 28, 67308 Bubenheim, Deutschland'));
   assert.equal(german.$('a[href="tel:+4917684328001"]').length >= 1, true);
   assert.ok(text.includes('9,99 € pro Monat'));
@@ -883,7 +956,7 @@ test('terms pages pair German and English and keep the German store URL', async 
     'https://offlinehandwerk.de/en/terms/',
   );
   assert.equal(english.$('link[hreflang="de"]').attr('href'), 'https://offlinehandwerk.de/de/agb/');
-  assert.equal(english.$('a.language').attr('href'), '/de/agb/');
+  assert.equal(english.$('.language-options a[lang="de"]').attr('href'), '/de/agb/');
   assert.ok(englishText.includes('Jan Siems, Hintergasse 28, 67308 Bubenheim, Germany'));
   assert.ok(englishText.includes('€9.99 per month'));
   assert.ok(englishText.includes('€109.99 per year'));
@@ -962,7 +1035,7 @@ test('privacy pages describe RevenueCat analytics, shared web mode and retention
       ],
     },
   };
-  for (const lang of languages) {
+  for (const lang of originalLanguages) {
     const expected = copy[lang];
     const page = pages.find((item) => item.lang === lang && item.page === 'privacy');
     const app = page.$('#app').parent();

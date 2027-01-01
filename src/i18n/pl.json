@@ -1,0 +1,162 @@
+{
+  "language": "Polski",
+  "metaTitle": "OfflineHandwerk – Twoje rzemiosło. Twoje ceny. Twoje dane.",
+  "metaDescription": "Kalkulacje dla Twojej firmy usługowej. Lokalne dane, przejrzyste ceny i pliki PDF dla klientów. Bez reklam i śledzenia Twojej pracy.",
+  "skip": "Przejdź do treści",
+  "navLabel": "Główna nawigacja",
+  "navConcept": "Założenia",
+  "navFeatures": "Funkcje",
+  "navPlans": "Pakiety",
+  "navManual": "Instrukcja",
+  "navDownload": "Przejdź do aplikacji",
+  "switchLabel": "Wybierz język",
+  "themeToggle": "Przełącz motyw jasny lub ciemny",
+  "heroEyebrow": "Na następne zlecenie",
+  "heroTitle": "Twoje rzemiosło.",
+  "heroAccent": "Twoje ceny.",
+  "heroEnd": "Twoje dane.",
+  "heroBody": "Oblicz koszty pracy i materiałów. Utwórz plik PDF dla klienta. Przechowuj dane firmy na własnym urządzeniu.",
+  "screenshotAlt": "Ekran główny OfflineHandwerk w trybie ciemnym z danymi podstawowymi, kalkulacjami i ustawieniami",
+  "screenshotSecondAlt": "Lista kalkulacji OfflineHandwerk z przykładem modernizacji łazienki",
+  "conceptEyebrow": "Local First",
+  "conceptTitle": "Twój biznes, a nie nasza baza danych.",
+  "conceptBody": "Kalkulacje, klienci, dane operacyjne i logo pozostają lokalne na Twoim urządzeniu. nie otrzymujemy tego treści ani nie przechowujemy ich na naszych serwerach.",
+  "conceptItems": [
+    {
+      "title": "Lokalne prace",
+      "body": "Twój zebrany treść znajduje się w lokalnej bazie danych aplikacji. Twoja praca nie zostanie przekazana do OfflineHandwerk."
+    },
+    {
+      "title": "Bez reklamy",
+      "body": "Nie ma bannerów reklamowych, nie ma analizy Twojej pracy, nie ma profili użytkowania."
+    },
+    {
+      "title": "Utrzymujesz odpowiedzialność",
+      "body": "Jeśli urządzenie zostanie utracone lub dane lokalne aplikacji zostaną usunięte, nie będziemy mogli je odzyskać. zabezpiecz swoje dane i przechowuj eksport sam."
+    }
+  ],
+  "featuresEyebrow": "Od zamówienia do PDF",
+  "featuresTitle": "Mniej ścieżek. więcej informacji.",
+  "featureSteps": [
+    {
+      "title": "Przygotowanie kamieni",
+      "body": "Zadbaj o klientów, pracowników, materiały i usługi. Zapisz swoje ceny, stawki podatkowe i dodatki."
+    },
+    {
+      "title": "Czyste obliczenia",
+      "body": "Zestaw czas pracy i materiał na zamówienie. Utrzymaj netto, podatek i łączną kwotę."
+    },
+    {
+      "title": "Przekazywanie wyników",
+      "body": "Z Premium eksportujesz bez znaku wody i udostępniasz, wysyłasz lub drukujesz plik za pomocą funkcji urządzenia."
+    }
+  ],
+  "plansEyebrow": "Free i Premium",
+  "plansTitle": "Zacznij mały. rozszerz, jeśli pasuje.",
+  "plansBody": "Free do wejścia. Premium dla codziennego użytku. Twoje treści pozostają lokalne w każdym opakowaniu.",
+  "freeName": "Free",
+  "premiumName": "Premium",
+  "freePrice": "bezpłatnie",
+  "freeDescription": "Podstawy do poznania.",
+  "premiumDescription": "Premium dla Twoich kalkulacji i plików PDF, a także kopii zapasowej i odzyskiwania.",
+  "premiumMonthly": "9,99 € miesięcznie",
+  "premiumYearly": "109,99 € rocznie (1 miesiąc gratis)",
+  "tableCaption": "Funkcje i granice aplikacji mobilnej w porównaniu",
+  "tableFeature": "Funkcja",
+  "included": "Dostępna",
+  "notIncluded": "Niedostępna",
+  "unlimited": "Bez limitu",
+  "limited": "Do {count}",
+  "features": {
+    "calculations": "Zapisane kalkulacje",
+    "customers": "Klienci",
+    "employees": "Pracownicy",
+    "materials": "Materiały",
+    "services": "osiągnięcia",
+    "taxes": "stawki podatkowe",
+    "surcharges": "Dodatki",
+    "canPreviewPdf": "Zobacz klient PDF",
+    "canExportWithoutWatermark": "Eksportowanie PDF bez znaku wody",
+    "canUseLogo": "własne logo w PDF",
+    "canUseTemplates": "Wzorce pozycji",
+    "canCreateInternalPdf": "wewnętrzne PDF",
+    "canSendOfficeEmail": "Wyślij PDF do biura",
+    "canBackupRestore": "Backup i odzyskiwanie"
+  },
+  "footnoteUnlimited": "* 1 ∞ = nieograniczony",
+  "footnoteBackup": "*2 Bez funkcji kopii zapasowej w aplikacji nie można utworzyć pełnej lokalnej bazy danych. Eksport PDF nie zastępuje kopii zapasowej bazy danych.",
+  "downloadEyebrow": "Android i iOS",
+  "downloadTitle": "Twoja kolejna misja czeka.",
+  "downloadComingSoon": "Masz pytania lub chcesz dowiedzieć się więcej? Napisz do mnie na info@offlinehandwerk.de",
+  "downloadBody": "Po dostępności aplikacji znajdziesz tutaj bezpośrednie linki do pobrania.",
+  "googlePlay": "Google Play",
+  "appStore": "App Store",
+  "storePending": "Wciąż nie dostępny · Miejsca",
+  "downloadNote": "Brak aktywnych linków do sklepu ani kodów QR z celami posiadaczy miejsca.",
+  "footerClaim": "Oto Twoje rzemiosło, Twoje ceny i Twoje dane.",
+  "footerLegal": "Informacje prawne",
+  "privacy": "Prywatność",
+  "imprint": "Informacje prawne",
+  "terms": "Regulamin",
+  "contact": "Kontakt",
+  "footerBefore": "Zrobione z ❤️ w",
+  "footerAfter": "",
+  "footerFlag": "Niemczech",
+  "manualTitle": "Instrukcja",
+  "manualLead": "OfflineHandwerk działa na Twoim urządzeniu. Twoje dane robocze pozostają na nim.",
+  "manualSections": [
+    {
+      "title": "Pierwsze kroki",
+      "steps": [
+        "Przy pierwszym uruchomieniu aplikacja wyjaśnia, że Twoje dane pozostają lokalne i nie oceniają Twojej pracy.",
+        "Zapisz nazwę firmy pod dane pochodzenia, firmę. bez nazwy firmy nie można eksportować PDF.",
+        "Za pośrednictwem strony głównej można uzyskać dane źródłowe, obliczenia i ustawienia."
+      ]
+    },
+    {
+      "title": "Klienci, materiały i usługi",
+      "steps": [
+        "Pod źródłem danych opiekujesz się klientami, a także kamieniami budowlanymi na materiały, usługi, pracownicy, stawki podatkowe i dodatki.",
+        "Klient wymaga nazwy lub firmy. wszystkie dodatkowe informacje są opcjonalne.",
+        "Bez Premium limity strony produktu: do 5 klientów, 5 pracowników, 25 materiałów, 25 usług, 3 stawki podatkowe i 3 dodatki. archiwizowane klienci i obliczenia liczą. istniejące wpisy pozostają edytowane."
+      ]
+    },
+    {
+      "title": "Tworzenie kalkulacji",
+      "steps": [
+        "Naciśnij „Teraz obliczyć” w kalkulacjach lub rozpocznij bezpośrednio od klienta.",
+        "Wybierz klienta lub pobierz nowy. uzupełnij usługi, materiały, pracowników, dodatki, zniżki i podatki.",
+        "Sprawdź netto, podatek i całkowitą kwotę i przechowuj kalkulację.",
+        "Możesz wyszukać, edytować i archiwizować przechowywane obliczenia. bez Premium istnieje do 5, w tym bardziej archiwizowane."
+      ]
+    },
+    {
+      "title": "Eksportowanie i udostępnianie PDF",
+      "steps": [
+        "Otwórz „Klient PDF” w kalkulacji i sprawdź prognozę. w Free nosi znak wody.",
+        "Z Premium eksportujesz bez znaków wodnych, umieszczasz własne logo, używasz szablonów pozycji i możesz utworzyć wewnętrzny PDF lub wysłać go do biura.",
+        "Udostępnianie, drukowanie lub e-mail przekazuje plik do wybranego programu. nie otrzymujemy go."
+      ]
+    },
+    {
+      "title": "Backup i odzyskiwanie",
+      "steps": [
+        "Kopia zapasowa i odzyskiwanie jest zawarte w Premium. bez tej funkcji nie można utworzyć pełnej lokalnej bazy danych. Eksport PDF nie zastępuje kopii zapasowej.",
+        "Eksport generuje niezakryte plik JSON. w menu udostępniania wybierz miejsce przechowywania. nie pobieramy pliku.",
+        "Podczas importu możesz gromadzić lub zastąpić dane lokalne. zastąpić usuwa aktualne lokalne obliczenia, kamienie i ustawienia i zapytać wcześniej.",
+        "Jeśli urządzenie zostanie utracone lub usuniesz dane aplikacji, nie będziemy mogli je odzyskać."
+      ]
+    },
+    {
+      "title": "Premium Uwolnienie",
+      "steps": [
+        "Premium Wzmacnia granice Free i wyłącza funkcje PDF i zapasów wymienionych powyżej.",
+        "Na stronie produktu znajdują się 9,99 € / miesiąc i 109,99 € / rok (1 miesiąc za darmo).",
+        "Zakup odbywa się w aplikacji za pośrednictwem Apple App Store lub Google Play, nie na tej stronie internetowej. „Premium zobacz” otwiera pakiety.",
+        "Apple lub Google przetwarza płatność.W celu uwalniania RevenueCat przetwarza pseudonimową identyfikację i dane zakupowe, a nie Twoje obliczenia lub dane klientów."
+      ]
+    }
+  ],
+  "notFoundTitle": "Ta strona nie istnieje.",
+  "notFoundBody": "Wybierz stronę produktu w swoim języku."
+}

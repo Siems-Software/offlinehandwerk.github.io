@@ -28,7 +28,7 @@ test('the contact address becomes one mailto link and an existing mailto is not 
   const tel = renderLegalText('[+49 176 84328001](tel:+4917684328001)');
   assert.equal(tel, '<a href="tel:+4917684328001">+49 176 84328001</a>');
 });
-test('legal links allow listed privacy policies and in-page anchors only', () => {
+test('legal links allow only trusted policy hosts, localized routes and in-page anchors', () => {
   assert.equal(
     renderLegalText('[RevenueCat](https://www.revenuecat.com/privacy-policy)'),
     '<a href="https://www.revenuecat.com/privacy-policy">RevenueCat</a>',
@@ -54,6 +54,10 @@ test('legal links allow listed privacy policies and in-page anchors only', () =>
     renderLegalText('[<script>](https://www.revenuecat.com/privacy-policy)'),
     '<a href="https://www.revenuecat.com/privacy-policy">&lt;script&gt;</a>',
   );
+  assert.equal(
+    renderLegalText('[プライバシー](/ja/privacy/#app)'),
+    '<a href="/ja/privacy/#app">プライバシー</a>',
+  );
   for (const sample of [
     '[x](https://evil.example/privacy)',
     '[x](javascript:alert(1))',
@@ -61,6 +65,8 @@ test('legal links allow listed privacy policies and in-page anchors only', () =>
     '[x](https://www.revenuecat.com.evil.example/privacy)',
     '[x](/de/impressum)',
     '[x](/en/../privacy/)',
+    '[x](/xx/privacy/)',
+    '[x](/ja/missing/)',
     '[x](//evil.example/)',
   ]) {
     const html = renderLegalText(sample);

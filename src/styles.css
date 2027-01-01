@@ -27,7 +27,9 @@ a:hover {
   color: var(--actionPrimary);
 }
 a:focus-visible,
-button:focus-visible {
+button:focus-visible,
+summary:focus-visible,
+.language-options:focus-visible {
   outline: 3px solid var(--actionPrimary);
   outline-offset: 5px;
   border-radius: 4px;
@@ -125,8 +127,52 @@ h3 {
   text-decoration: none;
   min-height: 44px;
 }
+.language-picker {
+  position: relative;
+}
 .language {
   padding: 10px 14px;
+  cursor: pointer;
+  list-style: none;
+}
+.language::-webkit-details-marker {
+  display: none;
+}
+.language-options {
+  position: absolute;
+  z-index: 2;
+  inset-inline-end: 0;
+  min-width: max(100%, 10rem);
+  max-height: min(60vh, 23rem);
+  overflow: auto;
+  padding: 6px;
+  margin: 4px 0 0;
+  list-style: none;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+}
+.language-options a {
+  display: flex;
+  align-items: center;
+  min-height: 36px;
+  padding-inline: 8px;
+  text-decoration: none;
+  border-radius: 4px;
+}
+.language-options a:focus-visible {
+  outline-offset: -2px;
+}
+.language-options a[aria-current] {
+  background: var(--surfaceSubtle);
+  font-weight: 700;
+}
+.error-languages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  list-style: none;
+  padding: 0;
 }
 .theme-toggle {
   width: 44px;
@@ -161,7 +207,6 @@ h3 {
   display: none;
 }
 .footer-flag,
-.language-flag,
 .icon {
   display: inline-block;
   width: 1em;

@@ -1,0 +1,162 @@
+{
+  "language": "Nederlands",
+  "metaTitle": "OfflineHandwerk – Jouw vak. Jouw prijzen. Jouw gegevens.",
+  "metaDescription": "Calculaties voor je vakbedrijf. Lokaal opgeslagen gegevens, duidelijke prijzen en pdf’s voor je klanten. Zonder advertenties of monitoring van je werk.",
+  "skip": "Naar inhoud",
+  "navLabel": "Hoofdnavigatie",
+  "navConcept": "Concept",
+  "navFeatures": "Functies",
+  "navPlans": "Pakketten",
+  "navManual": "Handleiding",
+  "navDownload": "Naar de app",
+  "switchLabel": "Taal kiezen",
+  "themeToggle": "Schakelen tussen licht en donker",
+  "heroEyebrow": "Voor je volgende opdracht",
+  "heroTitle": "Jouw vak.",
+  "heroAccent": "Jouw prijzen.",
+  "heroEnd": "Jouw gegevens.",
+  "heroBody": "Bereken arbeids- en materiaalkosten. Maak een pdf voor je klanten. Houd je bedrijfsgegevens op je eigen apparaat.",
+  "screenshotAlt": "Startscherm van OfflineHandwerk in de donkere weergave, met stamgegevens, calculaties en instellingen",
+  "screenshotSecondAlt": "Calculatieoverzicht van OfflineHandwerk met een badkamerrenovatie als voorbeeld",
+  "conceptEyebrow": "Local First",
+  "conceptTitle": "Uw bedrijf, niet onze database.",
+  "conceptBody": "Berekeningen, klanten, operationele gegevens en uw logo blijven lokaal op uw apparaat. We ontvangen deze inhoud niet en slaan ze niet op onze servers.",
+  "conceptItems": [
+    {
+      "title": "Lokale werken",
+      "body": "Uw opgenomen inhoud ligt in de lokale database van de applicatie. uw werk wordt niet overgedragen naar OfflineHandwerk."
+    },
+    {
+      "title": "Zonder reclame",
+      "body": "Geen advertentiebanner, geen analyse van uw werk, geen gebruiksprofiles. u richt zich op uw opdracht."
+    },
+    {
+      "title": "U behoudt de verantwoordelijkheid",
+      "body": "Als het apparaat verloren gaat of de lokale app-gegevens worden verwijderd, kunnen we ze niet herstellen."
+    }
+  ],
+  "featuresEyebrow": "Van opdracht naar PDF",
+  "featuresTitle": "Minder omroepen. meer overzicht.",
+  "featureSteps": [
+    {
+      "title": "bouwstenen voorbereiden",
+      "body": "Zorg voor klanten, medewerkers, materialen en diensten. Vergeet uw prijzen, belastingtarieven en subsidies."
+    },
+    {
+      "title": "Schone berekening",
+      "body": "Plaats werktijd en materiaal samen voor je opdracht. Houd netto, belastingen en totale bedragen in de gaten."
+    },
+    {
+      "title": "Resultaten overgedragen",
+      "body": "Met Premium exporteer je zonder waterteken en deel, stuur of druk je het bestand via de functies van je apparaat."
+    }
+  ],
+  "plansEyebrow": "Free en Premium",
+  "plansTitle": "Begin klein. vergroot als het past.",
+  "plansBody": "Free voor het starten. Premium voor de dagelijkse inzet. uw inhoud blijft lokaal bij elk pakket.",
+  "freeName": "Free",
+  "premiumName": "Premium",
+  "freePrice": "Gratis",
+  "freeDescription": "De basis om te leren kennen.",
+  "premiumDescription": "Premium voor uw berekeningen en PDF's, plus back-up en herstel.",
+  "premiumMonthly": "€ 9,99 per maand",
+  "premiumYearly": "€ 109,99 per jaar (1 maand gratis)",
+  "tableCaption": "Functies en grenzen van de mobiele app vergeleken",
+  "tableFeature": "Functie",
+  "included": "Inbegrepen",
+  "notIncluded": "Niet inbegrepen",
+  "unlimited": "Onbeperkt",
+  "limited": "Tot {count}",
+  "features": {
+    "calculations": "bewaard berekeningen",
+    "customers": "Klanten",
+    "employees": "medewerkers",
+    "materials": "Materialen",
+    "services": "prestaties",
+    "taxes": "belastingtarieven",
+    "surcharges": "Aanvullingen",
+    "canPreviewPdf": "Kunde PDF bekijken",
+    "canExportWithoutWatermark": "PDF zonder waterteken exporteren",
+    "canUseLogo": "Zelf logo in PDF",
+    "canUseTemplates": "Positievormen",
+    "canCreateInternalPdf": "Interne PDF",
+    "canSendOfficeEmail": "PDF naar het kantoor",
+    "canBackupRestore": "Backup & herstel"
+  },
+  "footnoteUnlimited": "* 1 ∞ = Onbeperkt",
+  "footnoteBackup": "*2 Zonder de back-up-functie kunt u geen volledige lokale databasecurity in de app maken. een PDF-export vervangt geen back-up van uw database.",
+  "downloadEyebrow": "Android en iOS",
+  "downloadTitle": "Je volgende opdracht wacht.",
+  "downloadComingSoon": "Vragen of interesse? Mail me op info@offlinehandwerk.de",
+  "downloadBody": "De Store-publicatie wordt voorbereid. zodra de app beschikbaar is, vindt u hier de directe downloadlinks.",
+  "googlePlay": "Google Play",
+  "appStore": "App Store",
+  "storePending": "Nog niet beschikbaar · Plaatshouder",
+  "downloadNote": "Geen actieve winkelverbindingen en geen QR-codes met plaatshoudersdoelen.",
+  "footerClaim": "Hier telt uw ambacht, uw prijzen en uw gegevens.",
+  "footerLegal": "Juridische informatie",
+  "privacy": "Privacy",
+  "imprint": "Colofon",
+  "terms": "Algemene voorwaarden",
+  "contact": "Contact",
+  "footerBefore": "Met ❤️ gemaakt in",
+  "footerAfter": "",
+  "footerFlag": "Duitsland",
+  "manualTitle": "Handleiding",
+  "manualLead": "OfflineHandwerk draait op je apparaat. Je werkgegevens blijven daar.",
+  "manualSections": [
+    {
+      "title": "Eerste stappen",
+      "steps": [
+        "Bij de eerste start verklaart de app dat uw gegevens lokaal blijven en dat ze uw werk niet evalueren.",
+        "Vergeet de naam van het bedrijf onder de oorspronkelijke gegevens, bedrijf. zonder naam van het bedrijf kan geen PDF worden uitgevoerd.",
+        "Via de startpagina kunt u oorspronkelijke gegevens, berekeningen en instellingen bereiken."
+      ]
+    },
+    {
+      "title": "Klanten, materialen en diensten",
+      "steps": [
+        "Onder de oorspronkelijke gegevens zorg je voor klanten en bouwstenen voor materialen, diensten, medewerkers, belastingtarieven en toeslagen.",
+        "Bij de klant is de naam of het bedrijf vereist.Alle aanvullende gegevens zijn optioneel.",
+        "Zonder Premium gelden de grenzen van de productpagina: tot 5 klanten, 5 medewerkers, 25 materialen, 25 prestaties, 3 belastingtarieven en 3 bijdragen. gearchiveerde klanten en berekeningen zijn met. bestaande inschrijvingen blijven bewerkt."
+      ]
+    },
+    {
+      "title": "Berekening maken",
+      "steps": [
+        "Druk op \"Nu berekenen\" onder de berekeningen, of begin direct met een klant.",
+        "Kies een klant of neem een nieuwe. aanvullende diensten, materiaal, personeel, bijdragen, korting en belastingen.",
+        "Controleer netto, belastingen en het totale bedrag en bewaar de berekening.",
+        "Opgeslagen berekeningen kunt u zoeken, bewerken en archiveren. zonder Premium zijn er tot 5, inclusief meer gearchiveerd."
+      ]
+    },
+    {
+      "title": "PDF exporteren en delen",
+      "steps": [
+        "Open \"PDF-client\" in de berekening en controleer de voorspelling. in Free draagt het een waterteken.",
+        "Met Premium kunt u zonder waterteken exporteren, een eigen logo instellen, locatievormen gebruiken en een interne PDF maken of naar het kantoor sturen.",
+        "Deel, druk of e-mail overdraagt de bestand naar het programma dat u kiest."
+      ]
+    },
+    {
+      "title": "Backup en herstel",
+      "steps": [
+        "Backup en herstel zijn opgenomen in Premium. zonder deze functie kunt u geen volledige lokale databasecurity maken. Een PDF-export vervangt geen backup.",
+        "De uitvoer genereert een niet-encrypt JSON-bestand. in het delen menu selecteert u de locatie van de opslag. we laden de bestand niet op.",
+        "Bij import kunt u de lokale gegevens samenvoegen of vervangen. vervanging verwijdert de huidige lokale berekeningen, bouwstenen en instellingen en vraagt vooraf.",
+        "Als het apparaat verloren gaat of u de app-gegevens verwijdert, kunnen we ze niet herstellen."
+      ]
+    },
+    {
+      "title": "Premium Verwijder het",
+      "steps": [
+        "Premium verhoogt de Free-grens en schakelt de bovenstaande PDF- en back-upfuncties vrij.",
+        "Op de productpagina staan 9,99 € / maand en 109,99 € / jaar (1 maand gratis).",
+        "De aankoop loopt in de app via de Apple App Store of Google Play, niet op deze website. „Premium bekijken” opent de pakketten.",
+        "Apple of Google verwerkt de betaling. Voor het vrijgeven RevenueCat verwerkt een pseudonieme identificatie en aankoopgegevens, niet uw berekeningen of klantgegevens."
+      ]
+    }
+  ],
+  "notFoundTitle": "Deze pagina bestaat niet.",
+  "notFoundBody": "Kies de productpagina in jouw taal."
+}

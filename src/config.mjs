@@ -1,3 +1,5 @@
+import appLocales from './i18n/app-locales.json' with { type: 'json' };
+
 export const site = {
   name: 'OfflineHandwerk',
   origin: 'https://offlinehandwerk.de',
@@ -6,15 +8,20 @@ export const site = {
 };
 // Store buttons stay in the page source. Flip this when the listings are live.
 export const storesEnabled = false;
-export const languages = ['de', 'en'];
-// Both locales stay prefixed: /de/ and /en/. Slugs differ by language.
+export const languages = appLocales.codes;
+// All localized routes use a language prefix, including German.
 export const prefixDefaultLocale = true;
 export const legalPages = ['privacy', 'imprint', 'terms'];
 export const guidePages = ['manual'];
-export const slugs = {
-  de: { privacy: 'datenschutz', imprint: 'impressum', terms: 'agb', manual: 'anleitung' },
-  en: { privacy: 'privacy', imprint: 'imprint', terms: 'terms', manual: 'manual' },
-};
+const defaultSlugs = { privacy: 'privacy', imprint: 'imprint', terms: 'terms', manual: 'manual' };
+const slugs = Object.fromEntries(
+  languages.map((lang) => [
+    lang,
+    lang === 'de'
+      ? { privacy: 'datenschutz', imprint: 'impressum', terms: 'agb', manual: 'anleitung' }
+      : defaultSlugs,
+  ]),
+);
 export const slugFor = (lang, page) => slugs[lang][page];
 export const hasPage = (lang, page) => page === '' || Object.hasOwn(slugs[lang], page);
 export const routablePages = (lang) => {
@@ -28,8 +35,8 @@ export const urlFor = (lang, page = '') => `${site.origin}${pathFor(lang, page)}
 export const legacyRedirects = [
   { from: 'privacy', page: 'privacy', langs: ['de'] },
   { from: 'imprint', page: 'imprint', langs: ['de'] },
-  { from: 'privacy-app', page: 'privacy', hash: 'app' },
-  { from: 'privacy-website', page: 'privacy', hash: 'website' },
+  { from: 'privacy-app', page: 'privacy', hash: 'app', langs: ['de', 'en'] },
+  { from: 'privacy-website', page: 'privacy', hash: 'website', langs: ['de', 'en'] },
 ];
 export const redirectsFor = (lang) =>
   legacyRedirects.filter((item) => !item.langs || item.langs.includes(lang));

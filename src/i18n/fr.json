@@ -1,0 +1,162 @@
+{
+  "language": "Français",
+  "metaTitle": "OfflineHandwerk – Votre métier. Vos prix. Vos données.",
+  "metaDescription": "Chiffrez les travaux de votre entreprise artisanale. Données stockées sur votre appareil, prix clairs et PDF pour vos clients. Sans publicité ni suivi de votre travail.",
+  "skip": "Aller au contenu",
+  "navLabel": "Navigation principale",
+  "navConcept": "Concept",
+  "navFeatures": "Fonctionnalités",
+  "navPlans": "Offres",
+  "navManual": "Guide",
+  "navDownload": "Vers l’application",
+  "switchLabel": "Choisir la langue",
+  "themeToggle": "Alterner entre le thème clair et le thème sombre",
+  "heroEyebrow": "Pour votre prochain chantier",
+  "heroTitle": "Votre métier.",
+  "heroAccent": "Vos prix.",
+  "heroEnd": "Vos données.",
+  "heroBody": "Chiffrez la main-d’œuvre et les matériaux. Créez un PDF pour vos clients. Gardez les données de votre entreprise sur votre appareil.",
+  "screenshotAlt": "Écran d’accueil d’OfflineHandwerk en mode sombre, avec les données de référence, les chiffrages et les paramètres",
+  "screenshotSecondAlt": "Liste des chiffrages dans OfflineHandwerk avec un exemple de rénovation de salle de bains",
+  "conceptEyebrow": "Local First",
+  "conceptTitle": "Votre entreprise, pas notre base de données.",
+  "conceptBody": "Les calculs, les clients, les données d'exploitation et votre logo restent locaux sur votre appareil. Nous ne recevons pas ce contenu et ne le stockons pas sur nos serveurs.",
+  "conceptItems": [
+    {
+      "title": "Travail local",
+      "body": "Votre contenu collecté est dans la base de données locale de l'application. votre travail ne sera pas transmis à OfflineHandwerk."
+    },
+    {
+      "title": "Sans publicité",
+      "body": "Aucun banner publicitaire, aucune analyse de votre travail, aucun profil d'utilisation."
+    },
+    {
+      "title": "Vous conservez la responsabilité",
+      "body": "Si l'appareil est perdu ou les données de l'application locale sont supprimées, nous ne pouvons pas les récupérer."
+    }
+  ],
+  "featuresEyebrow": "De la mission à PDF",
+  "featuresTitle": "Moins de trajets, plus de vues.",
+  "featureSteps": [
+    {
+      "title": "Préparer les pierres",
+      "body": "Prendre soin des clients, des employés, des matériaux et des services. Gardez vos prix, taxes et suppléments."
+    },
+    {
+      "title": "Calculer propre",
+      "body": "Mettez le temps de travail et les matériaux pour votre commande ensemble. Gardez en compte le net, l'impôt et le montant total."
+    },
+    {
+      "title": "Résultat diffusé",
+      "body": "Consultez le PDF client. Avec Premium, vous exportez sans signe d'eau et partagez, envoyez ou imprimez le fichier via les fonctionnalités de votre appareil."
+    }
+  ],
+  "plansEyebrow": "Free et Premium",
+  "plansTitle": "Démarrer petit. Élargir si cela convient.",
+  "plansBody": "Free pour le début. Premium pour l'utilisation quotidienne. votre contenu demeure local sur chaque colis.",
+  "freeName": "Free",
+  "premiumName": "Premium",
+  "freePrice": "Gratuit",
+  "freeDescription": "Les bases pour se connaître.",
+  "premiumDescription": "Premium pour vos calculs et PDF, plus sauvegarde et récupération.",
+  "premiumMonthly": "9,99 € par mois",
+  "premiumYearly": "109,99 € par an (1 mois offert)",
+  "tableCaption": "Caractéristiques et limites de l'application mobile par rapport",
+  "tableFeature": "Fonctionnalité",
+  "included": "Inclus",
+  "notIncluded": "Non inclus",
+  "unlimited": "Illimité",
+  "limited": "Jusqu’à {count}",
+  "features": {
+    "calculations": "Calculations stockées",
+    "customers": "clients",
+    "employees": "Les employés",
+    "materials": "Matériaux",
+    "services": "Les prestations",
+    "taxes": "Les taux fiscaux",
+    "surcharges": "suppléments",
+    "canPreviewPdf": "Voir le client PDF",
+    "canExportWithoutWatermark": "Exporter PDF sans signe d'eau",
+    "canUseLogo": "Son propre logo en PDF",
+    "canUseTemplates": "Modèles de position",
+    "canCreateInternalPdf": "Internes PDF",
+    "canSendOfficeEmail": "Envoyer PDF à l'Office",
+    "canBackupRestore": "Backup et récupération"
+  },
+  "footnoteUnlimited": "* 1 ∞ = illimité",
+  "footnoteBackup": "*2 Sans la fonction de sauvegarde, vous ne pouvez pas créer une sauvegarde locale complète dans l'application. un exportateur PDF ne remplacera pas la sauvegarde de votre base de données.",
+  "downloadEyebrow": "Android et iOS",
+  "downloadTitle": "Votre prochaine mission attend.",
+  "downloadComingSoon": "Des questions ou envie d’en savoir plus ? Écrivez-moi à info@offlinehandwerk.de",
+  "downloadBody": "La publication de la boutique est prête. Une fois que l'application est disponible, vous trouverez ici les liens de téléchargement directs.",
+  "googlePlay": "Google Play",
+  "appStore": "App Store",
+  "storePending": "Pas encore disponible · Lieu de place",
+  "downloadNote": "Pas de liens en boutique actifs et pas de codes QR avec des objectifs de propriétaire.",
+  "footerClaim": "Ici compte votre art, vos prix et vos données.",
+  "footerLegal": "Informations légales",
+  "privacy": "Protection des données",
+  "imprint": "Mentions légales",
+  "terms": "Conditions générales",
+  "contact": "Contact",
+  "footerBefore": "Fait avec ❤️ en",
+  "footerAfter": "",
+  "footerFlag": "Allemagne",
+  "manualTitle": "Guide",
+  "manualLead": "OfflineHandwerk fonctionne sur votre appareil. Vos données de travail y restent.",
+  "manualSections": [
+    {
+      "title": "Premiers pas",
+      "steps": [
+        "Au début, l'application explique que vos données restent locales et qu'elles ne font pas valoir votre travail.",
+        "Gardez le nom de l'entreprise dans les données d'origine, la société. Sans le nom de l'entreprise, il n'y a pas de PDF à exporter.",
+        "Par le biais de la page d'accueil, vous obtenez des données d'origine, des calculs et des paramètres."
+      ]
+    },
+    {
+      "title": "Clients, matériaux et services",
+      "steps": [
+        "Parmi les données d'origine, vous traitez des clients ainsi que des pierres de construction pour les matériaux, prestations, employés, taxes et suppléments.",
+        "Le client a besoin du nom ou de l'entreprise.Toutes les autres informations sont facultatives.",
+        "Sans Premium, les limites de la page du produit s'appliquent : jusqu'à 5 clients, 5 employés, 25 matériaux, 25 prestations, 3 taxes et 3 suppléments."
+      ]
+    },
+    {
+      "title": "Créer un calcul",
+      "steps": [
+        "Cliquez sur « Calculer maintenant » dans les calculs, ou commencez directement avec un client.",
+        "Choisissez un client ou recueillez un nouveau. compléter les services, les matériaux, les employés, les suppléments, les réductions et les impôts.",
+        "Vérifiez le net, les impôts et la somme totale et sauvegardez le calcul.",
+        "Vous pouvez rechercher, éditer et archiver les calculs stockés. Sans Premium il y a jusqu'à 5, y compris plus archivés."
+      ]
+    },
+    {
+      "title": "PDF Exporter et partager",
+      "steps": [
+        "Ouvrez « client PDF » dans le calcul et vérifiez la prévision. Dans Free il porte un signe d'eau.",
+        "Avec Premium, vous exportez sans signe d’eau, mettez votre propre logo, utilisez des modèles de position et créez un PDF interne ou envoyez-le à l’office.",
+        "Partager, imprimer ou e-mail envoie le fichier au programme que vous avez choisi. nous ne les recevons pas."
+      ]
+    },
+    {
+      "title": "Backup et récupération",
+      "steps": [
+        "La sauvegarde et la récupération sont inclus dans Premium. Sans cette fonctionnalité, vous ne pouvez pas créer une sauvegarde locale complète. Une exportation PDF ne remplacera pas la sauvegarde.",
+        "L'exportation crée un fichier JSON non crypté. Dans le menu partage, vous sélectionnez l'emplacement. Nous ne chargons pas le fichier.",
+        "Lors de l'importation, vous pouvez réunir ou remplacer les données locales. remplacer supprime les calculs locaux actuels, les pierres et les paramètres et demande d'avance.",
+        "Si votre appareil est perdu ou si vous effacez les données de l'application, nous ne pouvons pas les restaurer."
+      ]
+    },
+    {
+      "title": "Premium Éliminer",
+      "steps": [
+        "Premium Augmente les limites Free et libère les fonctions PDF et de sauvegarde mentionnées ci-dessus.",
+        "Sur la page du produit sont 9,99 € / mois et 109,99 € / année (1 mois gratuit).",
+        "L'achat se déroule dans l'application via Apple App Store ou Google Play, pas sur ce site. «Premium voir » ouvre les paquets.",
+        "Apple ou Google traite le paiement. Pour la libération, RevenueCat traite un identifiant pseudonyme et des données d'achat, pas vos calculs ou vos données client."
+      ]
+    }
+  ],
+  "notFoundTitle": "Cette page n’existe pas.",
+  "notFoundBody": "Choisissez la page du produit dans votre langue."
+}

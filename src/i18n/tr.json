@@ -1,0 +1,162 @@
+{
+  "language": "Türkçe",
+  "metaTitle": "OfflineHandwerk – İşin. Fiyatların. Verilerin.",
+  "metaDescription": "İşletmen için maliyet hesabı. Cihazında saklanan veriler, açık fiyatlar ve müşterilerin için PDF belgeleri. Reklam gösterilmez ve çalışmaların izlenmez.",
+  "skip": "İçeriğe geç",
+  "navLabel": "Ana gezinme",
+  "navConcept": "Yaklaşım",
+  "navFeatures": "Özellikler",
+  "navPlans": "Paketler",
+  "navManual": "Kılavuz",
+  "navDownload": "Uygulamaya git",
+  "switchLabel": "Dil seç",
+  "themeToggle": "Açık ve koyu tema arasında geçiş yap",
+  "heroEyebrow": "Sıradaki işin için",
+  "heroTitle": "İşin.",
+  "heroAccent": "Fiyatların.",
+  "heroEnd": "Verilerin.",
+  "heroBody": "İşçilik ve malzeme maliyetlerini hesapla. Müşterilerin için PDF oluştur. İşletme verilerini kendi cihazında sakla.",
+  "screenshotAlt": "Koyu temada OfflineHandwerk ana ekranı. Ana veriler, hesaplamalar ve ayarlar görünüyor.",
+  "screenshotSecondAlt": "OfflineHandwerk hesaplama ekranında örnek banyo yenileme işi",
+  "conceptEyebrow": "Local First",
+  "conceptTitle": "İşletmeniz değil, veritabanımız.",
+  "conceptBody": "Hesaplamalar, müşteriler, işletme verileri ve logonuz cihazınızda yerel olarak kalır. Bu içeriği almaz ve sunucularımıza kaydetmeziz.",
+  "conceptItems": [
+    {
+      "title": "Yerel Çalışma",
+      "body": "Toplanan içeriğiniz yerel uygulama veritabanında yer alır. işiniz OfflineHandwerk'e aktarılmaz."
+    },
+    {
+      "title": "Reklam olmadan",
+      "body": "Hiçbir reklam bannerı, işinizin analizi, kullanım profilleri yok."
+    },
+    {
+      "title": "Sorumluluğu tutuyorsun",
+      "body": "Cihaz kaybolursa ya da yerel uygulama verileri silinir, biz onları geri getiremez. verilerinizi güvende tutun ve ihracat kendiniz saklayın."
+    }
+  ],
+  "featuresEyebrow": "Görevden PDF'ye",
+  "featuresTitle": "Daha az yol, daha fazla bakış açısı.",
+  "featureSteps": [
+    {
+      "title": "Yapı Taşları Hazırlamak",
+      "body": "Müşteriler, çalışanlar, malzemeler ve hizmetler ile ilgilenin. fiyatlarınızı, vergi oranlarınızı ve ödemelerinizi kaydedin."
+    },
+    {
+      "title": "Temiz Hesaplama",
+      "body": "İş saatini ve siparişiniz için malzemeyi bir araya getirin. net, vergi ve toplam miktarı göz önünde bulundurun."
+    },
+    {
+      "title": "Sonuç Yayınlandı",
+      "body": "Müşteri PDF'sini görün. Premium ile su işareti olmadan ihraç ediyorsunuz ve dosyayı cihazınızın özellikleri aracılığıyla paylaşır, gönderir veya yazdırırsınız."
+    }
+  ],
+  "plansEyebrow": "Free ve Premium",
+  "plansTitle": "Küçük başlatın. uygun olduğunda genişletin.",
+  "plansBody": "Free Giriş için. Premium Günlük kullanım için. içeriğiniz her paket için yerel kalır.",
+  "freeName": "Free",
+  "premiumName": "Premium",
+  "freePrice": "Ücretsiz",
+  "freeDescription": "Tanışmanın temelleri var.",
+  "premiumDescription": "Premium hesaplamalarınız ve PDF'leriniz için, artı yedekleme ve kurtarma.",
+  "premiumMonthly": "Aylık 9,99 €",
+  "premiumYearly": "Yıllık 109,99 € (1 ay ücretsiz)",
+  "tableCaption": "Mobil uygulamanın özellikleri ve sınırları karşılaştırıldığında",
+  "tableFeature": "Özellik",
+  "included": "Dahil",
+  "notIncluded": "Dahil değil",
+  "unlimited": "Sınırsız",
+  "limited": "En fazla {count}",
+  "features": {
+    "calculations": "saklanan hesaplamalar",
+    "customers": "Müşteriler",
+    "employees": "Çalışanlar",
+    "materials": "Malzeme",
+    "services": "performansları",
+    "taxes": "vergi oranları",
+    "surcharges": "katkıları",
+    "canPreviewPdf": "Müşteri PDF'leri görüntüle",
+    "canExportWithoutWatermark": "PDF su işareti olmadan ihraç etmek",
+    "canUseLogo": "Kendi logo PDF'de",
+    "canUseTemplates": "pozisyon tablosu",
+    "canCreateInternalPdf": "iç PDF",
+    "canSendOfficeEmail": "PDF'yi ofise gönder",
+    "canBackupRestore": "Backup & Kurtarma"
+  },
+  "footnoteUnlimited": "* 1 ∞ = Sınırsız",
+  "footnoteBackup": "*2 Yedekleme fonksiyonu olmadan, uygulamada tam yerel veritabanı güvencesi oluşturamazsınız. bir PDF ihracatı veritabanının yedeklemeyi değiştirmez.",
+  "downloadEyebrow": "Android ve iOS",
+  "downloadTitle": "Bir sonraki görevinizi bekliyoruz.",
+  "downloadComingSoon": "Sorun mu var veya daha fazla bilgi mi istiyorsun? Bana yaz: info@offlinehandwerk.de",
+  "downloadBody": "Mağaza yayın hazırlanır. uygulama mevcut olduğunda, burada doğrudan indirme bağlantıları bulacaksınız.",
+  "googlePlay": "Google Play",
+  "appStore": "App Store",
+  "storePending": "henüz mevcut değil · yer tutucu",
+  "downloadNote": "Hiçbir aktif mağaza bağlantıları ve yer sahibi hedefleri olan hiçbir QR kodu yoktur.",
+  "footerClaim": "Burada işinizi, fiyatlarınızı ve verilerinizi hesaplayın.",
+  "footerLegal": "Yasal bilgiler",
+  "privacy": "Gizlilik",
+  "imprint": "Yasal bildirim",
+  "terms": "Genel şartlar ve koşullar",
+  "contact": "İletişim",
+  "footerBefore": "❤️ ile geliştirildi:",
+  "footerAfter": "",
+  "footerFlag": "Almanya",
+  "manualTitle": "Kılavuz",
+  "manualLead": "OfflineHandwerk cihazında çalışır. İş verilerin cihazında kalır.",
+  "manualSections": [
+    {
+      "title": "İlk adımlar",
+      "steps": [
+        "İlk başlangıçta, uygulama verilerinizin yerel kalacağını ve işinizi değerlendirmediğini açıkladı.",
+        "Şirket adınızı, şirket bilgilerini kaydedin.Şirket adı olmadan PDF'yi ihraç edemezsiniz.",
+        "Başlangıç sayfasında, kök verilerine, hesaplamalara ve ayarlara ulaşabilirsiniz."
+      ]
+    },
+    {
+      "title": "Müşteriler, malzemeler ve hizmetler",
+      "steps": [
+        "Temel veriler altında, müşterileri ve malzeme, hizmetler, çalışanlar, vergi ücretleri ve katkıları için inşaat taşları ile ilgileniyorsunuz.",
+        "Müşterinin adı veya şirketi gerektirir. tüm diğer bilgiler seçmeli.",
+        "Ürün sayfasının sınırları Premium olmadan geçerlidir: 5 müşteriye kadar, 5 personel, 25 malzeme, 25 hizmet, 3 vergi ücreti ve 3 katkı. arşivlenmiş müşteriler ve hesaplamalar dahil. mevcut kayıtlar düzenlenebilir kalır."
+      ]
+    },
+    {
+      "title": "Hesaplama Yapmak",
+      "steps": [
+        "Hesaplar arasında “Şimdi Hesaplay” tuşuna tıklayın veya doğrudan bir müşteri ile başlatın.",
+        "Bir müşteri seçin veya yeni birini alın. ek hizmetler, malzeme, personel, katkı, indirim ve vergileri.",
+        "Net, vergi ve toplam miktarı kontrol edin ve hesaplamayı kaydedin.",
+        "Depolanan hesaplamaları arayabilir, düzenleyebilir ve arşivleyebilirsiniz. Premium olmadan, daha fazla arşivlenmiş de dahil olmak üzere 5'e kadar olabilir."
+      ]
+    },
+    {
+      "title": "PDF İhracat ve Paylaşım",
+      "steps": [
+        "Hesaplamada “PDF Müşteri” açın ve önizlemeyi kontrol edin. içinde Free bir su işareti taşıyor.",
+        "Premium ile su işareti olmadan ihraç ediyorsunuz, kendi logonuzu oluşturuyorsunuz, konum şablonlarını kullanıyorsunuz ve iç PDF'yi oluşturabilir veya ofise gönderebilirsiniz.",
+        "Paylaşmak, yazdırmak veya e-posta dosyayı seçtiğiniz programı iletir."
+      ]
+    },
+    {
+      "title": "Backup ve Kurtarma",
+      "steps": [
+        "Yedekleme ve Kurtarma Premium içerir. bu özelliği olmadan, tam yerel veri taban güvencesi oluşturamazsınız. bir PDF ihracatı yedeklemeyi değiştirmez.",
+        "İhracat şifrelenmemiş bir JSON dosyası oluşturur. Paylaş menüsünde depolama yeri seçin. Dosyayı yüklemeyiz.",
+        "İthalat sırasında yerel verileri bir araya getirebilir veya değiştirebilirsiniz. değiştirebilirsiniz, mevcut yerel hesaplamaları, yapı noktaları ve ayarları silinir ve önceden sorabilirsiniz.",
+        "Cihaz kaybolursa veya uygulama verilerini silerseniz, bunları geri getiremeyeceğiz."
+      ]
+    },
+    {
+      "title": "Premium Serbest bırakma",
+      "steps": [
+        "Premium Free sınırlarını kaldırır ve yukarıda belirtilen PDF ve yedek fonksiyonları serbest bırakır.",
+        "Ürün sayfasında aylık 9,99 € ve yıllık 109,99 € (1 ay ücretsiz) yer almaktadır.",
+        "Satın alma uygulaması Apple App Store veya Google Play aracılığıyla yürütülür, bu web sitesinde değil. “Premium bakın” paketleri açır. faturalandırma ve iptal mağazada yer alır.",
+        "Apple veya Google, ödemeyi işler. serbest bırakmak için RevenueCat bir pseudonyum kimlik ve satın alma verilerini işler, hesaplamalarınızı veya müşteri verilerinizi değil."
+      ]
+    }
+  ],
+  "notFoundTitle": "Bu sayfa mevcut değil.",
+  "notFoundBody": "Kendi dilindeki ürün sayfasını seç."
+}

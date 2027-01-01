@@ -84,6 +84,9 @@ test('preview assets resolve at the real GitHub project path', async () => {
 });
 test('preview returns real 404s, redirects only directories, and refuses POST', async () => {
   assert.equal((await fetch(`${base}does-not-exist/`)).status, 404);
+  const localized = await fetch(`${base}ja/does-not-exist/`);
+  assert.equal(localized.status, 404);
+  assert.match(await localized.text(), /<html lang="ja">/);
   const directory = await fetch(`${base}de`, { redirect: 'manual' });
   assert.equal(directory.status, 301);
   assert.equal(directory.headers.get('location'), `${site.base}de/`);

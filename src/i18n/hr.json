@@ -1,0 +1,162 @@
+{
+  "language": "Hrvatski",
+  "metaTitle": "OfflineHandwerk – Tvoj zanat. Tvoje cijene. Tvoji podaci.",
+  "metaDescription": "Kalkulacije za tvoj obrt. Lokalno spremljeni podaci, jasne cijene i PDF dokumenti za klijente. Bez oglasa i praćenja tvog rada.",
+  "skip": "Prijeđi na sadržaj",
+  "navLabel": "Glavna navigacija",
+  "navConcept": "Koncept",
+  "navFeatures": "Funkcije",
+  "navPlans": "Paketi",
+  "navManual": "Upute",
+  "navDownload": "Otvori aplikaciju",
+  "switchLabel": "Odaberi jezik",
+  "themeToggle": "Prebaci između svijetle i tamne teme",
+  "heroEyebrow": "Za tvoj sljedeći posao",
+  "heroTitle": "Tvoj zanat.",
+  "heroAccent": "Tvoje cijene.",
+  "heroEnd": "Tvoji podaci.",
+  "heroBody": "Izračunaj troškove rada i materijala. Izradi PDF za klijente. Zadrži poslovne podatke na svom uređaju.",
+  "screenshotAlt": "Početni zaslon OfflineHandwerka u tamnoj temi s matičnim podacima, kalkulacijama i postavkama",
+  "screenshotSecondAlt": "Pregled kalkulacija u OfflineHandwerku s primjerom obnove kupaonice",
+  "conceptEyebrow": "Local First",
+  "conceptTitle": "Vaše poslovanje, a ne naša baza podataka.",
+  "conceptBody": "Izračuni, klijenti, operativni podaci i logotip ostaju lokalni na vašem uređaju. ne primamo te sadržaje i ne pohranjujemo ih na našim serverima.",
+  "conceptItems": [
+    {
+      "title": "Lokalni radovi",
+      "body": "Vaše prikupljene sadržaje nalaze se u lokalnoj bazi podataka aplikacije. vaša radnja neće biti prenesena na OfflineHandwerk."
+    },
+    {
+      "title": "Bez oglašavanja",
+      "body": "Nema reklamnih bannerova, nema analize vašeg rada, nema profila korištenja."
+    },
+    {
+      "title": "Ti zadržiš odgovornost",
+      "body": "Ako se uređaj izgubi ili lokalni podaci aplikacije su izbrisani, ne možemo ih vratiti. zaštitite svoje podatke i sačuvajte izvoz sami."
+    }
+  ],
+  "featuresEyebrow": "Od posla do PDF-a",
+  "featuresTitle": "Manje promjena. više pregleda.",
+  "featureSteps": [
+    {
+      "title": "Pripremite zidove",
+      "body": "Brinite o kupcima, zaposlenicima, materijalima i uslugama. zadržite svoje cijene, porezne stope i dodatke."
+    },
+    {
+      "title": "Čisti izračun",
+      "body": "Postavite radno vrijeme i materijal za svoj posao zajedno. zadržite neto, porez i ukupni iznos u pogledu."
+    },
+    {
+      "title": "Rezultati prenosi",
+      "body": "S Premium izvozite bez znakova vode i dijelite, pošaljete ili štampate datoteku putem funkcija vašeg uređaja."
+    }
+  ],
+  "plansEyebrow": "Free i Premium",
+  "plansTitle": "Počnite mali. proširite ako je prikladno.",
+  "plansBody": "Free za početak. Premium za dnevnu upotrebu. Vaš sadržaj ostaje lokalni u svakom paketu.",
+  "freeName": "Free",
+  "premiumName": "Premium",
+  "freePrice": "Besplatno",
+  "freeDescription": "Osnova za upoznavanje.",
+  "premiumDescription": "Premium za vaše izračune i PDF-ove, plus kopiranje i oporavak.",
+  "premiumMonthly": "9,99 € mjesečno",
+  "premiumYearly": "109,99 € godišnje (1 mjesec besplatno)",
+  "tableCaption": "Funkcije i granice mobilne aplikacije u usporedbi",
+  "tableFeature": "Funkcija",
+  "included": "Uključeno",
+  "notIncluded": "Nije uključeno",
+  "unlimited": "Neograničeno",
+  "limited": "Do {count}",
+  "features": {
+    "calculations": "Skladištene izračune",
+    "customers": "klijenti",
+    "employees": "zaposlenik",
+    "materials": "Materijali",
+    "services": "Postignuća",
+    "taxes": "porezne stope",
+    "surcharges": "Dodatke",
+    "canPreviewPdf": "Pogledajte PDF klijenta",
+    "canExportWithoutWatermark": "Izvoz PDF-a bez znakova vode",
+    "canUseLogo": "Svoj logotip u PDF",
+    "canUseTemplates": "Predlog položaja",
+    "canCreateInternalPdf": "Interni PDF",
+    "canSendOfficeEmail": "Pošaljite PDF u ured",
+    "canBackupRestore": "Backup i oporavak"
+  },
+  "footnoteUnlimited": "* 1 ∞ = neograničeno",
+  "footnoteBackup": "*2 Bez funkcije kopiranja ne možete stvoriti potpunu lokalnu bazu podataka u aplikaciji.",
+  "downloadEyebrow": "Android i iOS",
+  "downloadTitle": "Čekaju vam sljedeće zadatke.",
+  "downloadComingSoon": "Imaš pitanja ili te zanima više? Piši mi na info@offlinehandwerk.de",
+  "downloadBody": "Priprema se publikacija trgovine.Kad je aplikacija dostupna, ovdje ćete pronaći izravne linkove za preuzimanje.",
+  "googlePlay": "Google Play",
+  "appStore": "App Store",
+  "storePending": "Još uvijek nije dostupna · posjednik mjesta",
+  "downloadNote": "Nema aktivnih trgovinskih poveznica i nema QR koda s ciljevima posjednika mjesta.",
+  "footerClaim": "Ovdje su vaša umjetnost, vaše nagrade i vaše podatke.",
+  "footerLegal": "Pravne informacije",
+  "privacy": "Privatnost",
+  "imprint": "Impresum",
+  "terms": "Opći uvjeti poslovanja",
+  "contact": "Kontakt",
+  "footerBefore": "Izrađeno s ❤️ u",
+  "footerAfter": "",
+  "footerFlag": "Njemačkoj",
+  "manualTitle": "Upute",
+  "manualLead": "OfflineHandwerk radi na tvom uređaju. Tvoji radni podaci ostaju na njemu.",
+  "manualSections": [
+    {
+      "title": "Prvi koraki",
+      "steps": [
+        "Prvo pokretanje, aplikacija objašnjava da vaši podaci ostaju lokalni i da ne ocjenjuju vašu radnu ulogu.",
+        "Upišite ime tvrtke pod izvornim podacima, tvrtka. bez imena tvrtke ne možete izvoziti PDF.",
+        "Kroz domovinu možete pristupiti izvornim podacima, izračunima i postavkama."
+      ]
+    },
+    {
+      "title": "Kupci, materijali i usluge",
+      "steps": [
+        "Pod izvornim podacima brinete o klijentima, kao i o građevinskim kamenjima za materijale, usluge, osoblje, porezne naknade i dodatke.",
+        "Za kupca je potrebno ime ili tvrtka. sve dodatne informacije su opcionalne.",
+        "Bez Premium primjenjuju se granice stranice proizvoda: do 5 klijenata, 5 zaposlenika, 25 materijala, 25 usluga, 3 porezne naknade i 3 dodataka. arhivirani klijenti i izračuni su uključeni. postojeći postovi ostaju obrađivani."
+      ]
+    },
+    {
+      "title": "Izrada izračuna",
+      "steps": [
+        "Kliknite na \"Sada izračunati\" u nastavku izračuna, ili početi izravno s klijenta.",
+        "Odaberite kupca ili prikupite novi. dopuniti usluge, materijal, osoblje, dodatke, popust i poreze.",
+        "Provjerite neto, porez i ukupni iznos i sačuvajte izračun.",
+        "Skladištene izračune možete pretraživati, urediti i arhivirati. bez Premium to je do 5, uključujući i arhivirane."
+      ]
+    },
+    {
+      "title": "Izvoz i dijeljenje PDF-a",
+      "steps": [
+        "Otvorite \"PDF klijenta\" u izračunu i provjerite predviđanje. u Free nosi vodeni znak.",
+        "Uz Premium možete izvoziti bez znakova vode, staviti svoj logotip, koristiti šablone položaja i stvoriti unutarnje PDF ili poslati u ured.",
+        "Podijeliti, štampati ili e-mail prenosi datoteku na program koji odaberete. ne dobivamo ih."
+      ]
+    },
+    {
+      "title": "Backup i oporavak",
+      "steps": [
+        "Kopiranje i oporavak uključeni su u Premium. bez ove funkcije ne možete stvoriti potpunu lokalnu bazu podataka. PDF izvoz ne zamjenjuje kopiranje.",
+        "Izvoz stvara nešifrirani JSON datoteku. u meniju za dijeljenje odaberete mjesto pohrane. ne preuzimamo datoteku.",
+        "Prilikom uvoza možete prikupljati ili zamijeniti lokalne podatke. zamjena uklanja trenutne lokalne izračune, kamenje i postavke i upitajte ih unaprijed.",
+        "Ako se uređaj izgubi ili ukloni podatke aplikacije, ne možemo ih vratiti."
+      ]
+    },
+    {
+      "title": "Premium Osloboditi se",
+      "steps": [
+        "Premium Povećava granice Free i oslobađa PDF i funkcije za štednju navedene gore.",
+        "Na stranici proizvoda nalaze se 9,99 € / mjesec i 109,99 € / godinu (1 mjesec besplatno).",
+        "Kupnja se odvija u aplikaciji preko Apple App Store ili Google Play, a ne na ovoj web stranici. „Premium pogledajte“ otvara pakete.",
+        "Apple ili Google obrađuje plaćanje. za otpuštanje RevenueCat obrađuje pseudonimnu identifikaciju i podatke o kupnji, a ne vaše izračune ili podatke o klijentima."
+      ]
+    }
+  ],
+  "notFoundTitle": "Ova stranica ne postoji.",
+  "notFoundBody": "Odaberi stranicu proizvoda na svom jeziku."
+}

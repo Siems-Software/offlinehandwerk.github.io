@@ -9,6 +9,7 @@ Versions are merge dates (`YYYY-MM-DD`), not release numbers. The workflow is in
 
 ### Added
 
+- Produktseite, Anleitung, Datenschutz, Impressum und AGB stehen in allen zwölf App-Sprachen zur Verfügung. Ein Sprachmenü wechselt zur entsprechenden Seite, übersetzte Rechtstexte verlinken ihre maßgebliche deutsche Fassung (Refs Siems-Software/OfflineHandwerk#338, Crome696 via agent).
 - English terms at `/en/terms/`, with the language switch between `/de/agb/` and `/en/terms/` (PR #46, Refs Siems-Software/OfflineHandwerk#153, Crome696 via agent).
 - Test that `/de/impressum/` and `/en/imprint/` contain no VAT ID (PR #46, Refs Siems-Software/OfflineHandwerk#152, Crome696 via agent).
 
