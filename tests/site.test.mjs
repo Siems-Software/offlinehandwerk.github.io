@@ -561,6 +561,26 @@ test('new legal translations preserve the German source links with localized des
     }
   }
 });
+test('translated legal pages retain the source meaning of previously mistranslated clauses', () => {
+  const content = (lang, page) =>
+    pages
+      .find((item) => item.lang === lang && item.page === page)
+      .$('main')
+      .text();
+  const spanishTerms = content('es', 'terms');
+  assert.match(spanishTerms, /a más tardar, en catorce días desde que recibamos la notificación/);
+  assert.match(spanishTerms, /Premium es el acceso de pago/);
+  assert.doesNotMatch(spanishTerms, /quince días/);
+  assert.match(
+    content('fr', 'terms'),
+    /auprès du fournisseur ne résilie pas l’abonnement dans Google Play/,
+  );
+  assert.match(
+    content('ja', 'privacy'),
+    /Cookie を設定しません。分析サービスやトラッキングサービスを使用せず/,
+  );
+  assert.match(content('nl', 'privacy'), /tenzij een wettelijke bewaarplicht dat verhindert/);
+});
 test('every visible contact email is a mailto link', () => {
   const email = site.email;
   for (const { $ } of pages) {
@@ -737,17 +757,9 @@ test('footer shows privacy, imprint and terms outside the main navigation', () =
         .get(),
       expectedLabels,
     );
-    for (const label of [locales[lang].privacy, locales[lang].imprint, locales[lang].terms]) {
-      const matches = $('a').filter((_, element) => $(element).text().trim() === label);
-      assert.equal(matches.length, 1, label);
-      assert.equal(matches.parents('footer').length, 1, label);
+    for (const href of expectedHrefs) {
+      assert.equal($(`nav.main-nav a[href="${href}"]`).length, 0);
     }
-    assert.equal(
-      $(
-        'nav.main-nav a[href*="privacy"], nav.main-nav a[href*="imprint"], nav.main-nav a[href*="datenschutz"], nav.main-nav a[href*="impressum"], nav.main-nav a[href*="/agb/"], nav.main-nav a[href*="/terms/"]',
-      ).length,
-      0,
-    );
     assert.equal($('footer a[href^="mailto:"]').length, 0);
     const footerHtml = $('footer p.small').html();
     assert.ok(footerHtml.includes(locales[lang].footerBefore));

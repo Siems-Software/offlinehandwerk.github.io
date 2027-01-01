@@ -20,4 +20,4 @@ Jan Siems, adres jak wyżej
 
 ## Rozstrzyganie sporów konsumenckich
 
-Nie wyrażam gotowości do udziału w postępowaniu przed organem rozstrzygającym spory konsumenckie i nie mam obowiązku w nim uczestniczyć.
+Nie jestem gotów ani zobowiązany do udziału w postępowaniu przed organem polubownego rozstrzygania sporów konsumenckich.

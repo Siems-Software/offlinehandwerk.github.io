@@ -19,122 +19,122 @@ Telefoon: [+49 176 84328001](tel:+4917684328001)
 
 E-mail: [info@offlinehandwerk.de](mailto:info@offlinehandwerk.de)
 
-Andere leveranciers zijn te vinden in [Leverancierstekening](/nl/imprint/).
+Andere leveranciers zijn te vinden in [colofon](/nl/imprint/).
 
 ## prestatiebeschrijving
 
-OfflineHandwerk is een applicatie die offline op het apparaat werkt. de inhoud die u in de app opneemt, blijft op uw apparaat. de aanbieder loopt deze inhoud niet naar zijn eigen server en heeft geen toegang tot deze. de app maakt geen gebruiksprofiles van uw werk en waardeert uw bestellingen niet.
+OfflineHandwerk werkt offline op uw apparaat. Inhoud die u in de app invoert, blijft op uw apparaat. De aanbieder uploadt deze inhoud niet naar eigen servers en heeft er geen toegang toe. De app stelt geen gebruiksprofielen van uw werkzaamheden op en analyseert uw opdrachten niet.
 
 De gratis versie kan zonder tijdsbeperking worden gebruikt. het is beperkt tot individuele functies. welke grenzen van toepassing zijn, staat op [Productpagina](/nl/#plans).
 
-Premium is de betaalbare toegang. Het wordt via het Entitlement offlinehandwerk_premium vrijgelaten. Een gratis testperiode wordt niet toegekend.
+Premium is de betaalde toegang. Deze wordt geactiveerd met het gebruiksrecht offlinehandwerk_premium. Er is geen gratis proefperiode.
 
 De app helpt bij de berekening en het maken van documenten. Het vervangt geen fiscale of juridische inspectie. Voor de fiscale en juridische juistheid van de aanbiedingen, facturen en andere documenten die u met de app maakt, blijft u verantwoordelijk. Deze paragraaf beschrijft alleen de omvang van de prestatie. Het beperkt niet de aansprakelijkheid in de afdeling aansprakelijkheid noch de wettelijke gebrekenrechten.
 
 ## Prijzen en betaling
 
-Premium de huidige kosten van € 9,99 per maand of € 109,99 per jaar, elk inclusief de wettelijke omzetbelasting, zoals de prijs in Google Play De winkel wordt aangegeven. waarde is de prijs die in Google Play Store wordt onmiddellijk voor het afsluiten weergegeven.
+Premium kost momenteel € 9,99 per maand of € 109,99 per jaar, telkens inclusief wettelijke btw, zoals aangegeven in de Google Play Store. De prijs die onmiddellijk vóór het sluiten van de overeenkomst in de Google Play Store wordt weergegeven, is van toepassing.
 
-De afsluiting en betaling gaan uitsluitend via Google Play Billing. De vrijlating van de betaalde toegang wordt technisch door RevenueCat verstrekt. RevenueCat is geen betalingsgebruiker. op deze website kan Premium niet worden gekocht.
+Het sluiten van de overeenkomst en de betaling verlopen uitsluitend via Google Play Billing. De betaalde toegang wordt technisch via RevenueCat geactiveerd. RevenueCat is niet de begunstigde van de betaling. Premium kan niet op deze website worden gekocht.
 
-## Tijd en annulering
+## Looptijd en opzegging
 
-De abonnement wordt gesloten voor de rekenperiode die u kiest in Google Play: een maand of een jaar. Een initiële verbinding van meer dan twee jaar is niet overeengekomen.
+Het abonnement wordt afgesloten voor de factureringsperiode die u in Google Play kiest, één maand of één jaar. Er wordt geen eerste verbintenisperiode van meer dan twee jaar overeengekomen.
 
-Als u niet annuleert, wordt het abonnement niet verlengd met een nieuwe vaste periode. Het gaat verder voor onbepaalde tijd en wordt verder berekend in de door u gekozen afwikkelingsperiode. U kunt het zo verlengde abonnement op elk moment annuleren. De annuleringstijd bedraagt maximaal één maand. De annulering is effectief aan het einde van de reeds betaalde afwikkelingsperiode, voor zover Google Play geen eerdere datum voor uw contract is voorgeschreven.
+Als u niet opzegt, wordt het abonnement niet voor een nieuwe vaste periode verlengd. Het loopt voor onbepaalde tijd door en wordt volgens de gekozen factureringsperiode in rekening gebracht. U kunt het aldus verlengde abonnement op elk moment opzeggen. De opzegtermijn bedraagt maximaal één maand. De opzegging gaat in aan het einde van de al betaalde factureringsperiode, tenzij Google Play voor uw overeenkomst een vroeger tijdstip bepaalt.
 
-De annulering wordt verklaard in de abonnementbeheer van Google Play. Een bericht aan de aanbieder vervangt deze annulering niet. De installatie van de app beëindigt de abonnement niet.
+U zegt het abonnement op via het abonnementenbeheer van Google Play. Een bericht aan de aanbieder vervangt de opzegging niet. Verwijdering van de app beëindigt het abonnement evenmin.
 
-## Widerrechten voor consumenten
+## Herroepingsrecht voor consumenten
 
-Als u een consument in de zin van § 13 BGB, geldt de volgende annulering. u geeft het officiële patroon terug, gevuld voor een overeenkomst over digitale inhoud die niet wordt geleverd op een fysieke datavervoer, en voor een dienstovereenkomst.
+Bent u een consument in de zin van § 13 BGB, dan geldt de onderstaande informatie over herroeping. Deze geeft het officiële model weer, ingevuld voor een overeenkomst voor digitale inhoud die niet op een materiële drager wordt geleverd en voor een dienstenovereenkomst. De informatie over het terugzenden van goederen is weggelaten omdat geen goederen worden geleverd.
 
-### Afwijzing Onderwijs
+### Informatie over herroeping
 
-### Het recht van intrekking
+### Herroepingsrecht
 
-Je hebt het recht om deze overeenkomst binnen veertien dagen zonder opgave van redenen te herroepen.
+U heeft het recht deze overeenkomst binnen veertien dagen zonder opgave van redenen te herroepen.
 
 De herroepingstermijn bedraagt veertien dagen vanaf de dag waarop de overeenkomst is gesloten.
 
-Om uw recht op intrekking uit te oefenen, moet u ons (Jan Siems, Hintergasse 28, 67308 Bubenheim, Duitsland, Telefon: [+49 176 84328001](tel:+4917684328001), E-mail: [info@offlinehandwerk.de](mailto:info@offlinehandwerk.de)) via een duidelijke verklaring (bijvoorbeeld een door de post verzonden brief of e-mail) informeren over uw beslissing om deze overeenkomst te annuleren.
+Om uw herroepingsrecht uit te oefenen, dient u ons met een duidelijke verklaring, bijvoorbeeld per post of e-mail, te informeren over uw besluit de overeenkomst te herroepen. Richt de verklaring aan Jan Siems, Hintergasse 28, 67308 Bubenheim, Duitsland, telefoon: [+49 176 84328001](tel:+4917684328001), e-mail: [info@offlinehandwerk.de](mailto:info@offlinehandwerk.de). U kunt het bijgevoegde modelformulier gebruiken, maar dat is niet verplicht.
 
-Om de intrekkingstermijn te behouden, is het voldoende dat u de kennisgeving over de uitoefening van het intrekkingsrecht vóór het verstrijken van de intrekkingstermijn verzendt.
+Voor het naleven van de herroepingstermijn is het voldoende dat u de mededeling over de herroeping vóór het verstrijken van die termijn verzendt.
 
-### De gevolgen van de intrekking
+### Gevolgen van herroeping
 
-Als u deze overeenkomst annuleert, hebben wij u alle betalingen die we van u ontvangen, met inbegrip van de leveringskosten (met uitzondering van de extra kosten die blijken dat u een andere vorm van levering hebt gekozen dan de door ons aangeboden, het meest betaalbare standaardlevering), onmiddellijk en binnen veertien dagen vanaf de dag waarop de kennisgeving over uw annulering van deze overeenkomst bij ons is ontvangen.
+Als u de overeenkomst herroept, betalen wij u alle ontvangen betalingen, met inbegrip van de leveringskosten, onverwijld en uiterlijk veertien dagen na ontvangst van uw herroepingsbericht terug. Uitgezonderd zijn de extra kosten die ontstaan doordat u een andere leveringswijze koos dan de goedkoopste standaardlevering die wij aanbieden. Wij gebruiken hetzelfde betaalmiddel als bij de oorspronkelijke transactie, tenzij uitdrukkelijk anders met u is afgesproken. Wij rekenen geen kosten aan voor de terugbetaling.
 
-Als u verzoekt dat de diensten moeten beginnen tijdens de intrekkingsperiode, dan moet u ons een redelijk bedrag betalen dat overeenkomt met het gedeelte van de diensten die u ons al hebt geleverd totdat u ons op de hoogte bent van de uitoefening van het recht op intrekking met betrekking tot deze Overeenkomst, in vergelijking met de totale omvang van de in de Overeenkomst bedoelde diensten.
+Als u heeft gevraagd de diensten al tijdens de herroepingstermijn te laten beginnen, betaalt u ons een redelijk bedrag dat overeenkomt met het aandeel van de diensten dat is verricht tot het tijdstip waarop u ons in kennis heeft gesteld van de herroeping, in verhouding tot alle in de overeenkomst voorziene diensten.
 
-### Voortijdige verlossing
+### Vroegtijdig verval van het herroepingsrecht
 
-Bij digitale inhoud die niet op een materiële drager wordt geleverd, kan het herroepingsrecht vervallen zodra met de uitvoering van de overeenkomst wordt begonnen. Als de overeenkomst je verplicht een prijs te betalen, is daarvoor vereist dat de aanbieder met de uitvoering is begonnen, dat je vooraf uitdrukkelijk hebt ingestemd met uitvoering vóór het verstrijken van de herroepingstermijn, dat je hebt bevestigd te weten dat je daardoor je herroepingsrecht verliest en dat de aanbieder je een bevestiging overeenkomstig § 312f BGB heeft verstrekt (§ 356 lid 6 BGB). In de bevestiging moet staan dat je vóór de uitvoering uitdrukkelijk hebt ingestemd en hebt bevestigd dat je wist dat je je herroepingsrecht zou verliezen (§ 312f lid 3 BGB).
+Bij digitale inhoud die niet op een materiële drager wordt geleverd, kan het herroepingsrecht vervallen zodra met de uitvoering van de overeenkomst wordt begonnen. Als de overeenkomst u verplicht een prijs te betalen, is vereist dat de aanbieder met de uitvoering is begonnen, dat u vooraf uitdrukkelijk heeft ingestemd met uitvoering vóór het verstrijken van de herroepingstermijn, dat u heeft bevestigd te weten dat u daarmee uw herroepingsrecht verliest en dat de aanbieder u een bevestiging overeenkomstig § 312f BGB heeft verstrekt (§ 356 lid 6 BGB). In de bevestiging moet staan dat u vóór de uitvoering uitdrukkelijk heeft ingestemd en heeft bevestigd te weten dat u het herroepingsrecht verliest (§ 312f lid 3 BGB).
 
-In het geval van een digitale dienst verliest het recht op intrekking met de volledige levering, indien u vóór het begin uitdrukkelijk heeft overeengekomen dat de intrekkingstermijn zal beginnen en u uw kennis hebt bevestigd dat het recht op intrekking met volledige uitvoering verdwijnt (§ 356 lid 5, punt 2 BGB).
+Bij een digitale dienst vervalt het herroepingsrecht zodra de dienst volledig is verricht, als u vooraf uitdrukkelijk heeft ingestemd met een begin vóór het verstrijken van de herroepingstermijn en heeft bevestigd te weten dat het recht bij volledige uitvoering vervalt (§ 356 lid 5 punt 2 BGB).
 
-Deze voorwaarden vervangen geen uitdrukkelijke toestemming of kennisverklaring. zolang beide niet aanwezig zijn, blijft het op de termijn van veertien dagen.
+Deze voorwaarden vervangen de uitdrukkelijke instemming en de bevestiging dat u op de hoogte bent van het verlies van het recht niet. Zolang beide niet zijn gegeven, blijft de herroepingstermijn veertien dagen.
 
-Betalingen die over Google Play worden uitgevoerd, worden over Google Play terug. de terugkeer tegen de leverancier annuleert het abonnement in Google Play niet .
+Betalingen via Google Play worden terugbetaald via Google Play. Herroeping bij de aanbieder zegt het abonnement in Google Play niet op.
 
-### Modellen afwijzingsformulier
+### Modelformulier voor herroeping
 
 (Als u de overeenkomst wilt intrekken, voltooit dan dit formulier en stuur het terug.)
 
 – In Jan Siems, Hintergasse 28, 67308 Bubenheim, Duitsland, e-mail: [info@offlinehandwerk.de](mailto:info@offlinehandwerk.de):
-– Hiermee verwijderen(s) ik / wij (*) De van mij / ons (*) afgesloten contract over de aankoop van de volgende goederen (*)de levering van de volgende diensten (*)
-– Bestel aan de (*)/behoud op (*)
+– Hierbij deel ik/delen wij (*) u mee dat ik/wij (*) onze overeenkomst herroep/herroepen (*) voor de aankoop van de volgende goederen (*)/de levering van de volgende dienst (*)
+– Besteld op (*)/ontvangen op (*)
 – Naam van de consument(s)
 – Adres van de consument(s)
 – De handtekening van de consument(s) (alleen bij kennisgeving op papier)
 – Datum
 
-(*) Het onjuiste van de schijnwerpers.
+(*) Doorhalen wat niet van toepassing is.
 
 ## Gebruikrechten
 
-Het is niet overdraagbaar en niet uitsluitend en beperkt tot het gebruik voor uw eigen bedrijf (§ 31 lid 1 en 2 van de auteursrechtenwet).
+De aanbieder verleent u een niet-exclusief gebruiksrecht voor de app. Dit recht is niet overdraagbaar en beperkt tot gebruik voor uw eigen bedrijf (§ 31 lid 1 en 2 van de Duitse auteurswet). Doorgifte van de app of het verlenen van een sublicentie is niet toegestaan.
 
 De gegevens die u lokaal opslaat in de app blijven bij u. De aanbieder krijgt daar geen recht op. Een opslag van deze gegevens op een server van de aanbieder vindt niet plaats. Voor back-ups en exporten bent u zelf verantwoordelijk.
 
-## verantwoordelijkheid
+## Aansprakelijkheid
 
-De leverancier is onbeperkt aansprakelijk voor schade die voortvloeit uit een schending van het leven, het lichaam of de gezondheid, indien deze gebaseerd is op een onvergetelijke schending van de verplichtingen van de leverancier of op een willekeurige of onvergetelijke schending van de verplichtingen van een wettelijke vertegenwoordiger of uitvoerende assistent.
+De aanbieder is onbeperkt aansprakelijk voor schade door aantasting van leven, lichaam of gezondheid indien deze voortvloeit uit nalatig plichtsverzuim van de aanbieder of opzettelijk of nalatig plichtsverzuim van een wettelijke vertegenwoordiger of uitvoeringshulppersoon.
 
-De leverancier is ook onbeperkt aansprakelijk voor andere schade die voortvloeit uit een grove onvergetelijke schending van de verplichtingen van de leverancier of uit een opzettelijke of grove onvergetelijke schending van de verplichtingen van een wettelijke vertegenwoordiger of uitvoerende assistent.
+De aanbieder is eveneens onbeperkt aansprakelijk voor andere schade uit een grof nalatig plichtsverzuim van de aanbieder of een opzettelijk of grof nalatig plichtsverzuim van een wettelijke vertegenwoordiger of uitvoeringshulppersoon.
 
-De aansprakelijkheid op grond van de Productsverantwoordelijkheidswet blijft niet beïnvloed.
+De aansprakelijkheid op grond van de Duitse wet inzake productaansprakelijkheid blijft onverlet.
 
 Onbeperkt blijft ook de aansprakelijkheid voor de schending van essentiële contractuele verplichtingen. Essentiële contractuele verplichtingen zijn het verstrekken van de beschreven functies van de app en het vrijgeven van de betaalde toegang Premium voor de betaalde periode.
 
-Bovendien is de aansprakelijkheid voor licht verwaarloosde schendingen uitgesloten.
+In de overige gevallen is aansprakelijkheid wegens licht nalatig plichtsverzuim uitgesloten.
 
-De wettelijke gebrekenrechten bij contracten over digitale producten blijven niet beïnvloed. de verlengingsperioden voor deze rechten worden niet verkort.
+De wettelijke rechten bij gebreken in overeenkomsten over digitale producten blijven onverlet. De verjaringstermijnen voor die rechten worden niet verkort.
 
 ## gegevensbescherming
 
-Hoe persoonsgegevens worden verwerkt, staat in de [Verklaring gegevensbescherming](/nl/privacy/).
+Hoe persoonsgegevens worden verwerkt, staat in de [privacyverklaring](/nl/privacy/).
 
 ## Wijzigingen van deze voorwaarden
 
 Voor een overeenkomst geldt de versie van deze voorwaarden, die bij het sluiten van een overeenkomst is gepubliceerd op deze adres.
 
-Een gewijzigde versie geldt voor een lopende abonnement pas vanaf de volgende factureringsperiode. De voorwaarde is dat de leverancier deze op deze adres publiceert en de wijziging in de app of op deze pagina voorafgaand aan het begin van deze periode wijst. Als u niet akkoord gaat, kunt u de abonnement tot het einde van de lopende factureringsperiode in Google Play annuleren.
+Een gewijzigde versie geldt voor een lopend abonnement pas vanaf de volgende factureringsperiode. Voorwaarde is dat de aanbieder de versie op dit adres publiceert en de wijziging vóór het begin van die periode in de app of op deze pagina aankondigt. Als u niet akkoord gaat, kunt u het abonnement in Google Play uiterlijk aan het einde van de lopende factureringsperiode opzeggen. Alleen stilzwijgen geldt niet als aanvaarding van de wijziging.
 
 ## Toepasselijk recht
 
-Deze keuze van wetgeving biedt u niet de bescherming van de verplichte consumentenbeschermingsvoorschriften van de staat waarin u uw gewone verblijf heeft (artikel 6, lid 2, van Verordening (EG) nr. 593/2008).
+Het recht van de Bondsrepubliek Duitsland is van toepassing. Deze rechtskeuze ontneemt u niet de bescherming van de dwingende consumentenbeschermingsbepalingen van het land waar u gewoonlijk verblijft (artikel 6, lid 2, van Verordening (EG) nr. 593/2008).
 
 ## geschillenbeslechting
 
 Ik ben niet bereid en niet verplicht om deel te nemen aan geschillenbeslechtingsprocedures bij een consumentenbeoordelingsinstantie.
 
-De eerdere Europese online geschillenbeslechtingsplatform is vanaf 20 juli 2025 gestopt.
+Het voormalige Europese platform voor onlinegeschillenbeslechting is op 20 juli 2025 buiten gebruik gesteld. Een link naar dat platform wordt niet opgenomen.
 
-## definitie
+## Slotbepaling
 
 Als afzonderlijke bepalingen van deze voorwaarden geen deel uitmaken van de overeenkomst of ongeldig zijn, blijft de rest van de overeenkomst geldig. Voor de betreffende bepaling komen de wettelijke voorschriften in de plaats (§ 306 BGB).
 
 ## Contact
 
-Vragen over deze voorwaarden kunt u richten op de contactgegevens die in het gedeelte Leverancier worden vermeld. [Leverancierstekening](/nl/imprint/).
+Voor vragen over deze voorwaarden kunt u de contactgegevens onder Aanbieder gebruiken. Dezelfde gegevens staan in het [colofon](/nl/imprint/).

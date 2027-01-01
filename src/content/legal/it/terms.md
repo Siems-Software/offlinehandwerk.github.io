@@ -19,7 +19,7 @@ Telefono: [+49 176 84328001](tel:+4917684328001)
 
 E-mail: [info@offlinehandwerk.de](mailto:info@offlinehandwerk.de)
 
-Altre informazioni sul fornitore sono riportate nella [Il marchio del fornitore](/it/imprint/).
+Altre informazioni sul fornitore sono riportate nella [informazioni legali](/it/imprint/).
 
 ## Descrizione del servizio
 
@@ -33,21 +33,21 @@ L'app aiuta nel calcolo e nella creazione dei documenti. non sostituisce alcun e
 
 ## Prezzi e pagamenti
 
-Premium il costo attuale è di € 9,99 al mese o € 109,99 all'anno, ciascuno comprese le imposte sul fatturato legali, come il prezzo in Google Play Il prezzo è significativo, il prezzo che è Google Play Lo store viene visualizzato immediatamente prima della conclusione.
+Premium costa attualmente 9,99 € al mese o 109,99 € all’anno, in entrambi i casi IVA inclusa, come indicato nel Google Play Store. Fa fede il prezzo visualizzato nel Google Play Store immediatamente prima della conclusione del contratto.
 
-La conclusione e il pagamento si svolgono esclusivamente attraverso Google Play BillingIl rilascio dell'accesso pagato viene tecnicamente RevenueCat è trasmesso. RevenueCat non è destinatario di pagamento. su questo sito può essere Premium Non essere comprati.
+Il contratto si conclude e il pagamento si effettua esclusivamente tramite Google Play Billing. L’attivazione tecnica dell’accesso a pagamento avviene tramite RevenueCat. RevenueCat non è il beneficiario del pagamento. Non è possibile acquistare Premium su questo sito.
 
 ## Durata e cancellazione
 
 L'abbonamento è chiuso per il periodo di fatturazione che si sceglie in Google Play: un mese o un anno. Un legame iniziale di più di due anni non è accettato.
 
-Se non annulli, l'abbonamento non si proroga per un nuovo periodo fisso. prosegue per un periodo di tempo indeterminato e viene continuato a calcolare nel periodo di fatturazione che hai scelto. puoi annullare l'abbonamento così prorogato in qualsiasi momento. il periodo di annullamento non è superiore a un mese. la cancellazione avrà efficacia alla fine del periodo di fatturazione già pagato, a condizione che Google Play il tuo contratto non prevede una data precedente.
+In mancanza di disdetta, l’abbonamento non si rinnova per un nuovo periodo a tempo determinato. Prosegue a tempo indeterminato e continua a essere addebitato per il periodo di fatturazione scelto. Puoi disdire in qualsiasi momento l’abbonamento così prorogato. Il preavviso massimo è di un mese. La disdetta ha effetto alla fine del periodo già pagato, salvo che Google Play preveda una data anteriore per il tuo contratto.
 
 L'annullamento viene dichiarato nella gestione dell'abbonamento di Google Play. Un messaggio al fornitore non sostituisce questo annullamento. La disinstallazione dell'app non finisce l'abbonamento.
 
 ## Diritto di revoca per i consumatori
 
-Se sei un consumatore ai sensi del § 13 BGB, si applica la seguente notifica di recesso. ritorna il modello ufficiale, compilato per un contratto sui contenuti digitali che non vengono consegnati su un dispositivo fisico e per un contratto di servizio.
+Se sei un consumatore ai sensi del § 13 BGB, si applica la seguente informativa sul recesso. Riproduce il modello ufficiale compilato per un contratto relativo a contenuti digitali non forniti su supporto materiale e per un contratto di servizi. Le istruzioni per la restituzione dei beni sono omesse perché non vengono consegnati beni.
 
 ### Istruzione di revoca
 
@@ -57,79 +57,79 @@ Hai il diritto di recedere dal presente contratto entro quattordici giorni senza
 
 Il termine per il recesso è di quattordici giorni dalla data di conclusione del contratto.
 
-Per esercitare il tuo diritto di recesso, devi informarci (Jan Siems, Hintergasse 28, 67308 Bubenheim, Germania, Telefono: [+49 176 84328001](tel:+4917684328001), E-mail: [info@offlinehandwerk.de](mailto:info@offlinehandwerk.de)) mediante una dichiarazione chiara (ad esempio, una lettera inviata con la posta o un'e-mail) della tua decisione di recedere questo contratto.
+Per esercitare il diritto di recesso, devi comunicarci la decisione di recedere dal contratto mediante una dichiarazione inequivocabile, ad esempio una lettera inviata per posta o un’e-mail, a Jan Siems, Hintergasse 28, 67308 Bubenheim, Germania, telefono: [+49 176 84328001](tel:+4917684328001), e-mail: [info@offlinehandwerk.de](mailto:info@offlinehandwerk.de). Puoi utilizzare il modulo tipo allegato, ma non è obbligatorio.
 
-Per mantenere il termine di revoca, è sufficiente inviare la notifica sull'esercizio del diritto di revoca prima della scadenza del termine di revoca.
+Per rispettare il termine di recesso è sufficiente inviare la comunicazione relativa al suo esercizio prima che il termine scada.
 
 ### Le conseguenze della revoca
 
-Se rifiuti questo contratto, avremo a te tutti i pagamenti che abbiamo ricevuto da te, compresi i costi di consegna (ad eccezione dei costi aggiuntivi che risultano dal fatto che hai scelto un altro tipo di consegna che il nostro offerto, la consegna standard più conveniente), per rimborsare immediatamente e non oltre quattordici giorni dalla data in cui è stata ricevuta la notifica del tuo ritiro di questo contratto da noi.
+Se recedi dal contratto, ti rimborseremo tutti i pagamenti ricevuti, comprese le spese di consegna, senza indebito ritardo e comunque entro quattordici giorni dalla ricezione della comunicazione di recesso. Sono escluse le spese supplementari dovute alla scelta di un tipo di consegna diverso dalla consegna standard meno costosa da noi offerta. Salvo diverso accordo espresso, useremo lo stesso mezzo di pagamento della transazione iniziale. Il rimborso non comporta alcuna commissione a tuo carico.
 
 Se avete chiesto che i Servizi iniziano durante il periodo di revoca, dovrete pagare un importo ragionevole corrispondente alla quota dei Servizi già forniti fino al momento in cui ci avete informato dell'esercizio del diritto di revoca in relazione al presente Contratto rispetto all'importo complessivo dei Servizi previsti nel Contratto.
 
-### La salvezza prematura
+### Estinzione anticipata del diritto di recesso
 
 Per i contenuti digitali non forniti su un supporto materiale, il diritto di recesso può estinguersi già all’inizio dell’esecuzione del contratto. Se il contratto ti obbliga a pagare un prezzo, ciò presuppone che il fornitore abbia iniziato l’esecuzione, che tu abbia espressamente acconsentito in anticipo all’inizio dell’esecuzione prima della scadenza del termine di recesso, che tu abbia confermato di sapere che ciò comporta la perdita del diritto di recesso e che il fornitore ti abbia fornito una conferma ai sensi del § 312f BGB (§ 356, comma 6 BGB). La conferma deve indicare che, prima dell’esecuzione, hai dato il tuo consenso espresso e hai confermato di essere consapevole della perdita del diritto di recesso (§ 312f, comma 3 BGB).
 
-Nel caso di un servizio digitale, il diritto di recesso scompare con la fornitura completa se prima dell'inizio hai esplicitamente accettato che il termine di recesso inizierà prima della scadenza e se hai confermato la tua conoscenza del fatto che il diritto di recesso scompare con l'esecuzione completa (§ 356 paragrafo 5 punto 2 BGB).
+Per un servizio digitale, il diritto di recesso si estingue a prestazione integralmente eseguita se, prima dell’inizio, hai espressamente acconsentito all’avvio della prestazione prima della scadenza del termine di recesso e confermato di sapere che il diritto si estingue con l’esecuzione integrale (§ 356, comma 5, n. 2 BGB).
 
-Queste condizioni non sostituiscono il consenso esplicito o la conferma di conoscenza. finché entrambe le condizioni non sono disponibili, rimane nel termine di quattordici giorni.
+Queste condizioni non sostituiscono il consenso espresso né la conferma di essere a conoscenza della perdita del diritto. Finché entrambi non sono stati forniti, vale il termine di quattordici giorni.
 
-I pagamenti effettuati tramite Google Play saranno rimborsati tramite Google Play. Il rimborso nei confronti del fornitore annulla l'abbonamento in Google Play.
+I pagamenti elaborati tramite Google Play vengono rimborsati tramite Google Play. Il recesso comunicato al fornitore non annulla l’abbonamento su Google Play.
 
-### Modello di cancellazione
+### Modulo tipo di recesso
 
 (Se si desidera revocare il contratto, si prega di compilare questo modulo e inviarlo indietro.)
 
 – In Jan Siems, Hintergasse 28, 67308 Bubenheim, Germania, e-mail: [info@offlinehandwerk.de](mailto:info@offlinehandwerk.de):
-– In questo modo (i) io / noi rifiutiamo (*) il contratto concluso da me / noi (*) per l'acquisto dei seguenti beni (*) / la fornitura del seguente servizio (*)
-– ordinato al (*)Rimanere al (*)
+– Con la presente io/noi (*) comunico/comunichiamo (*) il recesso dal contratto da me/noi (*) concluso per l’acquisto dei seguenti beni (*) o la prestazione del seguente servizio (*)
+– Ordinato il (*)/ricevuto il (*)
 – Nome del consumatore(i)
 – Indirizzo del consumatore(i)
 – firma del consumatore(i) (solo in caso di comunicazione su carta)
 – data
 
-(*) Il rifiuto è ingiusto.
+(*) Cancellare la dicitura non pertinente.
 
 ## Diritti di utilizzo
 
-Il fornitore ti consente un semplice diritto di utilizzo dell'app. Non è trasferibile e non esclusiva e limitata all'utilizzo per la tua attività (§ 31 paragrafo 1 e paragrafo 2 della legge sui diritti d'autore).
+Il fornitore ti accorda un diritto non esclusivo di utilizzare l’app. Tale diritto non è trasferibile ed è limitato all’uso per la tua attività (§ 31, commi 1 e 2, della legge tedesca sul diritto d’autore). Non è consentito cedere l’app a terzi né concederla in sublicenza.
 
 I dati che stai memorizzando localmente nell'app rimangono presso di te. Il fornitore non riceve alcun diritto. Non si svolge la memorizzazione di tali dati su un server del fornitore. Per le copie di backup e le esportazioni sei tu stesso responsabile.
 
 ## Responsabilità
 
-Il fornitore è senza limiti responsabile per danni derivanti da una violazione della vita, del corpo o della salute, se si basano su una violazione trascurata delle obbligazioni del fornitore o su una violazione intenzionale o trascurata delle obbligazioni di un rappresentante legale o assistente di esecuzione.
+Il fornitore risponde illimitatamente dei danni derivanti da lesioni alla vita, all’integrità fisica o alla salute causate dalla violazione colposa di un obbligo da parte del fornitore, oppure dalla violazione dolosa o colposa di un obbligo da parte di un rappresentante legale o di un ausiliario nell’adempimento.
 
-Il fornitore è inoltre responsabile senza limiti per altri danni derivanti da una violazione grave negligente delle obbligazioni del fornitore o da una violazione intenzionale o grave negligente delle obbligazioni di un rappresentante legale o assistente di esecuzione.
+Il fornitore risponde altresì illimitatamente degli altri danni derivanti dalla violazione di un obbligo per colpa grave del fornitore, oppure dalla violazione dolosa o per colpa grave di un obbligo da parte di un rappresentante legale o di un ausiliario nell’adempimento.
 
-La responsabilità di cui alla legge sulla responsabilità del prodotto rimane inattiva.
+La responsabilità ai sensi della legge tedesca sulla responsabilità per danni da prodotti difettosi rimane impregiudicata.
 
 La responsabilità per la violazione degli obblighi contrattuali essenziali rimane illimitata. Gli obblighi contrattuali essenziali sono la fornitura delle funzionalità descritte nell'app e la rilascio dell'accesso pagato Premium per il periodo pagato.
 
-Inoltre, è esclusa la responsabilità per violazioni obbligatorie leggermente trascurate.
+Negli altri casi è esclusa la responsabilità per violazioni di obblighi dovute a colpa lieve.
 
-I diritti di difetto legali nei contratti sui prodotti digitali rimangono senza pregiudizio. i termini di scadenza per questi diritti non saranno ridotti.
+Restano impregiudicati i diritti di legge in caso di difetti nei contratti aventi ad oggetto prodotti digitali. I termini di prescrizione di tali diritti non sono abbreviati.
 
 ## Protezione dei dati
 
-Come vengono trattati i dati personali è indicato nella [Dichiarazione sulla protezione dei dati](/it/privacy/).
+Come vengono trattati i dati personali è indicato nella [informativa sulla protezione dei dati](/it/privacy/).
 
 ## Modifica di queste condizioni
 
-Per un contratto si applica la versione di queste condizioni, pubblicata al momento della conclusione del contratto a questo indirizzo.
+Al contratto si applica la versione di queste condizioni pubblicata a questo indirizzo al momento della conclusione.
 
 Una versione modificata è valido per un abbonamento in corso solo a partire dal prossimo periodo di fatturazione. La condizione è che il fornitore lo pubblichi su questo indirizzo e segnalerà il cambiamento nell'app o su questa pagina prima dell'inizio di questo periodo. Se non accetti, puoi annullare l'abbonamento fino alla fine del corso di fatturazione in Google Play. Silenzio solo non è accettazione del cambiamento.
 
 ## Diritto applicabile
 
-Questa scelta di diritto non ti assume la protezione delle leggi obbligatorie sulla tutela dei consumatori dello Stato in cui hai il tuo soggiorno ordinario (articolo 6, paragrafo 2, del regolamento (CE) n. 593/2008).
+Si applica il diritto della Repubblica federale di Germania. Questa scelta non ti priva della protezione garantita dalle disposizioni imperative a tutela dei consumatori dello Stato della tua residenza abituale (articolo 6, paragrafo 2, del regolamento (CE) n. 593/2008).
 
 ## risoluzione delle controversie
 
 Non sono disposto e non sono obbligato a partecipare alle procedure di risoluzione delle controversie davanti ad un organismo di risoluzione dei consumatori.
 
-L'ex piattaforma europea per la risoluzione delle controversie online è sospesa dal 20 luglio 2025.
+La precedente piattaforma europea per la risoluzione online delle controversie ha cessato di operare il 20 luglio 2025. Non viene fornito un collegamento ad essa.
 
 ## Definizione finale
 
@@ -137,4 +137,4 @@ Se singole disposizioni delle presenti condizioni non sono divenute parte integr
 
 ## Contatto
 
-Le domande riguardanti questi termini si rivolge ai dati di contatto riportati nella sezione fornitore. le stesse informazioni sono riportate nella [Il marchio del fornitore](/it/imprint/).
+Per domande su queste condizioni, utilizza i recapiti indicati nella sezione Fornitore. Gli stessi dati sono disponibili nelle [informazioni legali](/it/imprint/).

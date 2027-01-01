@@ -13,13 +13,13 @@ Niemcy
 Telefon: [+49 176 84328001](tel:+4917684328001)
 E-mail: [info@offlinehandwerk.de](mailto:info@offlinehandwerk.de)
 
-Urzędnik ds. ochrony danych nie jest mianowany, ponieważ nie ma obowiązku prawnego (§ 38 BDSG).
+Nie wyznaczono inspektora ochrony danych, ponieważ nie ma takiego obowiązku prawnego (§ 38 BDSG).
 
 ## 2. Ta witryna {#website}
 
 ### Hosting i logów serwerowych
 
-Strona internetowa jest dostarczana za pośrednictwem stron GitHub GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. W przypadku połączenia GitHub przetwarza niezbędne technicznie dane kontaktowe, w szczególności Twój adres IP, strona pobraną i czas pobrania.
+Stronę udostępniamy za pomocą GitHub Pages firmy GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Podczas odwiedzin GitHub przetwarza dane połączenia niezbędne technicznie, w szczególności adres IP, odwiedzoną stronę i czas wizyty. Dane te są konieczne do wyświetlenia i zabezpieczenia strony.
 
 Podstawą prawną jest art. 6 ust. 1 lit. f DSGVO. Nasz uzasadniony interes polega na bezpiecznym i niezawodnym funkcjonowaniu strony internetowej. Dane mogą być przekazywane do Stanów Zjednoczonych. GitHub jest certyfikowany pod EU-US Data Privacy Framework, dzięki czemu przekazanie jest oparte na decyzji Komisji UE o odpowiedni sposób zgodnie z art. 45 DSGVO. Czas przechowywania logów serwera określa GitHub.
 
@@ -31,7 +31,7 @@ Wybrany wygląd (jasny lub ciemny) jest zapisywany lokalnie w przeglądarce i ni
 
 ## 3. Kontakt przez e-mail lub telefon
 
-Jeśli skontaktujesz się z nami, przetwarzamy Twoje dane, a mianowicie imię i nazwisko, dane kontaktowe i zawartość wiadomości, aby odpowiedzieć na Twoją prośbę. Podstawą prawną jest art. 6 ust. 1 lit. b DSGVO, w zakresie, w jakim prośba dotyczy umowy, a w innych art. 6 ust. 1 lit. f DSGVO. Nasz uzasadniony interes polega na odpowiedzi na Twój prośbę. E-maile są otrzymywane i przechowywane za pośrednictwem poczty e-mail IONOS SE, Elgendorfer Str. 57, 56410 Montabaur, Niemcy.
+Gdy kontaktujesz się z nami, przetwarzamy Twoje imię i nazwisko, dane kontaktowe i treść wiadomości, aby odpowiedzieć na zapytanie. Jeśli dotyczy ono umowy, podstawą jest art. 6 ust. 1 lit. b RODO, a w pozostałych przypadkach art. 6 ust. 1 lit. f RODO. Nasz prawnie uzasadniony interes to odpowiedź na zapytanie. Wiadomości odbieramy i przechowujemy w skrzynce IONOS SE, Elgendorfer Str. 57, 56410 Montabaur, Niemcy. Usuwamy dane, gdy nie są już potrzebne, o ile nie musimy ich zachować zgodnie z prawem.
 
 ## 4. Aplikacja OfflineHandwerk {#app}
 
@@ -39,57 +39,57 @@ Jeśli skontaktujesz się z nami, przetwarzamy Twoje dane, a mianowicie imię i 
 
 Wszystkie treści, które gromadzi w lokalnej aplikacji mobilnej lub lokalnej, na przykład kalkulacje, dane klientów, pracowników i operacyjnych oraz logo firmy, są przechowywane wyłącznie lokalnie na urządzeniu. nie mamy do nich dostępu i nie przekazujemy ich własnym serwerom. Aplikacja nie zapewnia automatycznego zabezpieczenia tego treści w chmurze. Na Androida nie uczestniczy w zabezpieczeniu systemu (automatyczna kopia zapasów). Za legalność przetwarzania tych danych jesteś odpowiedzialny sam.
 
-Jeśli aplikacja internetowa jest opcjonalnie obsługiwana w samodzielnie hostowanym trybie internetowym (trybie internetowym udostępnionym), zawartość ta znajduje się zamiast tego w bazie danych SQLite na serwerze danego operatora. Ten operator kontroluje dostęp, hosting, kopia zapasowe, przechowywanie i usunięcie oraz dostarcza własną, specyficzną dla operatora deklarację o ochronie danych; ta deklaracja o ochronie danych nie ma zastosowania do instytucji udostępnionych przez osoby zewnętrzne.
+Jeżeli opcjonalnie uruchomisz aplikację internetową we współdzielonym trybie na własnym hostingu, treści te będą przechowywane w bazie SQLite na serwerze danego operatora. Operator zarządza dostępem, hostingiem, kopiami zapasowymi, przechowywaniem i usuwaniem danych oraz udostępnia własną politykę prywatności. Niniejsza polityka nie dotyczy współdzielonych instancji prowadzonych przez osoby trzecie.
 
 Aplikacja nie zawiera usługi zgłaszania wypadków ani własnego SDK analizy. nie tworzy profili użytkowania swojej pracy. wpisy tekstowe, zawartość formularza, obliczenia i zawartość ekranu nie są rejestrowane.
 
 ### uprawnienia
 
-Aplikacja włączy się do Twojej archiwum zdjęć tylko wtedy, gdy wybierzesz logo firmy.
+Aplikacja uzyskuje dostęp do biblioteki zdjęć tylko wtedy, gdy wybierasz logo firmy. Nie ma dostępu do aparatu ani mikrofonu.
 
 ### In-App zakupy
 
 Zakupy są przetwarzane za pośrednictwem Apple App Store lub Google Play. Za przetwarzanie danych płatniczych odpowiedzialni są Apple i Google.
 
-W celu zarządzania i uwalniania zakupionych funkcji wykorzystujemy RevenueCat, Inc. (USA). RevenueCat przetwarzamy pseudonimowy identyfikator, a także dane o zakupach i transakcjach. Treści z aplikacji, takie jak obliczenia lub dane o klientach, nie są przekazywane. podstawa prawna jest art. 6 ust. 1 lit. b DSGVO, ponieważ przetwarzanie jest niezbędne do zapewnienia Ci zakupionych funkcji. Do przesyłania do USA przewidziane są warunki umowne (Data Processing Addendum) RevenueCat standardowych klauzul umownych UE (art. 46 ust. 2 lit. c DSGVO). Jak długo te dane będą przechowywane, znajduje się pod [Czas przechowywania](#speicherdauer).
+Do zarządzania zakupionymi funkcjami i ich odblokowywania używamy RevenueCat, Inc. (USA). W tym celu RevenueCat przetwarza identyfikator pseudonimowy oraz dane zakupów i transakcji. Treści aplikacji, takie jak kalkulacje i dane klientów, nie są przesyłane. Przetwarzanie jest konieczne do udostępnienia zakupionych funkcji i opiera się na art. 6 ust. 1 lit. b RODO. Umowa powierzenia przetwarzania danych RevenueCat (Data Processing Addendum) przewiduje standardowe klauzule umowne UE dotyczące przekazywania do USA (art. 46 ust. 2 lit. c RODO). Zobacz [okres przechowywania](#speicherdauer).
 
 ### Ocena danych zakupu {#auswertung}
 
-Odpowiedzialny za ten przetwarzanie jest Jan Siems, Hintergasse 28, 67308 Bubenheim, Niemcy, dostępny jak w [Oznaczenie dostawcy](/pl/imprint/).
+Odpowiedzialny za ten przetwarzanie jest Jan Siems, Hintergasse 28, 67308 Bubenheim, Niemcy, dostępny jak w [informacje prawne](/pl/imprint/).
 
 Oprócz odblokowywania zakupionych funkcji analizujemy w RevenueCat jedynie łączną liczbę płacących klientów na podstawie stanu uprawnienia offlinehandwerk_premium. Nie mierzymy samodzielnie korzystania z aplikacji ani czasu korzystania, ani w aplikacji, ani w RevenueCat. Zbiorcze statystyki sklepu i użytkowania mogą być udostępniane wyłącznie przez Google Play w ramach jego własnej odpowiedzialności. Nie zbieramy wpisywanego tekstu, zawartości formularzy, kalkulacji ani zawartości ekranu. Nie prowadzimy profilowania ani nie wyświetlamy reklam. Nie korzystamy w tym celu z dodatkowego SDK.
 
-Podstawy prawne do oceny łącznej liczby klientów RevenueCat Art. 6 ust. 1 lit. f DSGVO. uzasadniony interes jest wiedzieć liczbę płatnych klientów. odbiorca i przetwarzacz zamówienia jest RevenueCat, Inc. i USA ) Google Play jest odbiorcą danych o zakupie z przetwarzania płatności. Do przesyłania do Stanów Zjednoczonych stosuje się powyższe standardowe klauzule umowne UE, które Data Processing Addendum od RevenueCat (art. 46 ust. 2 lit. c DSGVO) Czas przechowywania jest [Czas przechowywania](#speicherdauer)Twoje prawa znajdują się w sekcji 5. RevenueCat Wymagasz jak poniżej [Usuwanie Twoich danych](#loeschung) opisane jest .
+Podstawą analizy łącznej liczby klientów w RevenueCat jest art. 6 ust. 1 lit. f RODO. Naszym prawnie uzasadnionym interesem jest znajomość liczby płacących klientów. Odbiorcą danych i podmiotem przetwarzającym jest RevenueCat, Inc. (USA). Google Play otrzymuje dane zakupów wynikające z obsługi płatności. Przekazywanie do USA podlega wskazanym powyżej standardowym klauzulom umownym UE w Data Processing Addendum RevenueCat (art. 46 ust. 2 lit. c RODO). Zobacz [okres przechowywania](#speicherdauer). Twoje prawa znajdują się w sekcji 5. Zasady zgłaszania żądania do RevenueCat opisuje sekcja [usuwanie danych](#loeschung).
 
 ### Podział i eksport
 
-Jeśli udostępniasz, wydrukujesz lub wysyłasz pliki PDF lub kopii zapasowej za pośrednictwem poczty e-mail, aplikacja przekazuje plik do wybranej przez Ciebie aplikacji lub usługi.
+Jeśli udostępniasz, drukujesz lub przesyłasz pocztą elektroniczną plik PDF lub kopię zapasową, aplikacja przekazuje plik do wybranej przez Ciebie aplikacji lub usługi. Nie otrzymujemy tych danych.
 
-Z Premium można zabezpieczyć i odzyskać lokalne dane w aplikacji. Eksport tworzy niezakryte plik JSON z danymi o klientach, obliczeniach i operacjach. Dokumenty zakupowe nie są zawarte. Wybierz miejsce przechowywania. Nie pobieramy pliku.
+Premium umożliwia tworzenie i przywracanie kopii zapasowych lokalnych danych. Eksport tworzy niezaszyfrowany plik JSON zawierający dane klientów, kalkulacji i firmy, bez dowodów zakupu. Samodzielnie wybierasz lokalizację zapisu. Nie przesyłamy tego pliku na serwer.
 
 ### Czas przechowywania {#speicherdauer}
 
-Lokalne dane pozostają na urządzeniu, dopóki nie usuniesz ich w aplikacji, nie usuniesz danych aplikacji, nie odtworzysz aplikacji lub nie wyinstalujesz ich.
+Dane lokalne pozostają na Twoim urządzeniu, dopóki nie usuniesz ich w aplikacji, nie wyczyścisz danych aplikacji, nie zresetujesz jej albo nie odinstalujesz.
 
-Dane w RevenueCat, to znaczy pseudonim ID, historia zakupu (w tym tokenów zakupu, produktu i terminów) i status odstąpienia, będą podlegać na okres trwania umowy RevenueCat na żądanie, natychmiast go usuwamy Delete Customerw tablicy lub z DELETE /subscribers/{app_user_id}W przypadku umowy, zgodnie z ust. 7 Data Processing Addendum wydane lub usunięte, z zastrzeżeniem praktyki zabezpieczenia RevenueCatWniosek o usunięcie, jak poniżej [Usuwanie Twoich danych](#loeschung) opisane jest .
+Identyfikator pseudonimowy, historia zakupów (w tym token zakupu, produkt i czas zakupu) i stan subskrypcji u RevenueCat są przechowywane przez czas obowiązywania umowy z RevenueCat. Na żądanie usuwamy je niezwłocznie funkcją Delete Customer w panelu lub przez DELETE /subscribers/{app_user_id}. Po ustaniu umowy dane są zwracane albo usuwane zgodnie z pkt 7 Data Processing Addendum, z uwzględnieniem zasad tworzenia kopii zapasowych RevenueCat. Sposób zgłoszenia opisano w sekcji [usuwanie danych](#loeschung).
 
-Raporty wypłaty i dochodu Google (dokumenty podatkowe) przechowujemy przez 8 lub 10 lat. 8 lat dotyczy dokumentów rezerwacyjnych, 10 lat dla książek i rachunków rocznych (§ 147 AO, § 257 HGB).
+Raporty Google dotyczące wypłat i przychodów (dokumenty podatkowe) przechowujemy przez 8 albo 10 lat. Okres 8 lat dotyczy dowodów księgowych, a 10 lat ksiąg i rocznych sprawozdań finansowych (§ 147 AO i § 257 HGB). Termin biegnie od końca roku kalendarzowego.
 
 Dane dotyczące zakupów i transakcji przechowywane przez Google lub Apple są zgodne z ich własnymi zasadami: [Deklaracja ochrony danych Google](https://policies.google.com/privacy) i [Deklaracja ochrony danych Apple](https://www.apple.com/legal/privacy/).
 
 ### Usuwanie Twoich danych {#loeschung}
 
-Konto użytkownika nie istnieje. zawartość aplikacji jest usunięta na urządzeniu: w aplikacji, usuwając dane aplikacji lub odzyskiwanie aplikacji, lub usuwając. nie posiadamy tego zawartości i nie możemy go usunąć z daleka. pliki, które już wyeksportowałeś lub przekazałeś, takie jak pliki PDF i kopie zapasowe, pozostają przy odbiorcy lub w miejscu przechowywania wybranym przez Ciebie.
+Nie ma konta użytkownika. Treści usuwasz na urządzeniu: bezpośrednio w aplikacji, czyszcząc jej dane, resetując ją albo ją odinstalowując. Nie posiadamy tych treści i nie możemy ich zdalnie usunąć. Wyeksportowane lub udostępnione pliki, takie jak PDF i kopie zapasowe, pozostają u odbiorcy albo w wybranym przez Ciebie miejscu.
 
-Informacje o zakupach Premium-Abos przetwarzane RevenueCat, Inc. (USA). w tym czasie RevenueCat otrzymuje pseudonim ID, a także dane o zakupach i transakcjach, nie treści aplikacji. sam proces płatności znajduje się w Google Play Billing lub Apple. usunięcie informacji o zakupach przechowywanych w RevenueCat prosimy o: [info@offlinehandwerk.de](mailto:info@offlinehandwerk.de). Jeśli aplikacja wyświetla identyfikator w administracji subskrypcji, powiadomić go.
+Dane zakupów związanych z subskrypcją Premium przetwarza RevenueCat, Inc. (USA). RevenueCat otrzymuje identyfikator pseudonimowy oraz dane zakupów i transakcji, bez treści aplikacji. Płatność obsługuje Google Play Billing albo Apple. Żądanie usunięcia danych zakupów przechowywanych przez RevenueCat wyślij na [info@offlinehandwerk.de](mailto:info@offlinehandwerk.de). Jeśli w ustawieniach subskrypcji aplikacja pokazuje identyfikator, podaj go w zgłoszeniu.
 
-Następnie natychmiast usuniemy powiązane dane klienta. Delete Customer w RevenueCatDashboard lub z DELETE /subscribers/{app_user_id}Zgodnie z informacjami publicznymi o RevenueCat Usuń to na RevenueCat Zapisywać historię zakupu tego klienta. RevenueCat opisuje to jako wystarczające do żądania usunięcia zgodnie z GDPR. W przypadku zakończenia umowy dane, o których mowa w pkt 7 niniejszego rozporządzenia, Data Processing Addendum wydane lub usunięte, z zastrzeżeniem praktyki zabezpieczenia RevenueCatTerminy są pod [Czas przechowywania](#speicherdauer)Szczegóły dotyczące usunięcia znajdują się w [Deklaracja ochrony danych RevenueCat](https://www.revenuecat.com/privacy-policy).
+Niezwłocznie usuwamy dany rekord klienta funkcją Delete Customer w panelu RevenueCat lub przez DELETE /subscribers/{app_user_id}. Według publicznych informacji RevenueCat usuwa to przechowywaną przez RevenueCat historię zakupów tego klienta. RevenueCat wskazuje, że wystarcza to do realizacji żądania usunięcia na gruncie RODO. Po ustaniu umowy dane zwraca się lub usuwa zgodnie z pkt 7 Data Processing Addendum, z uwzględnieniem zasad tworzenia kopii zapasowych RevenueCat. Zobacz [okres przechowywania](#speicherdauer). Szczegóły usuwania opisano w [polityce prywatności RevenueCat](https://www.revenuecat.com/privacy-policy).
 
-Uruchomienie aplikacji lub rejestru danych w RevenueCat nie ogłasza subskrypcji. ogłasza je oddzielnie w Google Play lub w Apple App Store. dowody zakupu prowadzone przez Google lub Apple są zgodne z ich własnymi zasadami; zobacz [Czas przechowywania](#speicherdauer).
+Usunięcie aplikacji albo rekordu w RevenueCat nie kończy subskrypcji. Wypowiedz ją oddzielnie w Google Play lub w Apple App Store. Dowody zakupu zachowywane przez Google lub Apple podlegają ich własnym zasadom. Zobacz [okres przechowywania](#speicherdauer).
 
 ### Dostarczanie danych osobowych
 
-Przekazywanie danych osobowych nie jest wymagane przez prawo ani umowę. bez danych kontaktowych strona internetowa nie może być dostarczana; bez danych zakupu nie można ujawnić zakupionych funkcji. Nie ma automatycznego podejmowania decyzji, w tym profilowania.
+Podanie danych osobowych nie jest wymagane prawem ani umową. Bez danych połączenia nie można wyświetlić strony, a bez danych zakupu nie można aktywować zakupionych funkcji. Nie ma zautomatyzowanego podejmowania decyzji, w tym profilowania.
 
 ## 5. Twoje prawa
 

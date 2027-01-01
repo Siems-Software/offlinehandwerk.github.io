@@ -13,7 +13,7 @@ Njemačka
 Telefon: [+49 176 84328001](tel:+4917684328001)
 E-pošta: [info@offlinehandwerk.de](mailto:info@offlinehandwerk.de)
 
-Odvjetnik za zaštitu podataka nije imenovan, jer to nije zakonski obavezno (§ 38 BDSG).
+Službenik za zaštitu podataka nije imenovan jer ne postoji zakonska obveza imenovanja (§ 38 BDSG-a).
 
 ## 2. Ova web-stranica {#website}
 
@@ -31,7 +31,7 @@ Odabrani prikaz (svijetli ili tamni) pohranjuje se lokalno u pregledniku i ne pr
 
 ## 3. Kontakt e-poštom ili telefonom
 
-Ako nas kontaktirate, obrađujemo vaše podatke, tj. ime, kontaktne podatke i sadržaj vašeg poruke kako bismo odgovorili na vašu zahtjev. Pravna osnova je članak 6. stavak 1. točka b GDPR u mjeri u kojoj se zahtjev odnosi na ugovor, a u drugom članku 6. stavak 1. točka f GDPR. Naš legitimni interes je u odgovoru na vašu zahtjev. e-mailovi se primaju i pohranjuju putem poštanskog polja IONOS SE, Elgendorfer Str. 57, 56410 Montabaur, Njemačka.
+Kada nam se javiš, obrađujemo tvoje ime, podatke za kontakt i sadržaj poruke kako bismo odgovorili na upit. Ako se upit odnosi na ugovor, primjenjuje se članak 6. stavak 1. točka (b) GDPR-a, a u ostalim slučajevima članak 6. stavak 1. točka (f) GDPR-a. Naš je legitimni interes odgovoriti na upit. Poruke e-pošte primaju se i čuvaju putem pretinca društva IONOS SE, Elgendorfer Str. 57, 56410 Montabaur, Njemačka. Podatke brišemo kada nam više nisu potrebni, osim ako ih moramo čuvati na temelju zakona.
 
 ## 4. Aplikacija OfflineHandwerk {#app}
 
@@ -39,57 +39,57 @@ Ako nas kontaktirate, obrađujemo vaše podatke, tj. ime, kontaktne podatke i sa
 
 Svi sadržaji koje prikupljate u lokalnoj mobilnoj ili lokalnoj web aplikaciji, kao što su izračuni, podaci o klijentima, zaposlenicima i poslovnim podacima te logotip tvrtke, pohranjeni su isključivo lokalno na vašem uređaju. Mi nemamo pristup njima i ne prenesemo ih na vlastiti serveri. Aplikacija ne pruža automatsko oblaksko osiguranje tih sadržaja. Na Androidu ne sudjeluje u sustavnoj zaštiti (Auto Backup). Za zakonitost obrade tih podataka odgovorni ste vi sami.
 
-Ako se web aplikacija opcionalno radi u samostalno domaćinskom zajedničkom web načinu (Shared Web Mode), taj sadržaj umjesto toga nalazi se u SQLite bazu podataka na poslužitelju odgovarajućeg operatera. Ovaj operator upravlja pristupom, hostingom, kopiranjem, skladištenjem i brisanjem te pruža vlastitu, operativnu izjavu o zaštiti podataka; ova izjava o zaštiti podataka ne primjenjuje se na stranim podijeljenim institucijama.
+Ako je web-aplikacija pokrenuta u opcionalnom, samostalno hostanom dijeljenom web-načinu, sadržaj se umjesto toga nalazi u bazi SQLite na poslužitelju odgovarajućeg operatora. Operator upravlja pristupom, hostingom, sigurnosnim kopijama, čuvanjem i brisanjem te pruža vlastita pravila privatnosti. Ova pravila ne primjenjuju se na dijeljene instance kojima upravljaju treće strane.
 
-Aplikacija ne sadrži uslugu izvješćivanja o nesreći i vlastiti SDK analize. ona ne stvara profile korištenja vašeg rada. tekst, sadržaj obrasca, izračuni i sadržaj zaslona nisu prikupljeni.
+Aplikacija ne uključuje servis za prijavu rušenja ni vlastiti analitički SDK. Ne izrađuje profile o načinu na koji radiš. Ne prikuplja uneseni tekst, sadržaj obrazaca, kalkulacije ni sadržaj zaslona.
 
 ### ovlasti
 
-Aplikacija će pristupiti vašoj fotomedijskoj knjižnici samo ako odaberete logotip tvrtke.
+Aplikacija pristupa zbirci fotografija samo kada odabireš logotip tvrtke. Ne pristupa kameri ni mikrofonu.
 
 ### Kupnja u aplikaciji
 
-Kupnje se obavljaju putem Apple App Store ili Google Play. za obradu podataka o plaćanju odgovorni su Apple i Google.
+Kupnje se obrađuju putem Apple App Storea ili Google Playa. Apple i Google samostalno su odgovorni za obradu podataka o plaćanju.
 
-Za upravljanje i oslobađanje kupljenih funkcija koristimo RevenueCat, Inc. (Sjedinjene Države). RevenueCat za to obrađujemo pseudonimni ID, kao i podatke o kupnji i transakcijama. sadržaj iz aplikacije, poput izračuna ili podataka o kupcima, ne prenosi se. pravna osnova je članak 6. stavak 1. točka b GDPR, jer je obrada potrebna kako bi vam pružila kupljene funkcije. Za prijenos u SAD-u predviđeni su ugovorni uvjeti (Data Processing Addendum) od RevenueCat standardnih ugovornih klauzula EU-a (članak 46. stavak 2. točka c GDPR). Koliko dugo se ti podaci čuvaju, navodi se u [Vrijeme skladištenja](#speicherdauer).
+Kupljenim funkcijama upravljamo i aktiviramo ih putem RevenueCat, Inc. (SAD). RevenueCat pritom obrađuje pseudonimni identifikator i podatke o kupnji i transakcijama. Sadržaj aplikacije, primjerice kalkulacije ili podaci klijenata, ne prenosi se. Obrada je potrebna za pružanje kupljenih funkcija i temelji se na članku 6. stavku 1. točki (b) GDPR-a. Za prijenos u SAD ugovorni dodatak RevenueCata (Data Processing Addendum) predviđa standardne ugovorne klauzule EU-a (članak 46. stavak 2. točka (c) GDPR-a). Vidi [rok čuvanja](#speicherdauer).
 
 ### Procjena podataka o kupnji {#auswertung}
 
-Odgovornost za ovu obradu je Jan Siems, Hintergasse 28, 67308 BubenheimNjemačka, dostupna kao u [Oznaka pružatelja](/hr/imprint/).
+Za obradu je odgovoran Jan Siems, Hintergasse 28, 67308 Bubenheim, Njemačka. Podaci za kontakt navedeni su u [impresum](/hr/imprint/).
 
 Osim aktivacije kupljenih funkcija, podatke u RevenueCatu analiziramo samo da bismo utvrdili ukupan broj klijenata koji plaćaju, na temelju statusa prava pristupa offlinehandwerk_premium. Ni u aplikaciji ni u RevenueCatu ne mjerimo samostalno upotrebu aplikacije ili trajanje upotrebe. Zbirne statistike trgovine i upotrebe može, ako su dostupne, pružiti samo Google Play na vlastitu odgovornost. Uneseni tekst, sadržaj obrazaca, kalkulacije i sadržaj zaslona ne prikupljaju se. Ne izrađujemo profile i ne prikazujemo oglase. Za to ne koristimo dodatni SDK.
 
-Pravna osnova za procjenu ukupnog broja klijenata RevenueCat Članak 6. stavak 1. točka f GDPR. legitimni interes je znati broj plaćajućih klijenata. RevenueCat, Inc. i u SAD-u Google Play primatelj je podataka o kupnji iz postupka plaćanja. za prijenos u SAD-u primjenjuju se gore navedeni standardni ugovorni uvjeti EU-a iz Data Processing Addendum od RevenueCat (Članak 46. stavak 2. točka (c) DSGVO). [Vrijeme skladištenja](#speicherdauer)Vaša prava su navedena u odjeljku 5. RevenueCat Želite li, kako je ispod [Izbrišite vaše podatke](#loeschung) Opisano je .
+Analiza zbirnog broja klijenata u RevenueCatu temelji se na članku 6. stavku 1. točki (f) GDPR-a. Naš je legitimni interes znati broj klijenata koji plaćaju. RevenueCat, Inc. (SAD) primatelj je i izvršitelj obrade. Google Play prima podatke o kupnji nastale obradom plaćanja. Za prijenos u SAD vrijede navedene standardne ugovorne klauzule EU-a iz dodatka RevenueCata (Data Processing Addendum) prema članku 46. stavku 2. točki (c) GDPR-a. Vidi [rok čuvanja](#speicherdauer). Tvoja prava navedena su u odjeljku 5. Brisanje kod RevenueCata možeš zatražiti prema uputama u odjeljku [brisanje podataka](#loeschung).
 
 ### Dijeljenje i izvoz
 
-Ako podijelite, štampate ili pošaljete PDF-ove ili kopije putem e-pošte, aplikacija prenosi datoteku na aplikaciju ili uslugu koju odaberete.
+Kad dijeliš, ispisuješ ili šalješ e-poštom PDF ili sigurnosnu kopiju, aplikacija predaje datoteku aplikaciji ili usluzi koju odabereš. Mi ne primamo te podatke.
 
-Uz Premium možete sačuvati i vratiti lokalne podatke u aplikaciji. Izvoz stvara nešifrirani JSON datoteku s podacima o kupcima, izračunima i poslovanju. Kupnja nije uključena. Odaberete mjesto pohrane. Ne preuzimamo datoteku.
+Uz Premium možeš sigurnosno kopirati i vratiti lokalne podatke. Izvoz stvara nešifriranu JSON datoteku s podacima o klijentima, kalkulacijama i poslovanju, bez potvrda o kupnji. Odabireš mjesto pohrane. Mi ne prenosimo datoteku na poslužitelj.
 
 ### Vrijeme skladištenja {#speicherdauer}
 
-Lokalni podaci ostaju na vašem uređaju sve dok ih ne izbrišete u aplikaciji, izbrišete podatke o aplikaciji, obnovite aplikaciju ili ih uklonite.
+Lokalni podaci ostaju na uređaju dok ih ne izbrišeš u aplikaciji, ne očistiš podatke aplikacije, ne vratiš aplikaciju na početne postavke ili je ne deinstaliraš.
 
-Podatci u RevenueCat, tj. pseudonimni ID, povijest kupnje (uključujući tokenove kupnje, proizvod i datume) i otkaz će biti za trajanje ugovora s RevenueCat Na zahtjev ih odmah izbrišemo Delete Customerna Dashboardu ili s DELETE /subscribers/{app_user_id}U skladu s člankom 7. ovoga Pravilnika, Data Processing Addendum izdavanje ili uklanjanje, pod uvjetom da se zaštitna praksa RevenueCatZatražite uklanjanje, kao što je pod [Izbrišite vaše podatke](#loeschung) Opisano je .
+Pseudonimni identifikator, povijest kupnji (uključujući token kupnje, proizvod i vrijeme kupnje) i status pretplate kod RevenueCata čuvaju se dok traje ugovor s RevenueCatom. Na zahtjev ih odmah brišemo opcijom Delete Customer na nadzornoj ploči ili zahtjevom DELETE /subscribers/{app_user_id}. Po prestanku ugovora podaci se vraćaju ili brišu prema točki 7 Data Processing Addenduma, uz uvažavanje prakse sigurnosnog kopiranja RevenueCata. Način podnošenja zahtjeva opisan je u odjeljku [brisanje podataka](#loeschung).
 
-Izveštaj o isplati i prihodima Googlea (porezne dokumente) čuvamo 8 ili 10 godina. osam godina vrijedi za knjige, deset godina za knjige i godišnje račune (§ 147 AO, § 257 HGB).
+Googleova izvješća o isplatama i prihodima (porezna dokumentacija) čuvamo 8 ili 10 godina. Rok je 8 godina za knjigovodstvene isprave i 10 godina za poslovne knjige i godišnje financijske izvještaje (§ 147 AO-a i § 257 HGB-a). Rok počinje teći krajem kalendarske godine.
 
 Kupi i transakcijski podaci koje Google ili Apple sami pohranjuju usmjereni su prema vlastitim pravilima: [Izjava o zaštiti podataka Googlea](https://policies.google.com/privacy) i [Izjava o zaštiti podataka Applea](https://www.apple.com/legal/privacy/).
 
 ### Izbrišite vaše podatke {#loeschung}
 
-Ne postoji korisnički račun. sadržaj aplikacije možete otkloniti na uređaju: u aplikaciji, uklanjanjem podataka o aplikaciji ili vraćanjem aplikacije, ili uklanjanjem. nemamo te sadržaje i ne možemo ih izbrisati s daljine. datoteke koje ste već izvozili ili prenijeli, kao što su PDF-ovi i kopije, ostaju kod primatelja ili na mjestu pohrane koju ste odabrali.
+Korisnički račun ne postoji. Sadržaj možeš izbrisati na uređaju, u aplikaciji, brisanjem podataka aplikacije, vraćanjem aplikacije na početne postavke ili deinstalacijom. Nemamo taj sadržaj i ne možemo ga izbrisati na daljinu. Već izvezene ili podijeljene datoteke, poput PDF-ova ili sigurnosnih kopija, ostaju kod primatelja ili na mjestu koje si odabrao za pohranu.
 
-Korištenje podataka o kupnji Premium-abusa RevenueCat, Inc. (Sjedinjene Američke Države). U njemu se RevenueCat dobiva pseudonimni ID, kao i podaci o kupnji i transakciji, a ne sadržaj aplikacije. Sama obrada plaćanja nalazi se na Google Play Billing ili Appleu. Za brisanje podataka o kupnji sačuvanih u RevenueCat zatražite od nas: [info@offlinehandwerk.de](mailto:info@offlinehandwerk.de). Ako aplikacija prikazuje identifikaciju u upravljanju pretplatom, obavijestite ih.
+Podatke o kupnji Premium pretplate obrađuje RevenueCat, Inc. (SAD). RevenueCat prima pseudonimni identifikator i podatke o kupnji i transakcijama, a ne sadržaj aplikacije. Plaćanje obrađuje Google Play Billing ili Apple. Brisanje kupovnih podataka pohranjenih kod RevenueCata možeš zatražiti na [info@offlinehandwerk.de](mailto:info@offlinehandwerk.de). Ako aplikacija u upravljanju pretplatom prikazuje identifikator, navedi ga u zahtjevu.
 
-Odmah brišemo pripadajući zapis o korisniku pomoću opcije Delete Customer na nadzornoj ploči RevenueCata ili zahtjeva DELETE /subscribers/{app_user_id}. Prema javno dostupnim informacijama RevenueCata, time se briše povijest kupnji tog klijenta pohranjena u RevenueCatu. RevenueCat navodi da je to dovoljno za zahtjev za brisanje prema GDPR-u. Po prestanku ugovora podaci se vraćaju ili brišu u skladu s odjeljkom 7 dodatka o obradi podataka (Data Processing Addendum), uz iznimke koje proizlaze iz prakse sigurnosnog kopiranja RevenueCata. Rokovi su navedeni u odjeljku [Rok čuvanja](#speicherdauer). Pojedinosti o brisanju nalaze se u [pravilima privatnosti RevenueCata](https://www.revenuecat.com/privacy-policy).
+Odmah brišemo pripadajući zapis o korisniku pomoću opcije Delete Customer na nadzornoj ploči RevenueCata ili zahtjeva DELETE /subscribers/{app_user_id}. Prema javno dostupnim informacijama RevenueCata, time se briše povijest kupnji tog klijenta pohranjena u RevenueCatu. RevenueCat navodi da je to dovoljno za zahtjev za brisanje prema GDPR-u. Po prestanku ugovora podaci se vraćaju ili brišu u skladu s odjeljkom 7 dodatka o obradi podataka (Data Processing Addendum), uz iznimke koje proizlaze iz prakse sigurnosnog kopiranja RevenueCata. Rokovi su navedeni u odjeljku [rok čuvanja](#speicherdauer). Pojedinosti o brisanju nalaze se u [pravilima privatnosti RevenueCata](https://www.revenuecat.com/privacy-policy).
 
-Izbrišite aplikaciju ili zapis podataka u RevenueCat ne otkaže pretplatnicu. otkažite je odvojeno u Google Play ili u Apple App Store. dokazi o kupnji koje Google ili Apple sami provode usmjereni su prema njihovim vlastitim pravilima; pogledajte [Vrijeme skladištenja](#speicherdauer).
+Brisanje aplikacije ili zapisa u RevenueCatu ne otkazuje pretplatu. Otkaži je zasebno na Google Playu ili u Apple App Storeu. Potvrde o kupnji koje Google ili Apple čuvaju podliježu njihovim pravilima. Vidi [rok čuvanja](#speicherdauer).
 
 ### pružanje osobnih podataka
 
-Prikupljanje osobnih podataka nije zakonski ili ugovorni zahtjev. bez podataka o povezivanju, web stranica se ne može dostaviti; bez podataka o kupnji, kupljene funkcije se ne mogu otključiti.
+Davanje osobnih podataka nije obvezno prema zakonu niti prema ugovoru. Bez podataka o povezivanju nije moguće isporučiti web-stranicu, a bez podataka o kupnji nije moguće omogućiti kupljene funkcije. Nema automatiziranog donošenja odluka, uključujući profiliranje.
 
 ## 5. Tvoja prava
 

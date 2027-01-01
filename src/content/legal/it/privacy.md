@@ -13,7 +13,7 @@ Germania
 Telefono: [+49 176 84328001](tel:+4917684328001)
 E-mail: [info@offlinehandwerk.de](mailto:info@offlinehandwerk.de)
 
-Un responsabile per la protezione dei dati non è nominato in quanto non esiste alcuna obbligazione legale (§ 38 BDSG).
+Non è stato designato un responsabile della protezione dei dati, poiché non vi è un obbligo di legge (§ 38 BDSG).
 
 ## 2. Questo sito web {#website}
 
@@ -37,9 +37,9 @@ Se ci contatti, elaboreremo i tuoi dati, vale a dire il nome, i dati di contatto
 
 ### Storaggio dati locale
 
-Tutti i contenuti che si raccolgono nell'app locale mobile o locale web, ad esempio calcoli, dati clienti, dipendenti e operativi e il logo aziendale, vengono memorizzati esclusivamente localmente sul vostro dispositivo. Non abbiamo accesso a essi e non li trasmettiamo ai propri server. L'app non fornisce alcun backup cloud automatico di questi contenuti. Su Android non partecipa alla backup del sistema (Auto Backup).
+Tutti i contenuti inseriti nell’app mobile locale o nella versione web locale, come preventivi, dati di clienti, dipendenti e dell’attività e il logo aziendale, sono salvati esclusivamente sul tuo dispositivo. Non abbiamo accesso a questi contenuti e non li trasferiamo sui nostri server. L’app non crea un backup automatico nel cloud e su Android non partecipa al backup di sistema (Auto Backup). Spetta a te garantire la liceità del trattamento di questi dati.
 
-Se l'applicazione Web viene eseguita opzionalmente nel modo web condiviso (modo web condiviso), invece, questi contenuti si trovano nella banca dati SQLite sul server del singolo operatore. Questo operatore gestisce l'accesso, l'hosting, le backup, la conservazione e la cancellazione e fornisce una propria dichiarazione di privacy, specifica per l'operatore; questa dichiarazione di privacy non si applica a instanti condivisi esteri.
+Se scegli di usare l’app web in modalità condivisa e con hosting autonomo, questi contenuti sono invece conservati in un database SQLite sul server del relativo gestore. Il gestore regola accesso, hosting, backup, conservazione e cancellazione e pubblica una propria informativa. La presente informativa non si applica alle istanze condivise gestite da terzi.
 
 L'app non contiene alcun servizio di reporting di crash e nessun SDK di analisi personale. non crea profili di utilizzo del tuo lavoro. non vengono registrati dati di testo, contenuti del modulo, calcoli e contenuti dello schermo.
 
@@ -49,47 +49,47 @@ L'app può accedere alla tua fotomedia solo se scegli un logo aziendale. l'app n
 
 ### Acquisti in app
 
-Gli acquisti vengono effettuati tramite il Apple App Store o Google Play. Apple e Google sono responsabili per il trattamento dei dati di pagamento.
+Gli acquisti sono gestiti tramite Apple App Store o Google Play. Apple e Google sono autonomamente responsabili del trattamento dei dati di pagamento.
 
-Per gestire e rilasciare le funzioni acquistate utilizziamo RevenueCat, Inc. (USA). RevenueCat per elaborare un ID pseudonimo nonché i dati di acquisto e transazione. I contenuti dell'app, come calcoli o dati dei clienti, non vengono trasmessi. La base giuridica è l'articolo 6 paragrafo 1 lettera b della GDPR, perché il trattamento è necessario per fornire le funzioni acquistate. Per la trasmissione negli Stati Uniti sono previsti i termini del contratto (Data Processing Addendum) della RevenueCat Clausole contrattuali standard UE (articolo 46 paragrafo 2 lettera c della GDPR). Quanto tempo questi dati saranno memorizzati è riportato sotto [Durata di memorizzazione](#speicherdauer).
+Utilizziamo RevenueCat, Inc. (USA) per gestire e sbloccare le funzioni acquistate. A tale scopo RevenueCat tratta un identificativo pseudonimo e i dati di acquisto e di transazione. Non trasmettiamo i contenuti dell’app, quali preventivi o dati dei clienti. Il trattamento è necessario per fornire le funzioni acquistate e si fonda sull’articolo 6, paragrafo 1, lettera b del GDPR. Per il trasferimento negli Stati Uniti, il Data Processing Addendum di RevenueCat prevede le clausole contrattuali tipo dell’UE (articolo 46, paragrafo 2, lettera c del GDPR). Vedi il [periodo di conservazione](#speicherdauer).
 
 ### Valutazione dei dati di acquisto {#auswertung}
 
-Il responsabile di questo trattamento è Jan Siems, Hintergasse 28, 67308 Bubenheim, Germania, disponibile come nel [Il marchio del fornitore](/it/imprint/).
+Il responsabile di questo trattamento è Jan Siems, Hintergasse 28, 67308 Bubenheim, Germania, disponibile come nel [informazioni legali](/it/imprint/).
 
 Oltre a sbloccare le funzioni acquistate, analizziamo i dati in RevenueCat soltanto per ricavare il numero aggregato dei clienti paganti in base allo stato dell’abilitazione offlinehandwerk_premium. Né l’app né RevenueCat misurano per nostro conto l’utilizzo dell’app o il tempo di utilizzo. Solo Google Play può eventualmente fornire statistiche aggregate sullo store e sull’utilizzo sotto la propria responsabilità. Non raccogliamo testi inseriti, contenuti dei moduli, preventivi o contenuti dello schermo. Non effettuiamo profilazione né pubblicità, né usiamo un altro SDK a tale scopo.
 
-La base giuridica per la valutazione del numero totale di clienti RevenueCat è Art. 6 Abs.1 lit. f DSGVO. l'interesse legittimo è quello di conoscere il numero dei clienti che pagano. RevenueCat, Inc. e gli Stati Uniti). Google Play è il destinatario dei dati di acquisto derivanti dal trattamento del pagamento. per la trasmissione negli Stati Uniti si applicano le precedenti clausole contrattuali standard dell'UE a partire da Data Processing Addendum di RevenueCat (Articolo 46 paragrafo 2 lit. c DSGVO) La durata del memorandum è [Durata di memorizzazione](#speicherdauer)I tuoi diritti sono riportati nella sezione 5.La cancellazione RevenueCat Chiedi come sotto [Eliminazione dei tuoi dati](#loeschung) descritto .
+La base giuridica per l’analisi del numero aggregato di clienti in RevenueCat è l’articolo 6, paragrafo 1, lettera f del GDPR. Il nostro legittimo interesse è conoscere il numero di clienti paganti. Il destinatario e responsabile del trattamento è RevenueCat, Inc. (USA). Google Play riceve i dati di acquisto derivanti dal pagamento. Per i trasferimenti negli Stati Uniti si applicano le clausole contrattuali tipo dell’UE sopra richiamate, contenute nel Data Processing Addendum di RevenueCat (articolo 46, paragrafo 2, lettera c del GDPR). Consulta il [periodo di conservazione](#speicherdauer). I tuoi diritti sono indicati nella sezione 5. Per chiedere la cancellazione presso RevenueCat, vedi [cancellazione dei tuoi dati](#loeschung).
 
 ### Divisione e esportazione
 
-Se condividi, stampai o invia PDF o backup tramite e-mail, l'app trasmette il file all'app o al servizio che scegli.
+Se condividi, stampi o invii via e-mail PDF o backup, l’app consegna il file all’applicazione o al servizio che scegli. Noi non riceviamo questi dati.
 
 Con Premium è possibile salvare e ripristinare i dati locali nell'app. L'esportazione genera un file JSON non crittografato con dati clienti, calcoli e operazioni. I documenti di acquisto non sono inclusi. Seleziona il luogo di archiviazione. Non caricamo il file.
 
 ### Durata di memorizzazione {#speicherdauer}
 
-I dati locali rimangono sul tuo dispositivo fino a quando non li rimuovi nell'app, i dati dell'app vengono rimossi, l'app viene ripristinata o vengono rimossi.
+I dati locali restano sul tuo dispositivo finché non li elimini nell’app, cancelli i dati dell’app, reimposti l’app o la disinstalli.
 
-I dati di RevenueCat, cioè il pseudonimo ID, la storia dell'acquisto (inclusi i token di acquisto, prodotto e tempi) e il deposito sono memorizzati per la durata del contratto con RevenueCat. Su richiesta li cancellamo immediatamente tramite Delete Customer, nel dashboard o con DELETE /subscribers/{app_user_id}. Al termine del contratto saranno rilasciati o cancellati secondo il punto 7 del Data Processing Addendum, a condizione della prassi di backup di RevenueCat. La cancellazione viene richiesta come descritta in [Eliminazione dei tuoi dati](#loeschung) .
+L’identificativo pseudonimo, la cronologia degli acquisti (compresi token di acquisto, prodotti e date) e lo stato dell’abbonamento sono conservati per la durata del contratto con RevenueCat. Su richiesta li cancelliamo immediatamente tramite Delete Customer nella dashboard o tramite DELETE /subscribers/{app_user_id}. Alla cessazione del contratto sono restituiti o cancellati ai sensi del punto 7 del Data Processing Addendum, fatte salve le prassi di backup di RevenueCat. Per fare richiesta, vedi [cancellazione dei tuoi dati](#loeschung).
 
-I rapporti di pagamento e di reddito di Google (documenti fiscali) vengono conservati per 8 anni e 10 anni. otto anni si applicano ai documenti di prenotazione, dieci anni per i libri e le bollette annuali (§ 147 AO, § 257 HGB).
+Conserviamo i report sui versamenti e sui ricavi di Google, vale a dire la documentazione fiscale, per 8 o 10 anni. Il termine è di 8 anni per i giustificativi contabili e di 10 anni per i libri contabili e i bilanci annuali (§ 147 AO e § 257 HGB). Decorre dalla fine dell’anno solare.
 
 I dati di acquisto e transazione memorizzati da Google o Apple stessi sono diretti secondo le loro regole: [Dichiarazione sulla privacy di Google](https://policies.google.com/privacy) e [Dichiarazione sulla privacy di Apple](https://www.apple.com/legal/privacy/).
 
 ### Eliminazione dei tuoi dati {#loeschung}
 
-Non c'è un account utente. il contenuto dell'app viene rimosso sul dispositivo: nell'app, rimuovendo i dati dell'app o restituendo l'app, o disinstallando. non abbiamo questi contenuti e non possiamo rimuoverli da lontano. i file che hai già esportato o distribuito, come PDF e backup, rimangono al destinatario o al luogo di archiviazione che hai scelto.
+Non esiste un account utente. Puoi eliminare il contenuto sul dispositivo dentro l’app, cancellando i dati dell’app, reimpostandola o disinstallandola. Non disponiamo di questi contenuti e non possiamo cancellarli a distanza. I file già esportati o condivisi, come PDF e backup, restano presso il destinatario o nel luogo di archiviazione che hai scelto.
 
 I dati di acquisto del Premium abbonamento sono elaborati RevenueCat, Inc. (USA). In questo caso RevenueCat riceve un ID pseudonimo e dati di acquisto e transazione, non il contenuto dell'app. Il trattamento dei pagamenti stesso è presso Google Play Billing o Apple. La cancellazione dei dati di acquisto memorizzati presso RevenueCat ti chiedi a noi: [info@offlinehandwerk.de](mailto:info@offlinehandwerk.de). Se l'app mostra un ID nella gestione dell'abbonamento, segnalalo.
 
-Rimuoviamo immediatamente il file di dati del cliente correlato Delete Customer nel RevenueCatDashboard o con DELETE /subscribers/{app_user_id}Secondo le informazioni pubbliche di RevenueCat Rimuovere ciò che è RevenueCat Storia di acquisto memorizzata di questo cliente. RevenueCat descrive questo come sufficiente per una richiesta di cancellazione secondo il GDPR. In caso di conclusione del contratto, i dati di cui al paragrafo 7 della Data Processing Addendum rilasciato o cancellato, a condizione della pratica di RevenueCatI termini sono sotto [Durata di memorizzazione](#speicherdauer)I dettagli sulla rimozione sono presenti nel [Dichiarazione sulla protezione dei dati RevenueCat](https://www.revenuecat.com/privacy-policy).
+Cancelliamo immediatamente il record del cliente tramite Delete Customer nel pannello RevenueCat o tramite DELETE /subscribers/{app_user_id}. Secondo le informazioni pubbliche di RevenueCat, questa operazione cancella la cronologia degli acquisti del cliente conservata da RevenueCat. RevenueCat la indica come sufficiente per una richiesta di cancellazione ai sensi del GDPR. Alla cessazione del contratto i dati sono restituiti o cancellati ai sensi del punto 7 del Data Processing Addendum, fatte salve le prassi di backup di RevenueCat. Consulta il [periodo di conservazione](#speicherdauer). Per i dettagli vedi l’[informativa di RevenueCat](https://www.revenuecat.com/privacy-policy).
 
-La cancellazione dell'app o del file di RevenueCat non annulla l'abbonamento. annulla separatamente Google Play o Apple App Store. le prove di acquisto che Google o Apple stessa fornisce sono disciplinate dalle proprie regole; vedi [Durata di memorizzazione](#speicherdauer).
+Cancellare l’app o il record presso RevenueCat non annulla l’abbonamento. Disdici separatamente l’abbonamento su Google Play o nell’Apple App Store. I documenti di acquisto conservati da Google o Apple seguono le rispettive regole. Vedi il [periodo di conservazione](#speicherdauer).
 
 ### Fornitura di dati personali
 
-La fornitura di dati personali non è obbligatoria dalla legge o dal contratto. senza i dati di connessione, il sito web non può essere fornito; senza i dati di acquisto, le funzioni acquistate non possono essere rilasciate.
+Il conferimento di dati personali non è obbligatorio per legge né per contratto. Senza i dati di connessione non è possibile erogare il sito web e senza i dati di acquisto non è possibile sbloccare le funzioni acquistate. Non si effettuano decisioni automatizzate, compresa la profilazione.
 
 ## 5. I tuoi diritti
 
@@ -97,6 +97,6 @@ Hai il diritto di informazioni (articolo 15 del GDPR), correzione (articolo 16 d
 
 ### Diritto di controversia
 
-Avete il diritto di contestare in qualsiasi momento il trattamento dei vostri dati personali a norma dell'articolo 6, paragrafo 1, lettera f DSGVO per motivi che derivano dalla vostra situazione particolare.In caso di controversia, non trattamo più i dati, a meno che non possiamo dimostrare ragioni protette obbligatorie che superano i vostri interessi, diritti e libertà, o il trattamento serve alla rivendicazione, esercizio o difesa di richieste legali (art. 21, paragrafo 1 e 4 DSGVO).
+Hai il diritto di opporti in qualsiasi momento, per motivi connessi alla tua situazione particolare, al trattamento dei tuoi dati personali fondato sull’articolo 6, paragrafo 1, lettera f del GDPR. In caso di opposizione non trattiamo più i dati, salvo che dimostriamo motivi legittimi cogenti che prevalgono sui tuoi interessi, diritti e libertà oppure che il trattamento serva ad accertare, esercitare o difendere un diritto in sede giudiziaria (articolo 21, paragrafi 1 e 4 del GDPR).
 
 Hai inoltre il diritto di presentare un reclamo presso un'autorità di controllo sulla protezione dei dati (art. 77 DSGVO).Per noi è competente: l'Ufficiale nazionale per la protezione dei dati e la libertà dell'informazione Rheinland-Pfalz, Hintere Bleiche 34, 55116 Mainz.

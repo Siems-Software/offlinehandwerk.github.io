@@ -13,7 +13,7 @@ Almanya
 Telefon: [+49 176 84328001](tel:+4917684328001)
 E-posta: [info@offlinehandwerk.de](mailto:info@offlinehandwerk.de)
 
-Bir veri koruma yetkilisi belirlenmemiştir, çünkü bunun için yasal bir yükümlülük yoktur (BDSG § 38).
+Yasal bir zorunluluk bulunmadığından veri koruma görevlisi atanmamıştır (BDSG § 38).
 
 ## 2. Bu web sitesi {#website}
 
@@ -39,53 +39,53 @@ Bizimle iletişime geçtiğinde sorunu yanıtlamak için adını, iletişim bilg
 
 Yerel mobil veya yerel web uygulamasında topladığınız tüm içerikler, örneğin hesaplamalar, müşteri, çalışan ve işletme verileri ve şirket logonuz yalnızca cihazınızda yerel olarak kaydedilir. buna erişemeyeceğiz ve kendi sunucularımıza aktarmayacağız. uygulama bu içeriğin otomatik bulut güvenliğini sağlamaz. Android'de sistem güvenliğine (Auto Backup) katılmıyor. Bu verilerin işlenmesinin meşruiyetinden dolayı siz sorumlu olursunuz.
 
-Web uygulaması seçmeli olarak kendi ev sahipliği ortak web modunda ( paylaşılmış web modunda) çalışırsa, bu içerik yerine SQLite veritabanında ilgili operatörün sunucusundadır. Bu operatör erişim, barındırma, yedekleme, depolama ve silme kontrol eder ve kendi, işletmeye özgü bir veri koruma beyanı sunar; bu veri koruma beyanı yabancı paylaşılan kuruluşlar için geçerli değildir.
+Web uygulaması isteğe bağlı olarak kendi sunucunda barındırılan paylaşımlı web modunda çalıştırılırsa bu içerik, ilgili işletmecinin sunucusundaki SQLite veritabanında tutulur. Erişimi, barındırmayı, yedeklemeyi, saklamayı ve silmeyi işletmeci yönetir ve kendi dağıtımına özgü bir gizlilik bildirimi sağlar. Bu bildirim, başkaları tarafından işletilen paylaşımlı kurulumları kapsamaz.
 
-Uygulama herhangi bir kaza raporlama hizmeti ve kendi analiz SDK içermez. işinizin kullanım profilleri oluşturmaz. metin girişleri, form içeriği, hesaplamalar ve ekran içeriği kaydedilmez.
+Uygulamada çökme bildirimi hizmeti veya uygulamaya ait analiz SDK’sı yoktur. Uygulama, çalışmalarına ilişkin kullanım profili oluşturmaz. Metin girişleri, form içerikleri, hesaplamalar ve ekran içerikleri toplanmaz.
 
 ### Yetkileri
 
-Uygulama yalnızca bir şirket logosunu seçtiğinizde fotoğraf medya dosyanızı kullanır. kamera ve mikrofonda uygulama kullanılmaz.
+Uygulama, yalnızca bir şirket logosu seçtiğinde fotoğraf kitaplığına erişir. Kameraya ve mikrofona erişmez.
 
 ### In-App Satışları
 
 Satın alma işlemleri Apple App Store veya Google Play aracılığıyla yapılır. ödeme verilerinin işlenmesinden Apple ve Google bağımsız olarak sorumludur.
 
-Satın alınan fonksiyonları yönetmek ve serbest bırakmak için kullanıyoruz RevenueCat, Inc. (ABD). RevenueCat bu amaçla bir pseudonym ID yanı sıra satın alma ve işlem verilerini işleriz. uygulama içeriği, hesaplamalar veya müşteri verileri gibi, iletilmez. yasal dayanağı DSGVO'nun 6. Maddesinin 1. Paragrafı b'dır, çünkü işleme satın alınan fonksiyonları sağlamak için gereklidir. ABD'ye iletilmesi için sözleşme koşulları (Data Processing Addendum) RevenueCat AB standart sözleşme koşulları (GDPR'nin 46. Maddesinin 2. Paragrafı c'dir). Bu verilerin ne kadar süre saklandığı aşağıda belirtilmiştir [depolama süresi](#speicherdauer).
+Satın alınan özellikleri yönetmek ve etkinleştirmek için RevenueCat, Inc. (ABD) kullanıyoruz. RevenueCat bu amaçla takma adlı bir kimlik ile satın alma ve işlem verilerini işler. Hesaplamalar ve müşteri verileri gibi uygulama içerikleri aktarılmaz. İşleme satın alınan özellikleri sağlamak için gereklidir ve hukuki dayanağı GDPR Madde 6 fıkra 1 bent (b) hükmüdür. ABD’ye aktarım için RevenueCat’in Veri İşleme Eki (Data Processing Addendum) AB standart sözleşme maddelerini öngörür (GDPR Madde 46 fıkra 2 bent (c)). Verilerin ne kadar saklandığı [saklama süresi](#speicherdauer) bölümünde açıklanır.
 
 ### Satın alma verilerinin değerlendirilmesi {#auswertung}
 
-Bu işlemin sorumlusu Jan Siems, Hintergasse 28, 67308 Bubenheim, Almanya, ulaşılabilir olduğu gibi [Tedarikçi işareti](/tr/imprint/).
+Bu işlemin sorumlusu Jan Siems, Hintergasse 28, 67308 Bubenheim, Almanya, ulaşılabilir olduğu gibi [yasal bildirim](/tr/imprint/).
 
 Satın alınan özellikleri etkinleştirmenin yanı sıra RevenueCat verilerini yalnızca offlinehandwerk_premium erişim hakkının durumuna göre ödeme yapan müşterilerin toplam sayısını belirlemek için değerlendiriyoruz. Uygulamada veya RevenueCat üzerinden uygulama kullanımını ya da kullanım süresini kendimiz ölçmüyoruz. Mağaza ve kullanım istatistikleri varsa bunları toplu olarak yalnızca Google Play kendi sorumluluğunda sağlar. Metin girişleri, form içerikleri, hesaplamalar ve ekran içerikleri toplanmaz. Profilleme ve reklam yapılmaz. Bunun için başka bir SDK kullanmıyoruz.
 
-Müşteri sayısının değerlendirilmesi için yasal temel RevenueCat DSGVO 6. maddesinin 1. f paragrafı. haklı çıkar, ödeme yapan müşterilerin sayısını bilmektir. alıcı ve sipariş işleyicisi RevenueCat, Inc. Amerika Birleşik Devletleri ) Google Play Ödeme işleminden alınan satın alma verilerinin alıcısıdır. ABD'ye gönderilmesi için, yukarıda belirtilen AB standart sözleşme koşulları uygulanır. Data Processing Addendum tarafından RevenueCat (GDPR’nin 46. maddesinin 2. fıkrası c) Bu maddeye göre [depolama süresi](#speicherdauer)5. Bölümde yer alan haklarınızı silin. RevenueCat aşağıdaki gibi talep ediyorsun [Bilgilerinizi Kaldırmak](#loeschung) Açıklandı .
+RevenueCat’te toplam müşteri sayısını değerlendirmenin hukuki dayanağı GDPR Madde 6 fıkra 1 bent (f) hükmüdür. Meşru menfaatimiz ödeme yapan müşteri sayısını bilmektir. Verilerin alıcısı ve veri işleyeni RevenueCat, Inc. (ABD) şirketidir. Google Play, ödeme işlemlerinden gelen satın alma verilerinin alıcısıdır. ABD’ye aktarıma RevenueCat’in Veri İşleme Eki’nde (Data Processing Addendum) yer alan, yukarıda belirtilen AB standart sözleşme maddeleri uygulanır (GDPR Madde 46 fıkra 2 bent (c)). [saklama süresi](#speicherdauer) ilgili bölümde, hakların ise 5. bölümde açıklanır. RevenueCat’te silme talep etmek için [verilerinin silinmesi](#loeschung) bölümüne bak.
 
 ### Paylaşım ve ihracat
 
-PDF'leri veya yedeklemeyi paylaşırsanız, yazdırırsanız veya e-posta yoluyla gönderirseniz, uygulama dosyayı seçtiğiniz uygulamaya veya hizmetine aktarır.
+PDF veya yedek dosyalarını paylaştığında, yazdırdığında ya da e-postayla gönderdiğinde uygulama, dosyayı seçtiğin uygulamaya veya hizmete iletir. Bu verileri biz almayız.
 
-Premium ile uygulamada yerel verileri güvence altına alabilir ve geri kazanabilirsiniz. ihracat, müşteri, hesaplama ve işletme verileri ile şifrelenmemiş bir JSON dosyası oluşturur. satın alma belgeleri içermez. depolama yeri seçersiniz. dosyayı yüklemeyeceğiz.
+Premium ile yerel verileri uygulama içinde yedekleyebilir ve geri yükleyebilirsin. Dışa aktarma işlemi, müşteri, hesaplama ve işletme verilerini içeren şifrelenmemiş bir JSON dosyası oluşturur. Satın alma makbuzları dâhil değildir. Saklama yerini sen seçersin. Dosyayı sunucuya yüklemeyiz.
 
 ### depolama süresi {#speicherdauer}
 
-Yerel veriler, uygulamadan silinene kadar cihazınızda kalır, uygulama verilerini silinene kadar, uygulamayı geri yüklemeye veya kaldırana kadar.
+Yerel veriler, uygulamada silene, uygulama verilerini temizleyene, uygulamayı sıfırlayana veya kaldırana kadar cihazında kalır.
 
-Bilgiler için RevenueCatYani, pseudonyum kimliği, satın alma geçmişi (satın alma tokenleri, ürün ve zamanları dahil) ve sözleşme süresi boyunca abostatus ile RevenueCat İsteğe bağlı olarak hemen silinir. Delete CustomerDashboard'da ya da DELETE /subscribers/{app_user_id}Sözleşmenin 7. maddesi uyarınca sözleşme Data Processing Addendum -Güvenlik uygulaması uyarınca yayınlanan veya silinmiş RevenueCatİstifa talep edersiniz, aşağıdaki gibi [Bilgilerinizi Kaldırmak](#loeschung) Açıklandı .
+RevenueCat’teki takma adlı kimlik, satın alma geçmişi (satın alma belirteci, ürün ve işlem zamanları dâhil) ve abonelik durumu RevenueCat ile yapılan sözleşme boyunca saklanır. Talep üzerine gösterge panelindeki Delete Customer seçeneğiyle veya DELETE /subscribers/{app_user_id} komutuyla hemen silinir. Sözleşme sona erdiğinde, RevenueCat’in yedekleme uygulamaları saklı kalmak üzere, bu veriler Veri İşleme Eki’nin (Data Processing Addendum) 7. maddesi uyarınca iade edilir veya silinir. Talep yöntemi [verilerinin silinmesi](#loeschung) bölümünde açıklanır.
 
-Google'ın ödeme ve gelir raporları (vergi belgeleri) 8 veya 10 yıl boyunca saklanır. sekiz yıl rezervasyon belgeleri için geçerlidir, on yıl kitaplar ve yıllık hesaplar için (§ 147 AO, § 257 HGB).
+Google’ın ödeme ve gelir raporlarını (vergi belgeleri) türlerine göre 8 veya 10 yıl saklıyoruz. Muhasebe belgeleri için süre 8 yıl, defterler ve yıllık mali tablolar için 10 yıldır (AO § 147, HGB § 257). Süre takvim yılının sonunda başlar.
 
 Google veya Apple tarafından kaydedilen satın alma ve işlem verileri kendi kurallarına göre yönlendirilir: [Google'ın Gizlilik Bildirgesi](https://policies.google.com/privacy) ve [Apple'ın Gizlilik Bildirgesi](https://www.apple.com/legal/privacy/).
 
 ### Bilgilerinizi Kaldırmak {#loeschung}
 
-Kullanıcı hesabı yok. uygulama içeriğini cihazınızda silinir: uygulamada, uygulama verilerini silerek veya uygulamayı geri yüklemek veya kaldırarak. bu içeriği yok ve uzaktan silemezsiniz. zaten ihraç ettiğiniz veya iletmiş olduğunuz dosyalar, örneğin PDF'ler ve yedekler, alıcının yanında veya seçtiğiniz depolama alanında kalır.
+Kullanıcı hesabı yoktur. Uygulama içeriğini cihazında uygulama içinden, uygulama verilerini silerek, uygulamayı sıfırlayarak veya kaldırarak silebilirsin. Bu içerikler bizde bulunmadığı için onları uzaktan silemeyiz. Daha önce dışa aktardığın veya paylaştığın PDF’ler ve yedekler gibi dosyalar, alıcıda veya seçtiğin depolama konumunda kalır.
 
-Satın Alma Bilgileri Premiumİkisi işlenir RevenueCat, Inc. ABD’de ise bu RevenueCat bir pseudonyum kimlik ve satın alma ve işlem verileri değil, uygulama içeriği. ödeme işleminin kendisi Google Play Billing Apple’ın kaldırılması RevenueCat Satın alma bilgilerini bizimle talep edersiniz: [info@offlinehandwerk.de](mailto:info@offlinehandwerk.de). App abonelik yönetimi'nde bir kimlik görüntülendiğinde, bunu bildirin.
+Premium aboneliğine ilişkin satın alma verilerini RevenueCat, Inc. (ABD) işler. RevenueCat, uygulama içeriğini almaz. Yalnızca takma adlı kimliği ve satın alma ile işlem verilerini alır. Ödemeyi Google Play Billing veya Apple işler. RevenueCat’te tutulan satın alma verilerinin silinmesini [info@offlinehandwerk.de](mailto:info@offlinehandwerk.de) adresinden isteyebilirsin. Uygulama abonelik yönetiminde bir kimlik gösteriyorsa onu da belirt.
 
-Müşteri verilerini hemen sileceğiz. Delete Customer içinde RevenueCat-Dashboard veya ile DELETE /subscribers/{app_user_id}Halkla İlişkiler’in açıklamalarına göre RevenueCat Çıkarın bu RevenueCat Bu müşterinin satın alma geçmişi kaydedildi. RevenueCat Bu, DSGVO’ya göre bir silme talebinde yeterli olduğunu ifade eder. sözleşmenin sona ermesi durumunda, 7 nci paragrafta belirtilen veriler Data Processing Addendum -Güvenlik uygulaması uyarınca yayınlanan veya silinmiş RevenueCatTarihler aşağıda duruyor [depolama süresi](#speicherdauer)Kaldırma detayları içinde yer almaktadır. [Kişisel Verilerin Korunması RevenueCat](https://www.revenuecat.com/privacy-policy).
+İlgili müşteri kaydını RevenueCat gösterge panelindeki Delete Customer seçeneğiyle veya DELETE /subscribers/{app_user_id} komutuyla hemen sileriz. RevenueCat’in kamuya açık açıklamalarına göre bu işlem, müşterinin RevenueCat’te saklanan satın alma geçmişini kaldırır. RevenueCat, bu işlemin GDPR kapsamındaki silme talebini karşılamak için yeterli olduğunu belirtir. Sözleşme sona erdiğinde, RevenueCat’in yedekleme uygulamaları saklı kalmak üzere, veriler Veri İşleme Eki’nin (Data Processing Addendum) 7. maddesi uyarınca iade edilir veya silinir. Süreler [saklama süresi](#speicherdauer) bölümünde yer alır. Silmeye ilişkin ayrıntılar [RevenueCat gizlilik bildiriminde](https://www.revenuecat.com/privacy-policy) açıklanır.
 
-Bu uygulama veya veri kaynağının silinmesi RevenueCat aboneliği iptal etmez. ayrı olarak iptal edin Google Play veya Apple App Store. Google veya Apple'ın kendisi tarafından yürütülen satın alma kanıtı kendi kurallarına göre yönlendirilir; bak [depolama süresi](#speicherdauer).
+Uygulamayı kaldırmak veya RevenueCat’teki kaydı silmek aboneliği feshetmez. Google Play veya Apple App Store üzerinden ayrıca feshetmen gerekir. Google veya Apple’ın kendi tuttuğu satın alma kayıtları kendi kurallarına tabidir. Bkz. [saklama süresi](#speicherdauer).
 
 ### Kişisel verilerin sağlanması
 
@@ -97,6 +97,6 @@ Bilgi (GDPR 15. madde), düzeltme (GDPR 16. madde), silme (GDPR 17. madde), işl
 
 ### Çelişkiler hakkı
 
-Özel durumunuzdan kaynaklanan sebeplerden dolayı, kişisel verilerinizin DSGVO’nun 6. maddesinin 1. f) paragrafı uyarınca işlenmesine herhangi bir zamanda itiraz etme hakkına sahipsiniz. itiraz durumunda verileri artık işleyemeyeceğiz, ancak çıkarlarınız, haklarınız ve özgürlüklerinizin üstesinden gelen zorunlu koruyucu nedenleri kanıtlayabiliriz ya da işleme yasal taleplerin uygulanması, uygulanması veya savunulması amacıyla yapılacaktır (GDPR 21. maddesinin 1. ve 4. paragrafları).
+Özel durumundan kaynaklanan nedenlerle GDPR Madde 6 fıkra 1 bent (f) kapsamındaki kişisel veri işlemeye her zaman itiraz edebilirsin. İtiraz hâlinde, çıkarlarına, hak ve özgürlüklerine göre ağır basan zorunlu meşru nedenleri kanıtlayamadığımız veya işleme bir hakkın ileri sürülmesi, kullanılması ya da savunulması için gerekli olmadığı sürece verileri artık işlemeyiz (GDPR Madde 21 fıkra 1 ve 4).
 
 Ayrıca, bir veri koruma denetim yetkilisine şikayet etme hakkına sahipsiniz (GDPR 77. madde). Bizim için sorumludur: Veri Koruma ve Bilgi Özgürlüğü Ülke Görevlisi Rheinland-Pfalz, Hintere Bleiche 34, 55116 Mainz.

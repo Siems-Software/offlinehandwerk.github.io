@@ -19,11 +19,11 @@ Téléphone: [+49 176 84328001](tel:+4917684328001)
 
 E-mail: [info@offlinehandwerk.de](mailto:info@offlinehandwerk.de)
 
-D'autres informations sur les fournisseurs figurent dans [Marquage du fournisseur](/fr/imprint/).
+D'autres informations sur les fournisseurs figurent dans [mentions légales](/fr/imprint/).
 
 ## Description des performances
 
-OfflineHandwerk est une application qui fonctionne hors ligne sur votre appareil. le contenu que vous enregistrez dans l'application reste sur votre appareil. le fournisseur ne télécharge pas ce contenu sur son propre serveur et n'a pas accès à celui-ci. l'application ne crée pas de profils d'utilisation de votre travail et ne valorise pas vos commandes.
+OfflineHandwerk fonctionne hors ligne sur votre appareil. Le contenu saisi reste sur votre appareil. Le fournisseur ne le téléverse pas sur ses propres serveurs et n’y a pas accès. L’application ne crée aucun profil d’utilisation de votre travail et n’analyse pas vos chantiers.
 
 La version gratuite peut être utilisée sans limite de temps. elle est limitée à des fonctions individuelles. quels sont les limites, il est indiqué sur [Page de produit](/fr/#plans).
 
@@ -33,13 +33,13 @@ L'application aide à calculer et à créer des documents. elle ne remplacera pa
 
 ## Prix et paiement
 
-Premium coûte actuellement 9,99 € par mois ou 109,99 € par an, chacune incluant l'impôt sur le chiffre d'affaires légal, comme le prix de la Google Play Le prix est élevé, le prix qui est Google Play La boutique sera affichée immédiatement avant la fin.
+Premium coûte actuellement 9,99 € par mois ou 109,99 € par an, TVA légale comprise dans les deux cas, conformément aux prix affichés dans le Google Play Store. Le prix applicable est celui affiché dans le Google Play Store immédiatement avant la conclusion du contrat.
 
-Le paiement et le paiement se déroulent uniquement par Google Play Billing. L'ouverture de l'accès payé est techniquement communiquée par RevenueCat. RevenueCat n'est pas le destinataire du paiement. sur ce site web Premium ne peut être acheté.
+La conclusion du contrat et le paiement se font exclusivement via Google Play Billing. L’accès payant est activé techniquement par RevenueCat. RevenueCat n’est pas le bénéficiaire du paiement. Premium ne peut pas être acheté sur ce site.
 
 ## Durée et annulation
 
-L'abonnement est fermé pour la période de facturation que vous choisissez en Google Play: un mois ou un an. Un lien initial de plus de deux ans n'est pas convenu.
+L’abonnement est conclu pour la période de facturation choisie dans Google Play, soit un mois ou un an. Aucun engagement initial de plus de deux ans n’est prévu.
 
 Si vous n'annulez pas, l'abonnement ne se prolonge pas pour une nouvelle période fixe. Il se poursuit pour une durée indéterminée et sera continuellement facturé dans la période de facturation que vous choisissez. Vous pouvez annuler cette abonnement ainsi prolongée à tout moment. La période de résiliation est maximale d'un mois. L'annulation sera effective à la fin de la période de facturation déjà payée, à condition Google Play que votre contrat n'ait pas prévu une date antérieure.
 
@@ -47,7 +47,7 @@ La résiliation est déclarée dans la gestion de l'abonnement de Google Play. U
 
 ## Droit de rétractation pour les consommateurs
 
-Si vous êtes un consommateur au sens de l'article 13 BGB, la notification de rétractation suivante s'applique. il remet le modèle officiel, rempli pour un contrat sur le contenu numérique qui n'est pas livré sur un portail physique, et pour un contrat de service.
+Si vous êtes consommateur au sens du § 13 BGB, les informations suivantes sur la rétractation s’appliquent. Elles reproduisent le modèle officiel renseigné pour un contrat relatif à un contenu numérique non fourni sur un support matériel et pour un contrat de services. Les indications sur le renvoi de biens sont omises, car aucun bien n’est livré.
 
 ### Apprentissage de révocation
 
@@ -57,79 +57,79 @@ Vous avez le droit de vous rétracter du présent contrat dans un délai de quat
 
 Le délai de rétractation est de quatorze jours à compter du jour de la conclusion du contrat.
 
-Pour exercer votre droit de rétractation, vous devez nous informer (Jan Siems, Hintergasse 28, 67308 Bubenheim, Allemagne, téléphone: [+49 176 84328001](tel:+4917684328001), e-mail: [info@offlinehandwerk.de](mailto:info@offlinehandwerk.de)) par une déclaration claire (par exemple, une lettre envoyée par la poste ou un courrier électronique) de votre décision de retirer ce contrat.
+Pour exercer votre droit de rétractation, informez-nous de votre décision par une déclaration dénuée d’ambiguïté, par exemple une lettre postale ou un courrier électronique, à Jan Siems, Hintergasse 28, 67308 Bubenheim, Allemagne, téléphone: [+49 176 84328001](tel:+4917684328001), e-mail: [info@offlinehandwerk.de](mailto:info@offlinehandwerk.de). Vous pouvez utiliser le modèle de formulaire joint, sans que cela soit obligatoire.
 
-Afin de respecter le délai de rétractation, il suffit de vous envoyer la notification sur l'exercice du droit de rétractation avant l'expiration du délai de rétractation.
+Pour respecter le délai de rétractation, il suffit d’envoyer la notification d’exercice de ce droit avant l’expiration du délai.
 
 ### Les conséquences de la révocation
 
-Si vous renvoyez ce contrat, nous vous rembourserons tous les paiements que nous avons reçus de vous, y compris les frais de livraison (sauf les frais supplémentaires qui résultent du fait que vous avez choisi un autre type de livraison que la livraison standard la plus avantageuse que nous offrons), immédiatement et au plus tard dans un délai de quatorze jours à compter de la date à laquelle la notification de votre renvoi de ce contrat a été reçue auprès de nous.
+Si vous vous rétractez du contrat, nous vous rembourserons sans retard injustifié et au plus tard dans les quatorze jours suivant la réception de votre notification tous les paiements reçus, frais de livraison compris. Sont exclus les frais supplémentaires dus au choix d’un mode de livraison autre que la livraison standard la moins coûteuse que nous proposons. Sauf accord exprès de votre part, nous utiliserons le même moyen de paiement que pour la transaction initiale. Aucun frais ne vous sera facturé au titre du remboursement.
 
 Si vous avez demandé que les services commencent au cours du délai de rétractation, vous devez nous payer un montant raisonnable correspondant à la part des services déjà fournis jusqu'au moment où vous nous informez de l'exercice du droit de rétractation en ce qui concerne le présent contrat par rapport à l'ensemble des services prévus dans le contrat.
 
-### Résurrection prématurée
+### Extinction anticipée du droit de rétractation
 
 Pour les contenus numériques non fournis sur un support matériel, le droit de rétractation peut s’éteindre dès le début de l’exécution du contrat. Si le contrat vous oblige à payer un prix, cela suppose que le fournisseur ait commencé l’exécution, que vous ayez expressément consenti à l’avance à ce qu’elle commence avant l’expiration du délai de rétractation, que vous ayez confirmé savoir que vous perdriez ainsi votre droit de rétractation et que le fournisseur vous ait fourni une confirmation conformément au § 312f BGB (§ 356, alinéa 6, BGB). La confirmation doit constater que, avant l’exécution, vous avez donné votre consentement exprès et confirmé avoir connaissance de la perte du droit de rétractation (§ 312f, alinéa 3, BGB).
 
-Dans le cas d’un service numérique, le droit de rétractation s’efface avec la fourniture complète si vous avez expressément accepté avant le début que le délai de rétractation commencera avant l’expiration et si vous avez confirmé votre connaissance que le droit de rétractation s’efface avec l’exécution complète (§ 356 paragraphe 5 point 2 BGB).
+Pour un service numérique, le droit de rétractation s’éteint lorsque le service est entièrement exécuté, à condition que vous ayez, avant le début de l’exécution, expressément consenti à ce qu’elle commence avant l’expiration du délai de rétractation et confirmé savoir que vous perdriez ce droit une fois l’exécution achevée (§ 356, alinéa 5, point 2, BGB).
 
-Ces conditions ne remplacent pas le consentement explicite ni la confirmation de connaissance. tant que les deux n'existent pas, il reste dans un délai de quatorze jours.
+Les présentes conditions ne remplacent ni votre consentement exprès ni votre confirmation que vous avez connaissance de la perte de votre droit. Si l’un des deux fait défaut, le délai de quatorze jours s’applique toujours.
 
-Les paiements effectués par Google Play sont remboursés par Google Play. Le retrait vers le fournisseur annule l'abonnement en Google Play.
+Les paiements traités par Google Play sont remboursés par Google Play. Une rétractation auprès du fournisseur ne résilie pas l’abonnement dans Google Play.
 
 ### Modèle de formulaire de rétractation
 
-(Si vous souhaitez retirer le contrat, veuillez remplir ce formulaire et le retourner.)
+(Si vous souhaitez vous rétracter du contrat, veuillez remplir et renvoyer ce formulaire.)
 
 – Jan Siems, Hintergasse 28, 67308 Bubenheim, Allemagne, E-mail : [info@offlinehandwerk.de](mailto:info@offlinehandwerk.de) :
-– C’est pour cela que nous rejetons(s) (*) Le de moi / nous (*) contrat conclu pour l'achat des produits suivants (*)La fourniture des services suivants (*)
-– Commande à (*)Réserver à (*)
+– Je/nous (*) vous notifie/notifions (*) ma/notre (*) rétractation du contrat conclu pour l’achat des biens suivants (*) ou pour la prestation du service suivant (*)
+– Commandé le (*)/reçu le (*)
 – Nom du consommateur(s)
 – Adresse du consommateur(s)
 – Signature du consommateur(s) (uniquement en cas de notification sur papier)
 – Date
 
-(*) Il y a des fausses fausses.
+(*) Rayez la mention inutile.
 
 ## Droits d'utilisation
 
-Le fournisseur vous confère un droit d'utilisation simple de l'application. Il n'est pas transférable et non exclusif et se limite à l'utilisation pour votre propre opération (§ 31 paragraphe 1 et paragraphe 2 de la loi sur les droits d'auteur).
+Le fournisseur vous accorde un droit d’utilisation non exclusif de l’application. Ce droit est incessible et limité à un usage pour votre propre activité (§ 31, alinéas 1 et 2, de la loi allemande sur le droit d’auteur). La remise de l’application à un tiers ou l’octroi d’une sous-licence ne sont pas autorisés.
 
 Les données que vous enregistrez localement dans l'application restent auprès de vous. Le fournisseur n'a aucun droit à cela. L'enregistrement de ces données sur un serveur du fournisseur ne se fait pas. Pour les sauvegardes et les exportations, vous êtes seul responsable.
 
 ## Responsabilité
 
-Le fournisseur est indissociablement responsable des dommages résultant de l’infraction à la vie, au corps ou à la santé si elles sont fondées sur une violation négligeable des obligations du fournisseur ou sur une violation intentionnelle ou négligeable des obligations d’un représentant légal ou d’un assistant à l’exécution.
+Le fournisseur répond sans limitation des dommages résultant d’une atteinte à la vie, à l’intégrité physique ou à la santé, si celle-ci découle d’un manquement par négligence du fournisseur ou d’un manquement intentionnel ou par négligence d’un représentant légal ou d’un auxiliaire d’exécution.
 
-Le fournisseur est également indéfiniment responsable pour les autres dommages résultant d’une violation grave et négligeable de l’obligation du fournisseur ou d’une violation intentionnelle ou négligeable de l’obligation d’un représentant légal ou d’un assistant à l’exécution.
+Le fournisseur répond également sans limitation des autres dommages découlant d’un manquement par faute lourde du fournisseur, ou d’un manquement intentionnel ou par faute lourde d’un représentant légal ou auxiliaire d’exécution.
 
-La responsabilité en vertu de la loi sur la responsabilité des produits reste indisponible.
+La responsabilité au titre de la loi allemande relative à la responsabilité du fait des produits n’est pas affectée.
 
-La responsabilité pour la violation des obligations contractuelles essentielles reste illimité. Les obligations contractuelles essentielles sont la fourniture des fonctionnalités décrites de l'application et la libération de l'accès payé Premium pour la période payée.
+La responsabilité en cas de manquement aux obligations contractuelles essentielles reste également illimitée. Ces obligations consistent à fournir les fonctionnalités décrites et à activer l’accès payant à Premium pendant la période payée.
 
-En outre, la responsabilité pour les violations légèrement négligables est exclue.
+Dans les autres cas, la responsabilité pour manquement dû à une négligence légère est exclue.
 
-Les droits de défaillance légales dans les contrats sur les produits numériques ne sont pas affectés. les délais d'annulation pour ces droits ne sont pas réduits.
+Les droits légaux en cas de défaut dans les contrats portant sur des produits numériques restent inchangés. Leurs délais de prescription ne sont pas raccourcis.
 
 ## Protection des données
 
-La manière dont les données personnelles sont traitées est indiquée dans le [Déclaration de protection des données](/fr/privacy/).
+La manière dont les données personnelles sont traitées est indiquée dans le [politique de confidentialité](/fr/privacy/).
 
 ## Modification de ces conditions
 
 Pour un contrat s'applique la version de ces conditions, qui est publiée à l'heure de la conclusion du contrat sous cette adresse.
 
-Une version modifiée ne s'applique à une souscription en cours qu'à partir de la prochaine période de facturation. L'exigence est que le fournisseur les publie sur cette adresse et indique la modification dans l'application ou sur cette page avant le début de cette période. Si vous n'êtes pas d'accord, vous pouvez annuler votre abonnement jusqu'à la fin de la période de facturation en cours Google Play.
+Une version modifiée ne s’applique à un abonnement en cours qu’à partir de la période de facturation suivante. Le fournisseur doit la publier à cette adresse et signaler la modification dans l’application ou sur cette page avant le début de cette période. En cas de désaccord, vous pouvez résilier l’abonnement dans Google Play jusqu’à la fin de la période de facturation en cours. Votre seul silence ne vaut pas acceptation de la modification.
 
 ## Droit applicable
 
-Ce choix de droit ne vous prend pas la protection des lois contraignantes en matière de protection des consommateurs de l'État où vous séjournez habituellement (article 6, paragraphe 2, du règlement (CE) no 593/2008).
+Le droit de la République fédérale d’Allemagne s’applique. Ce choix ne vous prive pas de la protection des dispositions impératives relatives aux consommateurs de l’État où vous résidez habituellement (article 6, paragraphe 2, du règlement (CE) n° 593/2008).
 
 ## Résolution des différends
 
 Je ne suis pas prêt ni obligé de participer aux procédures de règlement des litiges devant un organisme de règlement des consommateurs.
 
-L'ancienne plateforme européenne de règlement des litiges en ligne est suspendue depuis le 20 juillet 2025.
+L’ancienne plateforme européenne de règlement en ligne des litiges a cessé de fonctionner le 20 juillet 2025. Aucun lien vers cette plateforme n’est fourni.
 
 ## Détermination
 
@@ -137,4 +137,4 @@ Si certaines dispositions des présentes conditions ne font pas partie du contra
 
 ## Contact
 
-Les questions concernant ces conditions générales sont adressées aux données de contact figurant dans la section fournisseur. les mêmes informations sont indiquées dans [Marquage du fournisseur](/fr/imprint/).
+Les questions concernant ces conditions générales sont adressées aux données de contact figurant dans la section fournisseur. les mêmes informations sont indiquées dans [mentions légales](/fr/imprint/).
