@@ -19,6 +19,16 @@ Versions are merge dates (`YYYY-MM-DD`), not release numbers. The workflow is in
 - Privacy policy in German and English: separate RevenueCat paying-customer count from Google Play store statistics without claiming in-app usage-duration measurement, and distinguish local-only storage from the optional self-hosted shared web mode (Refs #52, Crome696 via agent).
 - Refreshed `package-lock.json` through Renovate lock file maintenance; no change to `package.json` or site content (PR #49, Crome696 via agent).
 
+## [2027-01-01]
+
+### Added
+
+- Produktseite, Anleitung, Datenschutz, Impressum und AGB stehen in allen zwölf App-Sprachen zur Verfügung. Ein Sprachmenü wechselt zur entsprechenden Seite, übersetzte Rechtstexte verlinken ihre maßgebliche deutsche Fassung (Refs Siems-Software/OfflineHandwerk#338, Crome696 via agent).
+
+### Fixed
+
+- Übersetzungen von Datenschutz, Impressum und AGB gegen die deutsche Fassung abgeglichen. Fehler bei Fristen, Rückerstattung, Kündigung, Haftung und Datenverarbeitung korrigiert (PR #54, Crome696 via agent).
+
 ## [2026-10-24]
 
 ### Added

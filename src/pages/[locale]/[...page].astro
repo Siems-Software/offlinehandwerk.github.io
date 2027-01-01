@@ -1,0 +1,28 @@
+---
+import Home from '../../components/Home.astro';
+import LegalPage from '../../components/LegalPage.astro';
+import LegacyRedirect from '../../components/LegacyRedirect.astro';
+import ManualPage from '../../components/ManualPage.astro';
+import NotFound from '../../components/NotFound.astro';
+import { isLegalPage, isLocale } from '../../i18n';
+import { staticPages } from '../../lib/pages.mjs';
+
+export const getStaticPaths = () => staticPages();
+
+const { locale } = Astro.params;
+if (!isLocale(locale)) throw new Error(`Unknown locale ${locale}`);
+const { kind, redirect } = Astro.props;
+const legalKind = isLegalPage(kind) ? kind : null;
+const legacyPage =
+  redirect?.page === 'privacy' || redirect?.page === 'imprint' ? redirect.page : null;
+const hash = typeof redirect?.hash === 'string' ? redirect.hash : undefined;
+if (!legalKind && !legacyPage && kind !== '' && kind !== 'manual' && kind !== '404') {
+  throw new Error(`Unexpected page ${Astro.url.pathname}`);
+}
+---
+
+{kind === '' && <Home locale={locale} />}
+{kind === 'manual' && <ManualPage locale={locale} />}
+{kind === '404' && <NotFound locale={locale} />}
+{legalKind && <LegalPage locale={locale} kind={legalKind} />}
+{legacyPage && <LegacyRedirect locale={locale} page={legacyPage} hash={hash} />}

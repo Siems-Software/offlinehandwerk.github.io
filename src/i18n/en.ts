@@ -12,7 +12,7 @@ export const en = {
   navPlans: 'Plans',
   navManual: 'Manual',
   navDownload: 'Get the app',
-  switchLabel: 'Language: English – switch to German',
+  switchLabel: 'Choose language',
   themeToggle: 'Toggle light/dark',
   heroEyebrow: 'For your next job',
   heroTitle: 'Your craft.',
@@ -168,5 +168,5 @@ export const en = {
     },
   ],
   notFoundTitle: 'This page does not exist.',
-  notFoundBody: 'Choose the German or English product page.',
+  notFoundBody: 'Choose the product page in your language.',
 } satisfies Dictionary;

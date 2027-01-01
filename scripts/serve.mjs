@@ -2,7 +2,7 @@ import { createServer } from 'node:http';
 import { readFile, stat } from 'node:fs/promises';
 import { resolve, sep, extname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { site } from '../src/config.mjs';
+import { languages, site } from '../src/config.mjs';
 const root = resolve(fileURLToPath(new URL('../dist/', import.meta.url)));
 const port = Number(process.env.PORT || 4311);
 const types = {
@@ -52,7 +52,10 @@ const server = createServer(async (request, response) => {
     }
     await stat(file);
   } catch {
-    file = resolve(root, '404.html');
+    const locale = pathname.slice(site.base.length).split('/')[0];
+    file = languages.includes(locale)
+      ? resolve(root, locale, '404', 'index.html')
+      : resolve(root, '404.html');
     status = 404;
   }
   try {

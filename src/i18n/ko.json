@@ -1,0 +1,162 @@
+{
+  "language": "한국어",
+  "metaTitle": "OfflineHandwerk – 당신의 기술. 당신의 가격. 당신의 데이터.",
+  "metaDescription": "기술 서비스 사업을 위한 견적 계산 도구입니다. 데이터는 기기에 저장되고, 명확한 가격과 고객용 PDF를 제공할 수 있습니다. 광고와 작업 추적이 없습니다.",
+  "skip": "본문으로 이동",
+  "navLabel": "주 메뉴",
+  "navConcept": "서비스 소개",
+  "navFeatures": "기능",
+  "navPlans": "요금제",
+  "navManual": "사용 가이드",
+  "navDownload": "앱으로 이동",
+  "switchLabel": "언어 선택",
+  "themeToggle": "밝은 테마와 어두운 테마 전환",
+  "heroEyebrow": "다음 작업을 준비하세요",
+  "heroTitle": "당신의 기술.",
+  "heroAccent": "당신의 가격.",
+  "heroEnd": "당신의 데이터.",
+  "heroBody": "인건비와 자재비를 계산하고 고객에게 보낼 PDF를 만드세요. 사업 데이터는 내 기기에 보관하세요.",
+  "screenshotAlt": "기본 데이터, 견적 및 설정을 보여 주는 OfflineHandwerk의 어두운 테마 홈 화면",
+  "screenshotSecondAlt": "욕실 리모델링 예제가 포함된 OfflineHandwerk 견적 목록",
+  "conceptEyebrow": "Local First",
+  "conceptTitle": "우리의 데이터베이스가 아니라, 우리의 데이터베스가 아닙니다.",
+  "conceptBody": "계산, 고객, 운영 데이터 및 로고는 장치에 위치하게됩니다. 우리는 이러한 콘텐츠를 수신하지 않으며 서버에 저장하지 않습니다.",
+  "conceptItems": [
+    {
+      "title": "지역 작업",
+      "body": "귀하의 수집된 내용은 해당 응용 프로그램의 로컬 데이터베이스에 있습니다. 당신의 일은 OfflineHandwerk에 전달되지 않습니다."
+    },
+    {
+      "title": "광고 없음",
+      "body": "광고판, 작업 분석, 사용 프로필이 없습니다. 당신은 당신의 임무에 집중하고 있습니다."
+    },
+    {
+      "title": "당신은 책임을 지고 있습니다.",
+      "body": "장치가 손실되거나 지역 앱 데이터가 삭제되면 복구할 수 없습니다. 데이터를 보안하고 수출 자체를 저장하십시오."
+    }
+  ],
+  "featuresEyebrow": "PDF에 대한 작업",
+  "featuresTitle": "더 많은 움직임, 더 많은 통찰력",
+  "featureSteps": [
+    {
+      "title": "건물 준비",
+      "body": "고객, 직원, 재료 및 서비스에 대한 관심을 갖고 있습니다. 당신의 가격, 세금 및 보조금을 저장하십시오."
+    },
+    {
+      "title": "깨끗한 계산",
+      "body": "작업 시간과 작업을 위한 재료를 함께 모으십시오. 세금, 세금 및 전체 금액을 보관하십시오."
+    },
+    {
+      "title": "결과 전달",
+      "body": "고객 PDF를 참조하십시오 Premium를 사용하면 물 표지판 없이 수출하고 장치 기능을 통해 파일을 공유, 전송 또는 인쇄합니다."
+    }
+  ],
+  "plansEyebrow": "Free & Premium",
+  "plansTitle": "작은 시작, 적합한 경우에 확장",
+  "plansBody": "Free 출발을 위한 Premium 매일 사용하기 위해, 당신의 콘텐츠는 각 패키지에 위치하고 있습니다.",
+  "freeName": "Free",
+  "premiumName": "Premium",
+  "freePrice": "무료",
+  "freeDescription": "알게 된 기초를",
+  "premiumDescription": "Premium 계산 및 PDF, 백업 및 복구를 위해.",
+  "premiumMonthly": "월 €9.99",
+  "premiumYearly": "연 €109.99 (1개월 무료)",
+  "tableCaption": "모바일 앱의 기능 및 경계 비교",
+  "tableFeature": "기능",
+  "included": "포함",
+  "notIncluded": "미포함",
+  "unlimited": "무제한",
+  "limited": "최대 {count}개",
+  "features": {
+    "calculations": "보관된 계산",
+    "customers": "고객",
+    "employees": "직원들",
+    "materials": "재료",
+    "services": "성과",
+    "taxes": "세금계산서",
+    "surcharges": "보조금",
+    "canPreviewPdf": "고객 PDF 보기",
+    "canExportWithoutWatermark": "PDF 물 표지판 없이 수출",
+    "canUseLogo": "자신의 로고 PDF",
+    "canUseTemplates": "위치 설계",
+    "canCreateInternalPdf": "내부 PDF",
+    "canSendOfficeEmail": "PDF 사무실에 보내기",
+    "canBackupRestore": "백업 & 복구"
+  },
+  "footnoteUnlimited": "* 1 ∞ = 무제한",
+  "footnoteBackup": "*2 백업 기능이 없으면 앱에서 완전한 로컬 데이터베이스 백업을 만들 수 없습니다. PDF 수출은 데이터베이스의 백업을 대체하지 않습니다.",
+  "downloadEyebrow": "안드로이드 & iOS",
+  "downloadTitle": "다음 임무를 기다리고 있습니다.",
+  "downloadComingSoon": "질문이 있거나 더 알고 싶다면 이메일을 보내 주세요: info@offlinehandwerk.de",
+  "downloadBody": "쇼핑몰 출판이 준비되고 있습니다. 앱이 사용할 수 있으면 여기에서 직접 다운로드 링크를 찾을 수 있습니다.",
+  "googlePlay": "Google Play",
+  "appStore": "App Store",
+  "storePending": "아직 이용할 수 없음 · 공간 소유자",
+  "downloadNote": "활성 스토어 링크가 없으며, 위치 주인 목표를 가진 QR 코드가 없습니다.",
+  "footerClaim": "여기서 당신의 예술, 당신의 가격 및 당신의 데이터가 계산됩니다.",
+  "footerLegal": "법률 정보",
+  "privacy": "개인정보 보호",
+  "imprint": "법적 고지",
+  "terms": "이용약관",
+  "contact": "문의",
+  "footerBefore": "❤️를 담아",
+  "footerAfter": "독일에서 제작",
+  "footerFlag": "독일",
+  "manualTitle": "사용 가이드",
+  "manualLead": "OfflineHandwerk는 사용자의 기기에서 실행되며 작업 데이터도 그 기기에 남습니다.",
+  "manualSections": [
+    {
+      "title": "첫 걸음",
+      "steps": [
+        "첫 시작시 앱은 데이터가 현지에 남아 있고 작업을 평가하지 않는다고 설명합니다. 패키지에 대한 리뷰를 벗어날 수 있습니다.",
+        "회사 이름을 회사 데이터에 기록하십시오. 회사 이름이 없으면 PDF를 수출할 수 없습니다.",
+        "홈 페이지를 통해 원본 데이터, 계산 및 설정에 액세스할 수 있습니다."
+      ]
+    },
+    {
+      "title": "고객, 재료 및 서비스",
+      "steps": [
+        "원본 데이터를 통해 고객과 재료, 서비스, 직원, 세금 및 보조금에 대한 건물을 관리합니다.",
+        "고객에게는 회사 이름이나 이름이 필요합니다. 다른 모든 정보는 선택적입니다.",
+        "없이는 Premium 제품 페이지의 한계를 적용하십시오 : 최대 5 고객, 5 직원, 25 재료, 25 서비스, 3 세금 및 3 보조금. 고객과 계산은 계산을 통해서 계산됩니다. 현재의 기록은 수정 가능하다."
+      ]
+    },
+    {
+      "title": "계산을 만드는 방법",
+      "steps": [
+        "계산에서 \"지금 계산\"을 눌러, 또는 고객으로 직접 시작.",
+        "고객을 선택하거나 새로운 고객을 선택하십시오. 서비스, 재료, 직원, 보조금, 할인 및 세금을 보완합니다.",
+        "순수, 세금 및 총 금액을 확인하고 계산을 저장합니다.",
+        "저장된 계산을 검색, 편집 및 아카이브 할 수 있습니다. Premium 없이는 5개까지, 더 많은 파일을 포함하여."
+      ]
+    },
+    {
+      "title": "PDF를 공유하고 배포",
+      "steps": [
+        "계산에서 \"PDF 고객\"을 열고 예보를 확인합니다. 에 Free 물 표지판을 가지고 있다.",
+        "Premium을 사용하면 물 표지판 없이 수출하고, 자신의 로고를 설정하고, 위치 템플릿을 사용하고, 내부 PDF를 만들거나 사무실에 보낼 수 있습니다.",
+        "공유, 인쇄 또는 이메일은 선택한 프로그램에 파일을 전송합니다. 우리는 그들을 받지 못한다."
+      ]
+    },
+    {
+      "title": "백업 및 복구",
+      "steps": [
+        "백업 및 복구는 Premium에 포함되어 있습니다. 이 기능이 없으면 완전한 로컬 데이터베이스를 만들 수 없습니다. PDF 수출은 백업을 대체하지 않습니다.",
+        "이 수출은 암호화되지 않은 JSON 파일을 생성합니다. 공유 메뉴에서 저장소를 선택합니다. 파일을 올리지 않으려고 합니다.",
+        "수입할 때는 지역 데이터를 합성하거나 교체할 수 있습니다. 교체는 현재의 현지 계산, 건물 및 설정을 삭제하고 사전에 요청합니다.",
+        "장치가 손실되거나 앱 데이터를 삭제하면 복구할 수 없습니다."
+      ]
+    },
+    {
+      "title": "Premium  ⁇ 을  ⁇ 다",
+      "steps": [
+        "Premium Free의 한계를 끄고 위에서 언급한 PDF 및 백업 기능을 해제합니다.",
+        "제품 페이지에는 $9.99 / 달 및 $109.99 / 년 (1 개월 무료)이 있습니다.",
+        "구매는 앱에서 실행됩니다 Apple App Store 또는 Google Play,이 웹 사이트에서하지 않습니다. “Premium 보기” 패키지를 열어. 청구 및 취소는 상점에서 제공됩니다.",
+        "Apple 또는 Google은 지불을 처리합니다. 공개를 위해 RevenueCat는 귀하의 계산이나 고객 데이터가 아닌, 사소 이름의 ID 및 구매 데이터를 처리합니다."
+      ]
+    }
+  ],
+  "notFoundTitle": "이 페이지는 존재하지 않습니다.",
+  "notFoundBody": "원하는 언어의 제품 페이지를 선택하세요."
+}

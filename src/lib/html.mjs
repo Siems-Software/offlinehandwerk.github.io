@@ -1,4 +1,5 @@
 import { createHash } from 'node:crypto';
+import { languages, pathFor, routablePages } from '../config.mjs';
 
 // Locale, issue-derived and legal strings are data, never trusted HTML.
 export const escapeHtml = (value) =>
@@ -9,14 +10,17 @@ export const escapeHtml = (value) =>
 
 const contactEmail = 'info@offlinehandwerk.de';
 const mailtoLink = `<a href="mailto:${contactEmail}">${contactEmail}</a>`;
-const sitePath = String.raw`\/(?:de|en)\/(?:[a-z0-9-]+\/)?(?:#[A-Za-z0-9-]+)?`;
+const sitePath = String.raw`\/[a-z]{2}\/(?:[a-z0-9-]+\/)?(?:#[A-Za-z0-9-]+)?`;
+const routablePaths = new Set(
+  languages.flatMap((lang) => routablePages(lang).map((page) => pathFor(lang, page))),
+);
 const legalTarget = `tel:\\+\\d+|mailto:[^)\\s]+|#[A-Za-z0-9-]+|https:\\/\\/[^)\\s]+|${sitePath}`;
 const legalLink = new RegExp(`^\\[([^\\]]+)\\]\\((${legalTarget})\\)$`);
 const allowedHttpsHosts = new Set(['www.revenuecat.com', 'policies.google.com', 'www.apple.com']);
 
 const renderLegalLink = (label, target) => {
   if (target.startsWith('/')) {
-    if (!new RegExp(`^${sitePath}$`).test(target)) return null;
+    if (!routablePaths.has(target.split('#', 1)[0])) return null;
     return `<a href="${escapeHtml(target)}">${escapeHtml(label)}</a>`;
   }
   if (target.startsWith('https://')) {
@@ -40,7 +44,7 @@ const renderLegalLink = (label, target) => {
 
 // A paragraph may contain [label](tel:+digits), [label](mailto:address),
 // [label](#anchor), an allowlisted [label](https://…) token, or a same-site
-// [label](/de/…) or [label](/en/…) path. A bare contact address in the
+// path from the supported locales. A bare contact address in the
 // remaining text becomes the same mailto link.
 export const renderLegalText = (text) =>
   String(text)

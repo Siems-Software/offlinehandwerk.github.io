@@ -11,6 +11,7 @@ from pathlib import Path
 from urllib.parse import quote, urlparse
 
 from selenium import webdriver
+from selenium.webdriver.common.action_chains import ActionChains
 from selenium.webdriver.common.keys import Keys
 from selenium.webdriver.firefox.options import Options
 from selenium.webdriver.firefox.service import Service
@@ -32,6 +33,7 @@ options.binary_location = a.browser
 options.add_argument("-headless")
 options.set_preference("network.proxy.type", 0)
 options.set_preference("privacy.resistFingerprinting", False)
+options.set_preference("accessibility.tabfocus", 7)
 d = webdriver.Firefox(
     options=options, service=Service(a.driver, log_output=str(out / "geckodriver.log"))
 )
@@ -149,7 +151,8 @@ try:
                     capture("de-mobile-comparison.png")
                 if lang == "de" and route == "datenschutz/" and width == 360:
                     capture("de-mobile-website-privacy.png")
-                    d.find_element("css selector", "a.language").click()
+                    d.find_element("css selector", "summary.language").click()
+                    d.find_element("css selector", '.language-options a[lang="en"]').click()
                     w.until(
                         lambda d: (
                             d.execute_script("return document.documentElement.lang")
@@ -160,6 +163,24 @@ try:
                         "/en/privacy/"
                     )
                     capture("en-mobile-website-privacy-after-switch.png")
+    for lang in ["pl", "ja"]:
+        url = open_page(lang, "manual/", 320)
+        picker = d.find_element("css selector", "summary.language")
+        picker.send_keys(Keys.ENTER)
+        assert d.execute_script("return document.activeElement.matches('summary.language:focus-visible')")
+        assert d.execute_script("return document.querySelector('.language-picker').open")
+        assert len(d.find_elements("css selector", ".language-options a")) == 12
+        assert d.find_element("css selector", ".language-options [aria-current]").get_attribute("lang") == lang
+        assert d.execute_script("return document.documentElement.scrollWidth <= innerWidth")
+        ActionChains(d).send_keys(Keys.TAB).perform()
+        if d.execute_script("return document.activeElement.matches('.language-options:focus-visible')"):
+            ActionChains(d).send_keys(Keys.TAB).perform()
+        assert d.execute_script("return document.activeElement.matches('.language-options a:focus-visible')")
+        d.switch_to.active_element.send_keys(Keys.ENTER)
+        w.until(lambda d: d.execute_script("return document.documentElement.lang") == "de")
+        assert d.execute_script("return location.href").endswith("/de/anleitung/")
+        report["checks"].append({"lang": lang, "route": "manual/", "keyboard_language_switch": True, "width": 320})
+
     # Direct desktop page: full-page capture without the mobile fixture.
     d.switch_to.default_content()
     d.get(a.base + "de/")
@@ -184,24 +205,18 @@ try:
         "return {local:localStorage.length,session:sessionStorage.length,cookies:document.cookie}"
     )
     assert storage == {"local": 0, "session": 0, "cookies": ""}, storage
-    d.find_element("css selector", "a.language").click()
+    d.find_element("css selector", "summary.language").click()
+    d.find_element("css selector", '.language-options a[lang="en"]').click()
     w.until(lambda d: d.execute_script("return document.documentElement.lang") == "en")
     assert d.current_url.endswith("/en/")
-    d.find_element("css selector", "figcaption a").click()
-    w.until(
-        lambda d: d.execute_script(
-            'return Boolean(document.querySelector("img")?.naturalWidth)'
-        )
-    )
-    assert d.current_url.endswith("/assets/app-home.webp")
-    assert d.execute_script('return document.querySelector("img").naturalWidth') == 450
+    w.until(lambda d: d.execute_script('return document.querySelector(".hero img").naturalWidth === 450'))
     report["storage"] = storage
     report["interactions"] = {
         "root_german": True,
         "landing_switch_to_english": True,
         "legal_switch_preserves_page": True,
         "keyboard_skip_link": True,
-        "full_size_product_image": True,
+        "product_image_loaded": True,
     }
     report["ok"] = True
 finally:

@@ -1,0 +1,18 @@
+{
+  "revision": "56a7eb3baa8c20ab77fb17cd737639f7b9577f22",
+  "codes": ["de", "en", "it", "es", "fr", "nl", "pl", "hr", "tr", "ko", "zh", "ja"],
+  "names": {
+    "de": "Deutsch",
+    "en": "English",
+    "it": "Italiano",
+    "es": "Español",
+    "fr": "Français",
+    "nl": "Nederlands",
+    "pl": "Polski",
+    "hr": "Hrvatski",
+    "tr": "Türkçe",
+    "ko": "한국어",
+    "zh": "简体中文",
+    "ja": "日本語"
+  }
+}

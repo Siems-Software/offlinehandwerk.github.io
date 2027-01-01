@@ -2,13 +2,15 @@ Copyright (c) 2026 Siems Software (https://offlinehandwerk.de). All rights reser
 
 # OfflineHandwerk Website
 
-German-language product website for tradespeople (Handwerker), with an English translation.
+Product website for tradespeople (Handwerker), available in all twelve app languages.
 
 **Site:** [https://offlinehandwerk.de/](https://offlinehandwerk.de/)
 
 ## Pages
 
-German is the default locale. The project root repeats the German home page. `/de/` and `/en/` stay prefixed. Slugs live in `src/config.mjs`.
+German is the default locale. The project root renders the German home page. Every locale has a home page, manual, privacy notice, imprint and terms. The language picker links to the same page in each language and works without JavaScript.
+
+The locale prefixes are `de`, `en`, `it`, `es`, `fr`, `nl`, `pl`, `hr`, `tr`, `ko`, `zh` (Simplified Chinese) and `ja`. German uses the existing slugs below. All other languages use `/manual/`, `/privacy/`, `/imprint/` and `/terms/` below their locale prefix. Existing URLs and privacy anchors stay valid.
 
 - Home: [https://offlinehandwerk.de/](https://offlinehandwerk.de/) and [https://offlinehandwerk.de/de/](https://offlinehandwerk.de/de/)
 - English home: [https://offlinehandwerk.de/en/](https://offlinehandwerk.de/en/)
@@ -17,10 +19,10 @@ German is the default locale. The project root repeats the German home page. `/d
 - Impressum: [https://offlinehandwerk.de/de/impressum/](https://offlinehandwerk.de/de/impressum/)
 - Imprint: [https://offlinehandwerk.de/en/imprint/](https://offlinehandwerk.de/en/imprint/)
 - AGB: [https://offlinehandwerk.de/de/agb/](https://offlinehandwerk.de/de/agb/). This is the terms URL for the German store listing.
-- Terms: [https://offlinehandwerk.de/en/terms/](https://offlinehandwerk.de/en/terms/). Convenience translation; the German version is legally binding. The language switch links `/de/agb/` and `/en/terms/`. Both footers link to the terms page in that language.
+- Terms: [https://offlinehandwerk.de/en/terms/](https://offlinehandwerk.de/en/terms/). Every translated legal page links to the corresponding authoritative German document.
 - Anleitung: [https://offlinehandwerk.de/de/anleitung/](https://offlinehandwerk.de/de/anleitung/)
 - Manual: [https://offlinehandwerk.de/en/manual/](https://offlinehandwerk.de/en/manual/)
-- Not found: `src/pages/404.astro` (GitHub Pages serves the generated `404.html`)
+- Not found: `/<locale>/404/`. The preview server uses the localized page for unknown URL paths with a supported locale. GitHub Pages serves the global German `404.html`, which links to each language.
 
 Redirects that stay in the build:
 
@@ -57,10 +59,10 @@ Every content change updates [CHANGELOG.md](CHANGELOG.md) in the same pull reque
 
 ## Structure
 
-- `src/i18n/`: typed UI dictionaries, one file per language. German legal text remains authoritative.
-- `src/content/legal/`: Impressum, Datenschutz, and terms as Markdown content collections (`de/terms.md`, `en/terms.md`). German is authoritative. The English terms page states that it is a convenience translation.
+- `src/i18n/`: typed UI dictionaries, one file per language. `app-locales.json` pins the app language codes and endonyms.
+- `src/content/legal/`: Imprint, privacy and terms in Markdown, grouped by locale. The German documents are authoritative.
 - `src/content/product.json`: pinned app tokens, entitlements, and Free limits.
-- `src/pages/`: Astro routes. `/de/` and `/en/` stay as the locale prefixes. German legal pages are `/de/datenschutz/`, `/de/impressum/`, and `/de/agb/`; English legal pages are `/en/privacy/`, `/en/imprint/`, and `/en/terms/`. Slugs live in `src/config.mjs`. `index.astro` repeats the German home page at the project root. `/de/privacy/`, `/de/imprint/`, and the old `privacy-app` and `privacy-website` routes redirect to the current pages, keeping `#app` and `#website`.
+- `src/pages/`: Astro routes. One static route generator serves all language prefixes. `src/config.mjs` owns slugs and legacy redirects.
 - `src/styles.css`: token-based responsive styles. The build prepends the pinned theme variables.
 - `scripts/serve.mjs`: loopback-only production preview.
 - `tests/`: localization, route, legal, HTML, preview, and workflow checks.
@@ -71,6 +73,16 @@ Every content change updates [CHANGELOG.md](CHANGELOG.md) in the same pull reque
 Settings → Pages should select **GitHub Actions**. The workflow builds and tests pull requests and deploys **only main**.
 
 Plan names and prices come from the language dictionaries and `src/content/product.json`. Do not invent prices, savings, or store URLs. Store buttons stay off while `storesEnabled` is `false`. Open legal checks are in [legal review](docs/legal-review.md).
+
+## Update website languages
+
+Use a local app checkout to check the pinned language list against an app revision. Omit `--check` to refresh it when intentionally adding or changing a language:
+
+```sh
+node scripts/sync-locales.mjs --check ../OfflineHandwerk origin/main
+```
+
+A refreshed locale requires a complete dictionary, manual, and three legal Markdown documents. Update the translation notice and check all published routes with `npm run check`. The website build uses the checked-in snapshot and runs without the app checkout. Review the translated legal texts against the authoritative German documents and obtain the recorded publication approval before merging a PR that would publish those texts.
 
 ## Update app facts
 

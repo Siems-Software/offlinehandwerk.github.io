@@ -1,0 +1,162 @@
+{
+  "language": "简体中文",
+  "metaTitle": "OfflineHandwerk – 你的手艺。 你的报价。 你的数据。",
+  "metaDescription": "为手工业经营者计算报价。数据保存在本机，价格清晰，还可为客户制作 PDF。无广告，不跟踪你的工作。",
+  "skip": "跳转到正文",
+  "navLabel": "主导航",
+  "navConcept": "产品理念",
+  "navFeatures": "功能",
+  "navPlans": "套餐",
+  "navManual": "使用指南",
+  "navDownload": "前往应用",
+  "switchLabel": "选择语言",
+  "themeToggle": "切换浅色和深色主题",
+  "heroEyebrow": "为下一单做好准备",
+  "heroTitle": "你的手艺。",
+  "heroAccent": "你的报价。",
+  "heroEnd": "你的数据。",
+  "heroBody": "计算人工和材料费用，为客户制作 PDF，把业务数据留在自己的设备上。",
+  "screenshotAlt": "OfflineHandwerk 深色主题首页，显示基础数据、报价和设置",
+  "screenshotSecondAlt": "OfflineHandwerk 报价列表，包含浴室翻新示例",
+  "conceptEyebrow": "Local First",
+  "conceptTitle": "您的数据库,而不是我们的数据库。",
+  "conceptBody": "计算、客户、运营数据和您的标志将保持在您的设备上。 我们不会收到这些内容,也不会将其存储在我们的服务器上。",
+  "conceptItems": [
+    {
+      "title": "地方工作",
+      "body": "您收集的内容位于应用程序的本地数据库中。 你的工作不会 OfflineHandwerk 传递。"
+    },
+    {
+      "title": "没有广告",
+      "body": "没有广告广告,没有分析你的工作,没有使用资料。 你专注于你的任务。"
+    },
+    {
+      "title": "你保留责任",
+      "body": "如果设备丢失或本地应用程序数据被删除,我们无法恢复。 保留您的数据,并保留出口本身。"
+    }
+  ],
+  "featuresEyebrow": "从任务到PDF",
+  "featuresTitle": "更少的路径,更多的概述。",
+  "featureSteps": [
+    {
+      "title": "建造石头",
+      "body": "照顾客户、员工、材料和服务。 保留您的价格、税收和补贴。"
+    },
+    {
+      "title": "清洁计算",
+      "body": "把工作时间和材料合并到你的任务。 保持净、税和总额的视力。"
+    },
+    {
+      "title": "结果传递",
+      "body": "使用 Premium 无水标志出口,并通过设备功能共享、发送或打印文件。"
+    }
+  ],
+  "plansEyebrow": "Free & Premium",
+  "plansTitle": "开始小,如果适合,就扩展。",
+  "plansBody": "Free 到入口。 Premium 您的内容在每包中都保持本地。",
+  "freeName": "Free",
+  "premiumName": "Premium",
+  "freePrice": "免费",
+  "freeDescription": "认识的基础。",
+  "premiumDescription": "Premium 用于您的计算和 PDF,以及备份和恢复。",
+  "premiumMonthly": "每月 9.99 欧元",
+  "premiumYearly": "每年 109.99 欧元（赠送 1 个月）",
+  "tableCaption": "移动应用程序的功能和限制",
+  "tableFeature": "功能",
+  "included": "包含",
+  "notIncluded": "不包含",
+  "unlimited": "不限",
+  "limited": "最多 {count} 个",
+  "features": {
+    "calculations": "存储的计算",
+    "customers": "客戶",
+    "employees": "员工",
+    "materials": "材料",
+    "services": "成就",
+    "taxes": "税率",
+    "surcharges": "补贴",
+    "canPreviewPdf": "查看客户PDF",
+    "canExportWithoutWatermark": "PDF 无水标志",
+    "canUseLogo": "自己的LOGO在PDF",
+    "canUseTemplates": "位置模型",
+    "canCreateInternalPdf": "内部 PDF",
+    "canSendOfficeEmail": "PDF 发送到办公室",
+    "canBackupRestore": "备份和恢复"
+  },
+  "footnoteUnlimited": "◎1 ∞ = 無限",
+  "footnoteBackup": "*2 没有备份功能,您无法在应用程序中创建完整的本地数据库。 PDF 输出不会取代您的数据库的备份。",
+  "downloadEyebrow": "Android 和 iOS",
+  "downloadTitle": "等待下一个任务。",
+  "downloadComingSoon": "有疑问或想了解更多？请发邮件至 info@offlinehandwerk.de",
+  "downloadBody": "商店发布会正在进行中。 一旦应用程序可用,您可以在这里找到直接下载链接。",
+  "googlePlay": "Google Play",
+  "appStore": "App Store",
+  "storePending": "尚未提供 · 地主",
+  "downloadNote": "没有活跃的商店链接,没有QR代码,有空间持有者的目标。",
+  "footerClaim": "这里是你的作品,你的价格和你的数据。",
+  "footerLegal": "法律信息",
+  "privacy": "隐私政策",
+  "imprint": "法律声明",
+  "terms": "使用条款",
+  "contact": "联系我们",
+  "footerBefore": "用 ❤️",
+  "footerAfter": "在德国制作",
+  "footerFlag": "德国",
+  "manualTitle": "使用指南",
+  "manualLead": "OfflineHandwerk 在你的设备上运行，工作数据保存在你的设备上。",
+  "manualSections": [
+    {
+      "title": "第一步",
+      "steps": [
+        "第一次启动时,应用程序表示您的数据将保持在现场,并且不会评估您的工作。 您可以跳过包装。",
+        "请在公司名称下存放公司名称。 没有公司名称,不能输出PDF。",
+        "通过主页,您可以访问源数据、计算和设置。"
+      ]
+    },
+    {
+      "title": "客户、材料和服务",
+      "steps": [
+        "基于数据,您将照顾客户以及材料、服务、员工、税收和补贴的建筑物。",
+        "客户需要公司名称或名称。 所有其他信息都是可选的。",
+        "没有 Premium 产品页面限制:可容纳 5 名客户、 5 名员工、 25 件材料、 25 份服务、 3 份税收和 3 份补贴。 存档的客户和计算计算。 现有文件可编辑。"
+      ]
+    },
+    {
+      "title": "计算 编写",
+      "steps": [
+        "在计算中点击“现在计算”或直接从客户开始。",
+        "选择一个客户,或者收集一个新的客户。 补充服务,材料,员工,补贴,折扣和税收。",
+        "检查净、税和总额,并保存计算。",
+        "您可以搜索、编辑和存档存储的计算。 没有 Premium 可容纳 5 个,包括更存档。"
+      ]
+    },
+    {
+      "title": "PDF 编辑和分享",
+      "steps": [
+        "在计算中打开“PDF客户”并检查预测。 在 Free 她穿着水的标志。",
+        "使用 Premium 无水标志出口,设置自己的标志,使用位置模板,并创建内部 PDF 或发送到办公室。",
+        "分享、打印或电子邮件将文件传输到您选择的程序。 我们不会得到它们。"
+      ]
+    },
+    {
+      "title": "备份和恢复",
+      "steps": [
+        "复制和复制是包含在 Premium。 没有此功能,您无法创建完整的本地数据库。 PDF 输出不会取代备份。",
+        "出口将产生一个未加密的 JSON 文件。 在共享菜单中,您选择存储位置。 我们不会上传文件。",
+        "您可以在进口时将本地数据集成或取代。 取代 删除当前的本地计算,建筑和设置,并提前查询。",
+        "如果您的设备丢失或您删除应用程序数据,我们无法恢复。"
+      ]
+    },
+    {
+      "title": "Premium 释放",
+      "steps": [
+        "Premium 打开 Free 限制,并释放上述 PDF 和备份功能。",
+        "产品页面上有99欧元每月109.99欧元每年1个月免费。",
+        "購買在 App 內進行 Apple App Store 或 Google Play“不是在这个网站上。Premium 查看“打开包,收费和取消在商店。",
+        "苹果或谷歌正在处理支付。 为了释放, RevenueCat 处理一个名为标识和购买数据,而不是您的计算或客户数据。"
+      ]
+    }
+  ],
+  "notFoundTitle": "此页面不存在。",
+  "notFoundBody": "请选择你的语言以打开产品页面。"
+}

@@ -2,16 +2,16 @@
 import { Icon } from 'astro-icon/components';
 import '../styles.css';
 import { getAbsoluteLocaleUrl, getRelativeLocaleUrl } from 'astro:i18n';
-import { hasPage, languages, site, slugFor } from '../config.mjs';
+import { hasPage, site, slugFor } from '../config.mjs';
 import { hashRedirect } from '../lib/html.mjs';
-import { isLocale, otherLocale, useTranslations, type Locale } from '../i18n';
+import { localeNames, locales, useTranslations, type Locale } from '../i18n';
 
 interface Props {
   locale: Locale;
   route?: string;
   title: string;
   description?: string;
-  variant?: 'page' | 'redirect';
+  variant?: 'page' | 'redirect' | 'not-found';
   redirectPage?: 'privacy' | 'imprint';
   redirectHash?: string;
   preserveIncomingHash?: boolean;
@@ -27,7 +27,7 @@ const {
   redirectHash,
   preserveIncomingHash = false,
 } = Astro.props;
-const other = otherLocale(locale);
+const isContent = variant !== 'redirect';
 const t = useTranslations(locale);
 const home = getRelativeLocaleUrl(locale);
 const asset = (name: string) => `${import.meta.env.BASE_URL}assets/${name}`;
@@ -40,12 +40,6 @@ const hashSuffix = redirectHash ? `#${redirectHash}` : '';
 const canonical = absoluteLocalePath(locale, pageKey);
 const redirectTarget =
   variant === 'redirect' ? `${localePath(locale, redirectPage ?? '')}${hashSuffix}` : '';
-const languageTarget = !route || hasPage(other, route) ? route : '';
-const languageHref =
-  variant === 'redirect'
-    ? `${localePath(other, redirectPage ?? '')}${hashSuffix}`
-    : localePath(other, languageTarget);
-const localeCodes = languages.filter(isLocale);
 const preserved = preserveIncomingHash ? hashRedirect(redirectTarget) : null;
 const csp = `default-src 'none'; ${preserved ? preserved.csp : "script-src 'self';"} style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'`;
 ---
@@ -57,9 +51,9 @@ const csp = `default-src 'none'; ${preserved ? preserved.csp : "script-src 'self
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta http-equiv="Content-Security-Policy" content={csp} />
     <script is:inline src={`${import.meta.env.BASE_URL}theme.js`}></script>
-    {variant === 'page' && <meta name="description" content={description} />}
+    {isContent && <meta name="description" content={description} />}
     <meta name="color-scheme" content="light dark" />
-    {variant === 'redirect' && <meta name="robots" content="noindex" />}
+    {variant !== 'page' && <meta name="robots" content="noindex" />}
     {variant === 'redirect' && preserveIncomingHash && (
       <script is:inline set:html={preserved?.script} />
     )}
@@ -72,9 +66,9 @@ const csp = `default-src 'none'; ${preserved ? preserved.csp : "script-src 'self
         <meta http-equiv="refresh" content={`0; url=${redirectTarget}`} />
       ))}
     <title>{title}</title>
-    <link rel="canonical" href={canonical} />
+    {variant !== 'not-found' && <link rel="canonical" href={canonical} />}
     {variant === 'page' &&
-      localeCodes
+      locales
         .filter((code) => !route || hasPage(code, route))
         .map((code) => (
           <link rel="alternate" hreflang={code} href={absoluteLocalePath(code, route)} />
@@ -91,10 +85,10 @@ const csp = `default-src 'none'; ${preserved ? preserved.csp : "script-src 'self
     <header class="header">
       <div class="container header-inner">
         <a class="brand" href={home}>
-          {variant === 'page' && <img src={asset('app-icon.png')} alt="" width="40" height="40" />}
+          {isContent && <img src={asset('app-icon.png')} alt="" width="40" height="40" />}
           {site.name}
         </a>
-        {variant === 'page' && (
+        {isContent && (
           <nav class="main-nav" aria-label={t.navLabel}>
             <a href={`${home}#concept`}>{t.navConcept}</a>
             <a href={`${home}#features`}>{t.navFeatures}</a>
@@ -113,21 +107,27 @@ const csp = `default-src 'none'; ${preserved ? preserved.csp : "script-src 'self
             <Icon name="lucide:sun" class="icon theme-icon theme-icon-light" aria-hidden="true" />
             <Icon name="lucide:moon" class="icon theme-icon theme-icon-dark" aria-hidden="true" />
           </button>
-          <a
-            class="language"
-            href={languageHref}
-            lang={locale}
-            hreflang={other}
-            aria-label={t.switchLabel}
-            title={t.switchLabel}
-          >
-            <Icon
-              name={locale === 'de' ? 'circle-flags:de' : 'circle-flags:gb'}
-              class="language-flag"
-              aria-hidden="true"
-            />
-            {locale.toUpperCase()}
-          </a>
+          <details class="language-picker">
+            <summary class="language" title={t.switchLabel}>
+              <Icon name="lucide:globe" class="icon" aria-hidden="true" />
+              <span class="sr-only">{t.switchLabel}: </span>
+              <span>{locale.toUpperCase()}</span>
+            </summary>
+            <ul class="language-options" aria-label={t.switchLabel}>
+              {locales.map((code) => (
+                <li>
+                  <a
+                    href={`${localePath(code, pageKey)}${hashSuffix}`}
+                    lang={code}
+                    hreflang={code}
+                    aria-current={code === locale ? 'true' : undefined}
+                  >
+                    {localeNames[code]}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </details>
         </div>
       </div>
     </header>

@@ -22,7 +22,7 @@ export const de = {
   navPlans: 'Pakete',
   navManual: 'Anleitung',
   navDownload: 'Zur App',
-  switchLabel: 'Sprache: Deutsch – zu Englisch wechseln',
+  switchLabel: 'Sprache wählen',
   themeToggle: 'Hell/Dunkel umschalten',
   heroEyebrow: 'Für deinen nächsten Auftrag',
   heroTitle: 'Dein Handwerk.',
@@ -179,7 +179,7 @@ export const de = {
     },
   ],
   notFoundTitle: 'Diese Seite gibt es nicht.',
-  notFoundBody: 'Wähle die deutsche oder englische Produktseite.',
+  notFoundBody: 'Wähle die Produktseite in deiner Sprache.',
 } as const;
 
 export type Dictionary = Widen<typeof de>;
