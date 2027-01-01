@@ -9,7 +9,6 @@ Versions are merge dates (`YYYY-MM-DD`), not release numbers. The workflow is in
 
 ### Added
 
-- Produktseite, Anleitung, Datenschutz, Impressum und AGB stehen in allen zwölf App-Sprachen zur Verfügung. Ein Sprachmenü wechselt zur entsprechenden Seite, übersetzte Rechtstexte verlinken ihre maßgebliche deutsche Fassung (Refs Siems-Software/OfflineHandwerk#338, Crome696 via agent).
 - English terms at `/en/terms/`, with the language switch between `/de/agb/` and `/en/terms/` (PR #46, Refs Siems-Software/OfflineHandwerk#153, Crome696 via agent).
 - Test that `/de/impressum/` and `/en/imprint/` contain no VAT ID (PR #46, Refs Siems-Software/OfflineHandwerk#152, Crome696 via agent).
 
@@ -19,6 +18,12 @@ Versions are merge dates (`YYYY-MM-DD`), not release numbers. The workflow is in
 - Privacy policy in German and English: retention by category for RevenueCat data, Google payout reports, and store data, and the privacy pages' last-updated date (PR #46, Refs Siems-Software/OfflineHandwerk#154, Crome696 via agent).
 - Privacy policy in German and English: separate RevenueCat paying-customer count from Google Play store statistics without claiming in-app usage-duration measurement, and distinguish local-only storage from the optional self-hosted shared web mode (Refs #52, Crome696 via agent).
 - Refreshed `package-lock.json` through Renovate lock file maintenance; no change to `package.json` or site content (PR #49, Crome696 via agent).
+
+## [2027-01-01]
+
+### Added
+
+- Produktseite, Anleitung, Datenschutz, Impressum und AGB stehen in allen zwölf App-Sprachen zur Verfügung. Ein Sprachmenü wechselt zur entsprechenden Seite, übersetzte Rechtstexte verlinken ihre maßgebliche deutsche Fassung (Refs Siems-Software/OfflineHandwerk#338, Crome696 via agent).
 
 ### Fixed
 
